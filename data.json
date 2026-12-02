@@ -617,7 +617,7 @@
     "Stomping Ground": "d3677117-9b65-4a63-ad84-a633c1ab81fe",
     "Temple Garden": "1aa28b92-6e79-4907-af6b-e153eb60f567",
     "Shivan Reef": "72c11164-e98c-4f09-9840-825bd1f91247",
-    "Bard, King of Dale": "a4adb258-381e-4e64-9f93-9fcf943be360",
+    "Bard, King of Dale": "c05c2aa6-29c7-40f8-872e-91099b9225c4",
     "Plaza of Heroes": "ea9fc6ee-2205-4f77-8e14-313bfbe68c1e",
     "Unclaimed Territory": "7f5ad03d-77ae-4e06-96f2-4f03bdfbb226",
     "Yavimaya Coast": "79aa9c09-5eeb-466f-a8f5-9898de6e7c88",
@@ -656,10 +656,15 @@
     "Rivendell": "650fa2f4-2916-427c-a0f9-37e2dbe8e1fc",
     "The Shire": "248ed7a6-982a-4ff4-ba9b-3c1f47e7605c",
     "Shire Terrace": "25932483-58cd-4ae5-82bf-ab455177d117",
-    "Aragorn and Arwen, Wed": "31540016-1896-47f7-9c4d-f07598c75421"
+    "Aragorn and Arwen, Wed": "31540016-1896-47f7-9c4d-f07598c75421",
+    "Errand-Rider of Gondor": "d3f990e7-54a3-4893-8510-645b2065447b"
    },
    "owned": {
-    "Chronicle of Victory": 1
+    "Chronicle of Victory": 1,
+    "Aragorn, the Uniter": 1,
+    "The Queen of Dale": 1,
+    "Esgaroth Garrison": 1,
+    "Bard the Bowman": 1
    }
   }
  }
