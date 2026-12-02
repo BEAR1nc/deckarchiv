@@ -184,6 +184,10 @@ tr.sec td{background:var(--surface-2);font-family:var(--font-display);font-weigh
 .dlg .bar strong{font:600 18px var(--font-display);text-transform:uppercase;letter-spacing:.03em}
 .chk{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--muted)}
 .close{border:0;background:var(--surface-2);width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:18px;line-height:1;flex:none}
+.set-search{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.set-search input{flex:1 1 240px;min-width:0;border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:8px 10px}
+.set-search input:focus{border-color:var(--accent);outline:none}
+.set-search span{font-size:13px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
 .prints{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}
 .pr{border:2px solid transparent;border-radius:8px;padding:4px;background:none;cursor:pointer;display:flex;flex-direction:column;gap:4px;text-align:left}
 .pr:hover{border-color:var(--line)}
@@ -268,6 +272,11 @@ tr.sec td{background:var(--surface-2);font-family:var(--font-display);font-weigh
           <label class="chk"><input type="checkbox" id="m-cheap"> nach Preis sortieren</label>
           <button class="close" data-close aria-label="Schliessen">×</button>
         </div>
+      </div>
+      <div class="set-search">
+        <input id="m-search" type="search" list="m-sets" placeholder="Set suchen, z. B. „Commander Masters“, „CMM“ oder „2023“" autocomplete="off" aria-label="Nach Set suchen">
+        <datalist id="m-sets"></datalist>
+        <span id="m-count"></span>
       </div>
       <div class="prints" id="m-prints"></div>
     </div>
@@ -793,7 +802,8 @@ document.addEventListener("keydown", ev => { if(ev.key === "Escape") document.qu
 let artCtx = null;
 function openCard(deckId, name){
   const e = allEntries(deckId).find(x => x.name === name); if(!e) return;
-  artCtx = {deckId, e}; openModal("art-modal"); renderArt(true);
+  artCtx = {deckId, e}; $("m-search").value = ""; $("m-sets").innerHTML = ""; $("m-count").textContent = "";
+  openModal("art-modal"); renderArt(true);
 }
 async function renderArt(first){
   if(!artCtx) return;
@@ -817,17 +827,25 @@ async function renderArt(first){
   try{ prints = await loadPrints(c); }catch(err){ $("m-prints").innerHTML = `<div class="empty">Drucke konnten nicht geladen werden. Prüfe die Internetverbindung.</div>`; return; }
   if(!artCtx || artCtx.e !== e) return;
   let list = prints.filter(p => p.img && (!$("m-paper").checked || p.games.includes("paper")));
+  // Vorschläge: alle Sets dieser Karte, neueste zuerst
+  const sets = [...new Map(list.map(p => [p.set, p])).values()];
+  $("m-sets").innerHTML = sets.map(p => `<option value="${esc(p.setName)}">${esc(p.set.toUpperCase())} · ${esc(p.rel.slice(0, 4))}</option>`).join("");
+  const total = list.length;
+  const q = $("m-search").value.trim().toLowerCase();
+  if(q) list = list.filter(p => `${p.setName} ${p.set} ${p.rel.slice(0, 4)}`.toLowerCase().includes(q));
+  $("m-count").textContent = q ? `${list.length} von ${total} Drucken` : `${total} Drucke aus ${sets.length} Sets`;
   if($("m-cheap").checked) list = [...list].sort((a, b) => (priceOf(a) ?? 1e9) - (priceOf(b) ?? 1e9));
   $("m-prints").innerHTML = list.length ? list.map(p => `<button class="pr ${p.id === c.id ? "sel" : ""}" data-pid="${p.id}">
       <img loading="lazy" src="${p.small}" alt="">
       <span class="cap">${esc(p.setName)}<br>${esc(p.set.toUpperCase())} #${esc(p.cn)} · ${esc(p.rel.slice(0, 4))}${p.full ? " · Full Art" : ""}<br><b>${fmtEur(priceOf(p))}</b>${p.eur == null && p.eurFoil != null ? " (Foil)" : ""}</span>
-    </button>`).join("") : `<div class="empty">Keine passenden Drucke.</div>`;
+    </button>`).join("") : `<div class="empty">${q ? `Kein Druck aus einem Set mit „${esc(q)}“.` : "Keine passenden Drucke."}</div>`;
   $("m-prints").querySelectorAll("[data-pid]").forEach(b => b.onclick = () => {
     d.picks = d.picks || {}; d.picks[e.name] = b.dataset.pid; commit(); renderArt(false);
   });
 }
 $("m-paper").onchange = () => renderArt(false);
 $("m-cheap").onchange = () => renderArt(false);
+$("m-search").addEventListener("input", () => renderArt(false));
 new MutationObserver(() => { if($("art-modal").hidden) artCtx = null; }).observe($("art-modal"), {attributes:true, attributeFilter:["hidden"]});
 
 /* ================= Import ================= */
