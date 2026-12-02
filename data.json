@@ -653,13 +653,14 @@
     "Forest": "cbe793e4-c034-4a22-929d-d743c0255bf1",
     "Island": "bbeca27a-6c5b-40b9-83a4-a3a2096ff6f8",
     "Mountain": "adf13285-d127-4534-9f49-aa86914da175",
-    "Plains": "f724ae86-b968-4f49-8267-c2c34c22f1b6"
+    "Plains": "f724ae86-b968-4f49-8267-c2c34c22f1b6",
+    "Beast Within": "2baf505b-ea99-470b-ac87-fd4fb8f5f322"
    }
   },
   "aragorn-gemeinschaft-bracket3": {
    "name": "Aragorn Gemeinschaft B3",
    "tag": "Bracket 3 (low)",
-   "list": "Commander\n1 Aragorn, the Uniter\n\nDeck\n1 Delighted Halfling\n1 Birds of Paradise\n1 The Queen of Dale\n1 Pippin, Guard of the Citadel\n1 Prince Imrahil the Fair\n1 Théoden, King of Rohan\n1 Boromir, Warden of the Tower\n1 Faramir, Prince of Ithilien\n1 Arwen, Mortal Queen\n1 Aragorn, Company Leader\n1 Éowyn, Fearless Knight\n1 Éomer, Marshal of Rohan\n1 Erkenbrand, Lord of Westfold\n1 Arcane Signet\n1 Sol Ring\n1 Flowering of the White Tree\n1 Adarkar Wastes\n1 Windswept Heath\n1 Battlefield Forge\n1 Wooded Foothills\n1 Breeding Pool\n1 Brushland\n1 Cavern of Souls\n1 Command Tower\n1 Arid Mesa\n1 Forest\n1 Great Hall of the Citadel\n1 Hallowed Fountain\n1 Flooded Strand\n1 Heroic Intervention\n1 Island\n1 Jetmir's Garden\n1 Karplusan Forest\n1 Ketria Triome\n1 Mana Confluence\n1 Minas Tirith\n1 Mountain\n1 Scalding Tarn\n1 Path to Exile\n1 Plains\n1 Plaza of Heroes\n1 Rally at the Hornburg\n1 Raugrin Triome\n1 Misty Rainforest\n1 Sacred Foundry\n1 Shivan Reef\n1 Spara's Headquarters\n1 Steam Vents\n1 Stomping Ground\n1 Swords to Plowshares\n1 Temple Garden\n1 Unclaimed Territory\n1 Yavimaya Coast\n1 Bard's Company\n1 Bard, King of Dale\n1 Bard the Bowman\n1 Thorin Oakenshield\n1 Gandalf, Party Guest\n1 Éowyn, Shieldmaiden\n1 Aragorn, King of Gondor\n1 Celebrate the Mountain-king\n1 Flame of Anor\n1 Forth Eorlingas!\n1 Éomer, King of Rohan\n1 The Battle of Bywater\n1 Andúril, Flame of the West\n1 Merry, Esquire of Rohan\n1 Galadriel's Dismissal\n1 Faramir, Field Commander\n1 Éowyn, Lady of Rohan\n1 Errand-Rider of Gondor\n1 Frodo Baggins\n1 Many Partings\n1 Arwen Undómiel\n1 Mentor of the Meek\n1 Fiend Hunter\n1 Banishing Light\n1 Wayfarer's Bauble\n1 Elvish Mystic\n1 Esgaroth Garrison\n1 Stern Scolding\n1 Lórien Revealed\n1 Galadriel, Light of Valinor\n1 Aragorn and Arwen, Wed\n1 Samwise Gamgee\n1 Bilbo, Retired Burglar\n1 Rivendell\n1 The Shire\n1 Shire Terrace\n1 The One Ring\n1 Belladonna Took\n1 An Unexpected Party\n1 Bilbo's Gambit\n1 Legolas's Quick Reflexes\n1 Galadriel of Lothlórien\n1 Palantír of Orthanc\n1 Chronicle of Victory\n1 Annie Joins Up\n1 Jetmir, Nexus of Revels\n",
+   "list": "Commander\n1 Aragorn, the Uniter\n\nDeck\n1 Delighted Halfling\n1 Birds of Paradise\n1 The Queen of Dale\n1 Pippin, Guard of the Citadel\n1 Prince Imrahil the Fair\n1 Théoden, King of Rohan\n1 Boromir, Warden of the Tower\n1 Faramir, Prince of Ithilien\n1 Arwen, Mortal Queen\n1 Aragorn, Company Leader\n1 Éowyn, Fearless Knight\n1 Éomer, Marshal of Rohan\n1 Erkenbrand, Lord of Westfold\n1 Arcane Signet\n1 Sol Ring\n1 Flowering of the White Tree\n1 Adarkar Wastes\n1 Windswept Heath\n1 Battlefield Forge\n1 Wooded Foothills\n1 Breeding Pool\n1 Brushland\n1 Cavern of Souls\n1 Command Tower\n1 Arid Mesa\n1 Forest\n1 Great Hall of the Citadel\n1 Hallowed Fountain\n1 Flooded Strand\n1 Heroic Intervention\n1 Island\n1 Jetmir's Garden\n1 Karplusan Forest\n1 Ketria Triome\n1 Mana Confluence\n1 Minas Tirith\n1 Mountain\n1 Scalding Tarn\n1 Path to Exile\n1 Plains\n1 Plaza of Heroes\n1 Rally at the Hornburg\n1 Raugrin Triome\n1 Misty Rainforest\n1 Sacred Foundry\n1 Shivan Reef\n1 Spara's Headquarters\n1 Steam Vents\n1 Stomping Ground\n1 Swords to Plowshares\n1 Temple Garden\n1 Unclaimed Territory\n1 Yavimaya Coast\n1 Bard's Company\n1 Bard, King of Dale\n1 Bard the Bowman\n1 Thorin Oakenshield\n1 Gandalf, Party Guest\n1 Éowyn, Shieldmaiden\n1 Aragorn, King of Gondor\n1 Celebrate the Mountain-king\n1 Flame of Anor\n1 Forth Eorlingas!\n1 Éomer, King of Rohan\n1 The Battle of Bywater\n1 Andúril, Flame of the West\n1 Merry, Esquire of Rohan\n1 Galadriel's Dismissal\n1 Eagles of the North\n1 Faramir, Field Commander\n1 Éowyn, Lady of Rohan\n1 Errand-Rider of Gondor\n1 Frodo Baggins\n1 Gimli, Mournful Avenger\n1 Many Partings\n1 Arwen Undómiel\n1 Mentor of the Meek\n1 Fiend Hunter\n1 Banishing Light\n1 Wayfarer's Bauble\n1 Elvish Mystic\n1 Esgaroth Garrison\n1 Great Gilded Boat\n1 Stern Scolding\n1 Lórien Revealed\n1 Galadriel, Light of Valinor\n1 Aragorn and Arwen, Wed\n1 Samwise Gamgee\n1 Bilbo, Retired Burglar\n1 Rivendell\n1 The Shire\n1 Shire Terrace\n1 The One Ring\n1 Belladonna Took\n1 An Unexpected Party\n1 Bilbo's Gambit\n1 Legolas's Quick Reflexes\n1 Galadriel of Lothlórien\n1 Palantír of Orthanc\n",
    "picks": {
     "Aragorn, the Uniter": "1b868c39-0fdc-4152-991e-3bc60a90d1ec",
     "Arwen Undómiel": "c544e301-13b4-4dec-b65c-d54809bb7736",
@@ -724,8 +725,10 @@
     "Faramir, Field Commander": "008b953a-da2b-4c30-9424-6d6e3e938251",
     "Bilbo, Retired Burglar": "b14d6a77-eb1e-4f1a-ac5c-7513952fd1ce",
     "Frodo Baggins": "741a266c-b2e9-4981-93ef-843cea95ca76",
+    "Gimli, Mournful Avenger": "72778dc1-0d93-4ba8-a194-51df78d4beba",
     "Merry, Esquire of Rohan": "d9d21bce-a381-4c5d-9e0f-b2cdc96a20b6",
-    "Samwise Gamgee": "cd3ecb73-2720-4c1c-8f67-78983f16e584"
+    "Samwise Gamgee": "cd3ecb73-2720-4c1c-8f67-78983f16e584",
+    "Wayfarer's Bauble": "7219d07d-56b3-4522-9552-7f290f2c2176"
    }
   }
  }
