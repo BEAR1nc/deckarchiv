@@ -585,7 +585,7 @@
     "Galadriel of Lothlórien": "9f28ce3f-a82b-4d4c-8803-340873cc5814",
     "Aragorn, King of Gondor": "e8254ddc-2fdf-4920-8843-919e15782195",
     "Galadriel, Light of Valinor": "f485596f-3a23-4714-ad7e-4c493ab1b530",
-    "Sol Ring": "13788423-db82-4e76-83ad-3f812a4d547a",
+    "Sol Ring": "5805f64c-dd88-4e94-8f0a-a01dae67e3ba",
     "Arcane Signet": "e209610d-bd1f-4f81-9a88-a6d8a43fe1c7",
     "Palantír of Orthanc": "a6a887e4-7cee-4107-8a9a-afbfa2e91bdc",
     "The One Ring": "6e817a37-235f-46fd-b857-9003b2264d10",
@@ -649,7 +649,9 @@
    },
    "owned": {
     "Aragorn, the Uniter": 1,
-    "Delighted Halfling": 1
+    "Delighted Halfling": 1,
+    "The Queen of Dale": 1,
+    "Chronicle of Victory": 1
    }
   }
  }
