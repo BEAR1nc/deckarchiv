@@ -13,7 +13,7 @@
 :root{
   --bg:#eceef1; --surface:#ffffff; --surface-2:#f5f6f8; --line:#d6dae0;
   --fg:#1a1d22; --muted:#5e6672; --accent:#9a6a1f; --accent-soft:#f3e7d2; --on-accent:#ffffff;
-  --warn-bg:#fff4d6; --warn-fg:#6b4a00; --danger:#b3261e;
+  --warn-bg:#fff4d6; --warn-fg:#6b4a00; --danger:#b3261e; --ok:#2f7d4a;
   --shadow:0 1px 2px rgba(20,24,30,.08),0 6px 18px rgba(20,24,30,.06);
   --pip-w:#efe7c8; --pip-u:#4f8fd1; --pip-b:#4a4048; --pip-r:#d4553a; --pip-g:#3e9a5c; --pip-c:#a9adb3;
   --font-display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
@@ -23,11 +23,11 @@
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){--bg:#111318;--surface:#1a1d24;--surface-2:#22262f;--line:#2f3440;--fg:#e9e6df;--muted:#9aa1ad;
-  --accent:#d6a650;--accent-soft:#3a2f1d;--on-accent:#17130b;--warn-bg:#3a2f12;--warn-fg:#f1d58c;--danger:#ff8a80;
+  --accent:#d6a650;--accent-soft:#3a2f1d;--on-accent:#17130b;--warn-bg:#3a2f12;--warn-fg:#f1d58c;--danger:#ff8a80;--ok:#5cbf7e;
   --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);--pip-b:#8a7f89;color-scheme:dark}
 }
 :root[data-theme="dark"]{--bg:#111318;--surface:#1a1d24;--surface-2:#22262f;--line:#2f3440;--fg:#e9e6df;--muted:#9aa1ad;
-  --accent:#d6a650;--accent-soft:#3a2f1d;--on-accent:#17130b;--warn-bg:#3a2f12;--warn-fg:#f1d58c;--danger:#ff8a80;
+  --accent:#d6a650;--accent-soft:#3a2f1d;--on-accent:#17130b;--warn-bg:#3a2f12;--warn-fg:#f1d58c;--danger:#ff8a80;--ok:#5cbf7e;
   --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);--pip-b:#8a7f89;color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -107,14 +107,14 @@ main{padding:20px max(16px,3vw) 60px;min-width:0}
 .badge{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:4px;background:var(--surface-2);color:var(--muted);border:1px solid var(--line)}
 
 /* Deckansicht */
-.deck-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 20px;align-items:start;margin-bottom:18px}
+.deck-head{display:grid;grid-template-columns:minmax(0,1fr);gap:16px 20px;align-items:start;margin-bottom:18px}
 .name-wrap{display:flex;flex-direction:column;gap:6px;min-width:0}
 .name-in{font:700 40px/1.05 var(--font-display);text-transform:uppercase;letter-spacing:.01em;background:none;border:1px solid transparent;border-radius:6px;padding:2px 6px;margin-left:-7px;width:100%;min-width:0}
 .name-in:hover{border-color:var(--line)}
 .name-in:focus{border-color:var(--accent);outline:none;background:var(--surface)}
 .meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;color:var(--muted);font-size:13px}
 .meta select{border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:3px 6px;font-size:13px}
-.actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-start}
 .menu{position:relative}
 .menu > summary{list-style:none}
 .menu > summary::-webkit-details-marker{display:none}
@@ -126,8 +126,10 @@ main{padding:20px max(16px,3vw) 60px;min-width:0}
 .seg button{border:0;background:var(--surface);padding:7px 12px;cursor:pointer;font-size:14px}
 .seg button.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
 
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,2fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:26px}
-.stat{background:var(--surface);padding:12px 14px;min-width:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:0;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:26px}
+.stat{background:var(--surface);padding:12px 14px;min-width:0;box-shadow:1px 0 0 var(--line),0 1px 0 var(--line)}
+.stats .stat.wide{grid-column:1/-1}
+.stat .v{white-space:nowrap;font-size:22px}
 .stat .k{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
 .stat .v{font:600 24px/1.2 var(--font-mono);font-variant-numeric:tabular-nums;margin-top:2px}
 .stat .s{font-size:12px;color:var(--muted)}
@@ -157,6 +159,21 @@ main{padding:20px max(16px,3vw) 60px;min-width:0}
 .card:hover{transform:translateY(-3px) scale(1.02)}
 .card img{width:100%;height:100%;border-radius:4.5%/3.3%;display:block;box-shadow:var(--shadow)}
 .card .ph{width:100%;height:100%;border-radius:8px;background:var(--surface);border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;font-size:13px;color:var(--muted)}
+.card .own{position:absolute;top:5.5%;left:5%;z-index:2;min-width:28px;height:28px;padding:0 6px;border-radius:14px;border:2px solid #fff;background:rgba(0,0,0,.45);color:#fff;font:700 13px/1 var(--font-body);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.card .own:hover{background:rgba(0,0,0,.65)}
+.card .own.full{background:var(--ok);font-size:16px}
+.card .own.part{background:var(--accent);color:var(--on-accent)}
+.card.have{outline:3px solid var(--ok);outline-offset:2px}
+.v-of{font-size:15px;color:var(--muted);font-weight:500}
+.own-bar{height:5px;background:var(--surface-2);border-radius:3px;overflow:hidden;margin:6px 0 4px}
+.own-bar span{display:block;height:100%;background:var(--ok)}
+.own-tools{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;margin:-8px 0 22px}
+.own-hint{font-size:13px;color:var(--muted)}
+.own-links{display:flex;gap:14px;margin-left:auto;flex-wrap:wrap}
+.own-td{width:1%;white-space:nowrap}
+.own-chk{width:18px;height:18px;accent-color:var(--ok);cursor:pointer}
+.own-num{width:3.4em;border:1px solid var(--line);background:var(--surface);border-radius:4px;padding:2px 4px;font:inherit}
+.own-of{color:var(--muted);font-size:13px;margin-left:2px}
 .card .qty{position:absolute;top:8%;right:6%;background:var(--accent);color:var(--on-accent);font:600 13px var(--font-mono);padding:2px 7px;border-radius:12px}
 .card .chg{position:absolute;bottom:5%;left:50%;transform:translateX(-50%);background:var(--surface);color:var(--fg);font-size:11px;font-weight:600;padding:2px 8px;border-radius:10px;border:1px solid var(--line);white-space:nowrap}
 
@@ -226,6 +243,7 @@ tr.sec td{background:var(--surface-2);font-family:var(--font-display);font-weigh
   .actions{justify-content:flex-start}
   .menu-pop{left:0;right:auto}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat .v{font-size:21px}
   .stats .stat.wide{grid-column:1/-1}
   .name-in,.ov-head h2{font-size:30px}
   .cards{grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
@@ -529,6 +547,24 @@ function groupOf(e, c){
   if(/Enchantment/.test(t)) return "Verzauberungen";
   return "Nicht gefunden";
 }
+/* Besitz: pro Deck, Anzahl je Karte (Sideboard getrennt) */
+const ownKey = e => (e.sb ? "sb:" : "") + e.name;
+const ownedOf = (id, e) => Math.min(e.qty, (data.decks[id].owned || {})[ownKey(e)] || 0);
+function setOwned(id, e, n){
+  const d = data.decks[id]; d.owned = d.owned || {};
+  n = Math.max(0, Math.min(e.qty, n));
+  if(n) d.owned[ownKey(e)] = n; else delete d.owned[ownKey(e)];
+  if(!Object.keys(d.owned).length) delete d.owned;
+}
+function ownStats(id){
+  let have = 0, total = 0, missEur = 0; const missing = [];
+  for(const e of allEntries(id)){
+    const o = ownedOf(id, e), m = e.qty - o; total += e.qty; have += o;
+    if(m > 0){ missing.push({e, m}); const p = priceOf(cardFor(id, e)); if(p != null) missEur += p * m; }
+  }
+  return {have, total, missEur, missing};
+}
+let ownFilter = "all";
 function deckStats(id){
   let count = 0, price = 0, missingPrice = 0, cmcSum = 0, cmcN = 0, lands = 0, loaded = 0;
   const curve = new Array(8).fill(0);
@@ -547,7 +583,7 @@ function deckStats(id){
 
 /* ================= Navigation ================= */
 let current = decodeURIComponent(location.hash.slice(1)) || "overview";
-function go(id){ current = id; history.replaceState(null, "", "#" + encodeURIComponent(id)); render(); window.scrollTo(0, 0); }
+function go(id){ if(id !== current) ownFilter = "all"; current = id; history.replaceState(null, "", "#" + encodeURIComponent(id)); render(); window.scrollTo(0, 0); }
 window.addEventListener("hashchange", () => { const h = decodeURIComponent(location.hash.slice(1)) || "overview"; if(h !== current){ current = h; render(); } });
 function renderNav(){
   $("nav").innerHTML = `<button data-go="overview" class="${current === "overview" ? "active" : ""}"><span class="home">Übersicht</span></button>` +
@@ -668,18 +704,26 @@ function renderDeck(id){
     sections = GROUPS.filter(g => groups[g].length).map(g => ({title:g, items:groups[g]}));
   }
   const nSets = new Set(es.filter(e => !e.sb).map(e => cardFor(id, e)?.set).filter(Boolean)).size;
+  const os = ownStats(id);
+  if(ownFilter !== "all"){
+    sections = sections.map(sec => ({...sec, items:sec.items.filter(({e}) => ownFilter === "have" ? ownedOf(id, e) > 0 : ownedOf(id, e) < e.qty)})).filter(sec => sec.items.length);
+  }
+  const ownBadge = e => { const o = ownedOf(id, e); return `<button class="own ${o >= e.qty ? "full" : o ? "part" : ""}" data-own="${esc(ownKey(e))}" aria-pressed="${o >= e.qty}" title="${o >= e.qty ? "Vorhanden – klicken zum Entfernen" : "Als vorhanden markieren"}">${o >= e.qty ? "✓" : o ? `${o}/${e.qty}` : ""}</button>`; };
+  const ownCell = e => { const o = ownedOf(id, e);
+    return e.qty > 1 ? `<input type="number" class="own-num" min="0" max="${e.qty}" value="${o}" data-ownnum="${esc(ownKey(e))}" aria-label="Anzahl vorhanden: ${esc(e.name)}"><span class="own-of">/${e.qty}</span>`
+                     : `<input type="checkbox" class="own-chk" data-ownchk="${esc(ownKey(e))}" ${o ? "checked" : ""} aria-label="Vorhanden: ${esc(e.name)}">`; };
 
   let body;
   if(view === "grid"){
     body = sections.map(sec => `<section class="group"><h3>${esc(sec.title)}<span>${cnt(sec.items)}</span>${sec.sub ? `<small>${esc(sec.sub)}</small>` : ""}</h3><div class="cards">${
-      sec.items.map(({e, c}) => `<button class="card" data-card="${esc(e.name)}" title="${esc(e.name)}">${
+      sec.items.map(({e, c}) => `<div class="card ${ownedOf(id, e) >= e.qty ? "have" : ""}" role="button" tabindex="0" data-card="${esc(e.name)}" title="${esc(e.name)}">${ownBadge(e)}${
         c && c.img ? `<img loading="lazy" src="${c.img}" alt="${esc(e.name)}">` : `<div class="ph">${esc(e.name)}</div>`
-      }${e.qty > 1 ? `<span class="qty">×${e.qty}</span>` : ""}${d.picks && d.picks[e.name] && c ? `<span class="chg">${esc(c.set.toUpperCase())}</span>` : ""}</button>`).join("")
+      }${e.qty > 1 ? `<span class="qty">×${e.qty}</span>` : ""}${d.picks && d.picks[e.name] && c ? `<span class="chg">${esc(c.set.toUpperCase())}</span>` : ""}</div>`).join("")
     }</div></section>`).join("");
   }else{
-    body = `<div class="tbl-wrap"><table><thead><tr><th class="num">#</th><th>Karte</th><th>Kosten</th><th>Druck</th><th class="num">Preis</th><th>Kaufen</th></tr></thead><tbody>${
-      sections.map(sec => `<tr class="sec"><td colspan="6">${esc(sec.title)} (${cnt(sec.items)})${sec.sub ? ` · ${esc(sec.sub)}` : ""}</td></tr>` + sec.items.map(({e, c}) => `<tr class="rowc" data-card="${esc(e.name)}">
-        <td class="num">${e.qty}</td><td>${esc(e.name)}</td><td class="mana">${esc(c ? c.mana : "")}</td>
+    body = `<div class="tbl-wrap"><table><thead><tr><th>Habe</th><th class="num">#</th><th>Karte</th><th>Kosten</th><th>Druck</th><th class="num">Preis</th><th>Kaufen</th></tr></thead><tbody>${
+      sections.map(sec => `<tr class="sec"><td colspan="7">${esc(sec.title)} (${cnt(sec.items)})${sec.sub ? ` · ${esc(sec.sub)}` : ""}</td></tr>` + sec.items.map(({e, c}) => `<tr class="rowc" data-card="${esc(e.name)}">
+        <td class="own-td" data-stop>${ownCell(e)}</td><td class="num">${e.qty}</td><td>${esc(e.name)}</td><td class="mana">${esc(c ? c.mana : "")}</td>
         <td>${c ? esc(c.setName) + " · " + esc(c.set.toUpperCase()) + " " + esc(c.cn) : "–"}</td>
         <td class="num">${fmtEur(priceOf(c) != null ? priceOf(c) * e.qty : null)}</td>
         <td><a href="${(c && c.cm) || cmSearch(e.name)}" target="_blank" rel="noopener" data-stop>Cardmarket</a></td></tr>`).join("")).join("")
@@ -715,6 +759,9 @@ function renderDeck(id){
     <div class="stat"><div class="k">Karten</div><div class="v">${st.count}</div><div class="s">${st.lands} Länder${isCmdr(id) ? "" : " · Hauptdeck"}</div></div>
     <div class="stat"><div class="k">Ø Manawert</div><div class="v">${st.avg.toFixed(2)}</div><div class="s">${isCmdr(id) ? "ohne Länder & Commander" : "ohne Länder & Sideboard"}</div></div>
     <div class="stat"><div class="k">Preis</div><div class="v">${fmtEur(st.price)}</div><div class="s">${st.missingPrice ? st.missingPrice + " ohne Preis" : "Cardmarket-Trend"}</div></div>
+    <div class="stat"><div class="k">Vorhanden</div><div class="v">${os.have}<span class="v-of">/${os.total}</span></div>
+      <div class="own-bar"><span style="width:${os.total ? os.have / os.total * 100 : 0}%"></span></div>
+      <div class="s">${os.missing.length ? `Fehlt: ${fmtEur(os.missEur)}` : "Komplett"}</div></div>
     <div class="stat"><div class="k">Typen</div><div class="s" style="margin-top:4px;line-height:1.6">${GROUPS.filter(g => g !== "Commander" && g !== "Sideboard" && groups[g].length).map(g => `${g} <b>${cnt(groups[g])}</b>`).join(" · ")}</div></div>
     <div class="stat wide"><div class="k">Manakurve</div>
       <div class="curve">${st.curve.map(n => `<div class="b"><span class="n">${n || ""}</span><div class="bar" style="height:${(n / max) * 100}%"></div></div>`).join("")}</div>
@@ -725,6 +772,14 @@ function renderDeck(id){
     <div class="gc-head"><h3>Game Changer <span>${gcs.length}</span></h3><span class="gc-hint ${gcs.length > 3 ? "hi" : ""}">${gcHint(gcs.length)}</span></div>
     ${gcs.length ? `<div class="gc-list">${gcs.map(e => `<button class="gc-chip" data-card="${esc(e.name)}">${esc(e.name)}</button>`).join("")}</div>` : `<p class="gc-none">Keine Game Changer in diesem Deck.</p>`}
   </section>` : ""}
+  <div class="own-tools">
+    <div class="seg" role="group" aria-label="Karten filtern"><button data-own-filter="all" class="${ownFilter === "all" ? "on" : ""}">Alle</button><button data-own-filter="miss" class="${ownFilter === "miss" ? "on" : ""}">Fehlt (${os.missing.reduce((s, x) => s + x.m, 0)})</button><button data-own-filter="have" class="${ownFilter === "have" ? "on" : ""}">Habe (${os.have})</button></div>
+    <span class="own-hint">Kreis oben links auf der Karte anklicken, um sie als vorhanden zu markieren.</span>
+    <span class="own-links">${os.missing.length ? `<button class="linkbtn" id="own-copy">Fehlende kopieren</button>` : ""}
+      ${os.missing.length ? `<button class="linkbtn" id="own-all">Alle abhaken</button>` : ""}
+      ${os.have ? `<button class="linkbtn" id="own-reset">Häkchen entfernen</button>` : ""}</span>
+  </div>
+  ${ownFilter !== "all" && !sections.length ? `<p class="empty">${ownFilter === "miss" ? "Du hast alle Karten dieses Decks." : "Noch keine Karte abgehakt."}</p>` : ""}
   ${body}`;
 
   const inp = $("deck-name");
@@ -738,7 +793,22 @@ function renderDeck(id){
   $("picks-reset") && ($("picks-reset").onclick = () => { d.picks = {}; commit(); });
   $("main").querySelectorAll("[data-view]").forEach(b => b.onclick = () => { view = b.dataset.view; save(VIEW_KEY, view); render(); });
   $("main").querySelectorAll("[data-group]").forEach(b => b.onclick = () => { groupBy = b.dataset.group; save(GROUPBY_KEY, groupBy); render(); });
-  $("main").querySelectorAll("[data-card]").forEach(el => el.addEventListener("click", ev => { if(ev.target.closest("[data-stop]")) return; openCard(id, el.dataset.card); }));
+  $("main").querySelectorAll("[data-card]").forEach(el => {
+    el.addEventListener("click", ev => { if(ev.target.closest("[data-stop], [data-own]")) return; openCard(id, el.dataset.card); });
+    el.addEventListener("keydown", ev => { if((ev.key === "Enter" || ev.key === " ") && ev.target === el){ ev.preventDefault(); openCard(id, el.dataset.card); } });
+  });
+  const entryByKey = k => es.find(e => ownKey(e) === k);
+  const keepScroll = fn => { const y = window.scrollY; fn(); commit(); window.scrollTo(0, y); };
+  $("main").querySelectorAll("[data-own]").forEach(b => b.onclick = ev => {
+    ev.stopPropagation(); const e = entryByKey(b.dataset.own);
+    keepScroll(() => setOwned(id, e, ownedOf(id, e) >= e.qty ? 0 : e.qty));
+  });
+  $("main").querySelectorAll("[data-ownchk]").forEach(c => c.onchange = () => { const e = entryByKey(c.dataset.ownchk); keepScroll(() => setOwned(id, e, c.checked ? e.qty : 0)); });
+  $("main").querySelectorAll("[data-ownnum]").forEach(c => c.onchange = () => { const e = entryByKey(c.dataset.ownnum); keepScroll(() => setOwned(id, e, parseInt(c.value) || 0)); });
+  $("main").querySelectorAll("[data-own-filter]").forEach(b => b.onclick = () => { ownFilter = b.dataset.ownFilter; render(); });
+  $("own-copy") && ($("own-copy").onclick = () => copyText(os.missing.map(({e, m}) => `${m} ${e.name}`).join("\n") + "\n"));
+  $("own-all") && ($("own-all").onclick = () => keepScroll(() => es.forEach(e => setOwned(id, e, e.qty))));
+  $("own-reset") && ($("own-reset").onclick = ev => armButton(ev.currentTarget, "Alle Häkchen entfernen?", () => keepScroll(() => { delete d.owned; })));
   $("edit-list").onclick = () => openImport(id);
   $("copy").onclick = () => copyText(exportText(id));
   $("dl").onclick = () => downloadFile(slug(d.name) + ".txt", exportText(id), "text/plain");
