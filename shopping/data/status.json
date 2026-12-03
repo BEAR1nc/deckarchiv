@@ -107,7 +107,7 @@
   "last_ok": "2026-12-03",
   "note": null,
   "count": 41,
-  "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://pokeboka.ch/api/public/shop-products",
+  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://pokeboka.ch/api/public/shop-products",
   "last_try": "2026-12-03"
  },
  "Softridge": {
@@ -156,7 +156,7 @@
   "last_ok": "2026-11-26",
   "note": null,
   "last_try": "2026-12-03",
-  "error": "RuntimeError: keine Produkte gefunden (letzte Antwort: {'status': 200, 'size': 480331, 'url': 'https://www.twomoons.ch/search?search=magic+display&p=1', 'title': ''})",
+  "error": "RuntimeError: keine Produkte gefunden (letzte Antwort: {'status': 200, 'size': 480285, 'url': 'https://www.twomoons.ch/search?search=magic+display&p=1', 'title': ''})",
   "count": 26
  },
  "edujeu": {
@@ -209,7 +209,7 @@
   "error": null
  },
  "_meta": {
-  "updated": "2026-12-03T14:24+00:00",
+  "updated": "2026-12-03T14:29+00:00",
   "shops": [
    {
     "name": "Cards & Dice",
