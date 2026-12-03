@@ -33,7 +33,7 @@ Ohne Token geht es auch: „data.json herunterladen“ und die Datei im Reposito
 
 ## Shopping (MTG-Display-Preise)
 
-Unterseite `shopping/`: Preisvergleich der englischen Play-, Set- und Collector-Booster-Displays bei Schweizer Händlern, inklusive Excel-Download.
+Unterseite `shopping/`: Preisvergleich der englischen Play-, Draft-, Set- und Collector-Booster-Displays bei Schweizer Händlern, inklusive Excel-Download.
 
 - `scraper/`: liest die Shops aus (`scrape.py`), erkennt Edition/Typ/Sprache (`normalize.py`) und erstellt die Excel-Datei (`excel.py`).
 - `.github/workflows/shopping.yml`: läuft täglich und speichert die neuen Preise in `shopping/data/`. Manuell starten: GitHub → Actions → «Shopping-Preise aktualisieren» → «Run workflow».

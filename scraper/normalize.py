@@ -79,7 +79,7 @@ def add_scryfall_sets(scry_sets):
         known.add(key)
 
 
-EXCL = re.compile(r'draft|jumpstart|jumstart|beyond booster|epilog|scene box|commander[- ]?deck|special edition|\(4 decks\)|display - 4 stk|4 booster|bundle|binder|prerelease|theme deck|beginner', re.I)
+EXCL = re.compile(r'draft night|jumpstart|jumstart|beyond booster|epilog|scene box|commander[- ]?deck|special edition|\(4 decks\)|display - 4 stk|4 booster|bundle|binder|prerelease|theme deck|beginner', re.I)
 
 GERMAN_HINT = re.compile(r'zersplittert|lorwyns finsternis|geheimnisse|der hobbit|ätherdrift|grundstein|am rande|drachensturm|mord in|haus des|marsch der|herr der elemente|sammler|outlaws von|wildnis|dominarias bund|strassen von|straßen von|krieg der|mitternachtsjagd|blutroter|abenteuer in|verlorenen höhlen|jenseits des', re.I)
 
@@ -102,12 +102,13 @@ def find_type(t, setname):
         return 'Collector'
     if re.search(r'set[- ]?booster|set display|set boosterbox|\| set \|', tl):
         return 'Set'
+    if re.search(r'draft', tl):
+        return 'Draft'
     if re.search(r'\bplay\b|play-?booster|booster de jeu|game booster|boosters de jeu', tl):
         return 'Play'
     # generic "Booster Display/Box" -> Play only in Play-Booster era
-    if ORDER.get(setname, '0000') >= PLAY_ERA_START:
-        return 'Play'
-    return None
+    # vor Murders at Karlov Manor war das normale Display ein Draft-Display
+    return 'Play' if ORDER.get(setname, '0000') >= PLAY_ERA_START else 'Draft'
 
 
 def find_lang(t, default):
@@ -158,7 +159,7 @@ def normalize(shop, deflang, items):
         if not pr or pr < 20:
             continue
         # Plausibilität: Einzelbooster, die fälschlich als Display gelistet sind, aussortieren
-        if (ty == 'Collector' and pr < 120) or (ty in ('Play', 'Set') and pr < 50):
+        if (ty == 'Collector' and pr < 120) or (ty in ('Play', 'Draft', 'Set') and pr < 50):
             continue
         lang = find_lang(title, deflang)
         if lang == 'andere':

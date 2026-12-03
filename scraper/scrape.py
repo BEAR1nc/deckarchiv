@@ -29,7 +29,7 @@ S.headers.update({
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',
     'Accept-Language': 'de-CH,de;q=0.9,en;q=0.8',
 })
-EXCL_JS = re.compile(r'draft|jumpstart|beyond|epilog|commander[- ]?deck|bundle|prerelease|case|karton|faltbox|deck ?box|sleeve|hülle|leer|empty|starter|collection|gift|scene box|single booster|einzel|foil|near mint|played|acryl|unsanctioned', re.I)
+EXCL_JS = re.compile(r'draft night|jumpstart|beyond|epilog|commander[- ]?deck|bundle|prerelease|case|karton|faltbox|deck ?box|sleeve|hülle|leer|empty|starter|collection|gift|scene box|single booster|einzel|foil|near mint|played|acryl|unsanctioned', re.I)
 
 
 LAST = {}
@@ -318,7 +318,7 @@ def twomoons():
                     continue
                 nm = b.select_one('.product-name')
                 props = re.sub(r'\s+', ' ', ' '.join(str(x) for x in b.find_all(string=re.compile(r'\|'))))
-                m = re.search(r'Booster Box ?\| ?(Play|Collector|Set) ?\| ?(\w+)', props)
+                m = re.search(r'Booster Box ?\| ?(Play|Draft|Collector|Set) ?\| ?(\w+)', props)
                 if not nm or not m:
                     continue
                 prices = re.findall(r'CHF\s?([\d\'.]+)', txt)

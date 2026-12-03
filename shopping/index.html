@@ -115,7 +115,7 @@ th.sum{background:var(--accent-soft)!important}
     <div class="head">
       <div>
         <h2>MTG-Displays</h2>
-        <p id="sub">Play-, Set- und Collector-Booster-Displays (Englisch) bei Schweizer Händlern</p>
+        <p id="sub">Play-, Draft-, Set- und Collector-Booster-Displays (Englisch) bei Schweizer Händlern</p>
       </div>
       <a class="btn primary" href="MTG_Display_Preisvergleich_EN.xlsx" download>Excel herunterladen</a>
     </div>
@@ -136,8 +136,8 @@ th.sum{background:var(--accent-soft)!important}
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const chf = n => n.toLocaleString("de-CH", {minimumFractionDigits:2, maximumFractionDigits:2});
-const TYPES = [["all","Alle"],["Play","Play"],["Collector","Collector"],["Set","Set"]];
-const TORD = {Play:0, Set:1, Collector:2};
+const TYPES = [["all","Alle"],["Play","Play"],["Draft","Draft"],["Collector","Collector"],["Set","Set"]];
+const TORD = {Play:0, Draft:1, Set:2, Collector:3};
 let OFFERS = [], STATUS = {}, SHOPS = [], ftype = "all";
 
 /* Farbschema (gleich wie Deckarchiv) */
@@ -207,7 +207,7 @@ function render(){
   }
   if(!list.length) h += `<tr><td class="l" colspan="${shops.length + 5}">Keine Angebote für diese Auswahl.</td></tr>`;
   $("tbl").innerHTML = h + "</tbody>";
-  $("sub").textContent = `${list.length} Displays · ${shops.length} Shops · Play-, Set- und Collector-Booster (Englisch)`;
+  $("sub").textContent = `${list.length} Displays · ${shops.length} Shops · Play-, Draft-, Set- und Collector-Booster (Englisch)`;
 }
 
 function renderStatus(){

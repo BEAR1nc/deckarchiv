@@ -7,7 +7,7 @@ from openpyxl.formatting.rule import FormulaRule
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 
-TYPE_ORDER = {'Play': 0, 'Set': 1, 'Collector': 2}
+TYPE_ORDER = {'Play': 0, 'Draft': 1, 'Set': 2, 'Collector': 3}
 ARIAL = 'Arial'
 F = Font(name=ARIAL, size=10)
 FB = Font(name=ARIAL, size=10, bold=True)
