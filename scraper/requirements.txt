@@ -1,3 +1,4 @@
+# Täglicher Preisabgleich MTG-Displays
 requests
 beautifulsoup4
 openpyxl
