@@ -14477,17 +14477,6 @@
 },
 {
 "shop": "TwoMoons",
-"title": "Aetherdrift Collector Booster Display (EN)",
-"set": "Aetherdrift",
-"type": "Collector",
-"lang": "EN",
-"price": 319.9,
-"avail": true,
-"release": "2025-02",
-"stand": "2026-11-26"
-},
-{
-"shop": "TwoMoons",
 "title": "Aetherdrift Play Booster Display (EN)",
 "set": "Aetherdrift",
 "type": "Play",
@@ -14495,7 +14484,7 @@
 "price": 139.9,
 "avail": true,
 "release": "2025-02",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
@@ -14506,7 +14495,7 @@
 "price": 169.9,
 "avail": true,
 "release": "2025-11",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
@@ -14517,7 +14506,18 @@
 "price": 164.9,
 "avail": true,
 "release": "2024-11",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
+},
+{
+"shop": "TwoMoons",
+"title": "Future Sight Draft Booster Display (EN)",
+"set": "Future Sight",
+"type": "Draft",
+"lang": "EN",
+"price": 1499.9,
+"avail": true,
+"release": "2007-05",
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
@@ -14528,7 +14528,7 @@
 "price": 199.9,
 "avail": true,
 "release": "2025-01",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
@@ -14539,18 +14539,18 @@
 "price": 189.9,
 "avail": true,
 "release": "2026-01",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
-"title": "Marvel's Spider-Man Play Booster Display (DE)",
-"set": "Marvel's Spider-Man",
+"title": "Marvel Super Heroes Display Play Play Booster Display (EN)",
+"set": "Marvel Super Heroes",
 "type": "Play",
-"lang": "DE",
-"price": 99.9,
+"lang": "EN",
+"price": 129.9,
 "avail": true,
-"release": "2025-09",
-"stand": "2026-11-26"
+"release": "2026-06",
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
@@ -14561,7 +14561,7 @@
 "price": 169.9,
 "avail": true,
 "release": "2025-09",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
@@ -14572,40 +14572,18 @@
 "price": 299.9,
 "avail": true,
 "release": "2024-06",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
-"title": "Modern Horizons III Play Booster Display (EN)",
-"set": "Modern Horizons 3",
-"type": "Play",
-"lang": "EN",
-"price": 369.9,
-"avail": true,
-"release": "2024-06",
-"stand": "2026-11-26"
-},
-{
-"shop": "TwoMoons",
-"title": "Murders at Karlov Manor Collector Booster Display (Murders)",
+"title": "Murders at Karlov Manor Collector Booster Display (DE)",
 "set": "Murders at Karlov Manor",
 "type": "Collector",
-"lang": "k.A.",
+"lang": "DE",
 "price": 269.9,
 "avail": true,
 "release": "2024-02",
-"stand": "2026-11-26"
-},
-{
-"shop": "TwoMoons",
-"title": "Murders at Karlov Manor Play Booster Display (Murders)",
-"set": "Murders at Karlov Manor",
-"type": "Play",
-"lang": "k.A.",
-"price": 159.9,
-"avail": true,
-"release": "2024-02",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
@@ -14616,7 +14594,18 @@
 "price": 149.9,
 "avail": true,
 "release": "2024-04",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
+},
+{
+"shop": "TwoMoons",
+"title": "Ravnica Remastered Draft Booster Display (DE)",
+"set": "Ravnica Remastered",
+"type": "Draft",
+"lang": "DE",
+"price": 199.9,
+"avail": true,
+"release": "2024-01",
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
@@ -14627,7 +14616,7 @@
 "price": 149.9,
 "avail": true,
 "release": "2026-10",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
@@ -14638,29 +14627,7 @@
 "price": 139.9,
 "avail": true,
 "release": "2026-04",
-"stand": "2026-11-26"
-},
-{
-"shop": "TwoMoons",
-"title": "Magic: The Gathering Star Trek Collector Booster Display (EN)",
-"set": "Star Trek",
-"type": "Collector",
-"lang": "EN",
-"price": 459.9,
-"avail": true,
-"release": "2026-11",
-"stand": "2026-11-26"
-},
-{
-"shop": "TwoMoons",
-"title": "Magic: The Gathering Star Trek Play Booster Display (DE)",
-"set": "Star Trek",
-"type": "Play",
-"lang": "DE",
-"price": 149.9,
-"avail": true,
-"release": "2026-11",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
@@ -14671,7 +14638,7 @@
 "price": 149.9,
 "avail": true,
 "release": "2026-11",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
@@ -14682,7 +14649,7 @@
 "price": 249.9,
 "avail": true,
 "release": "2021-04",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
@@ -14693,18 +14660,7 @@
 "price": 199.9,
 "avail": true,
 "release": "2025-04",
-"stand": "2026-11-26"
-},
-{
-"shop": "TwoMoons",
-"title": "Teenage Mutant Ninja Turtles Collector Booster Display (DE)",
-"set": "Teenage Mutant Ninja Turtles",
-"type": "Collector",
-"lang": "DE",
-"price": 379.9,
-"avail": true,
-"release": "2026-03",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
@@ -14715,51 +14671,40 @@
 "price": 399.9,
 "avail": true,
 "release": "2026-03",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
-"title": "Teenage Mutant Ninja Turtles Play Booster Display (DE)",
-"set": "Teenage Mutant Ninja Turtles",
-"type": "Play",
-"lang": "DE",
-"price": 89.9,
-"avail": true,
-"release": "2026-03",
-"stand": "2026-11-26"
-},
-{
-"shop": "TwoMoons",
-"title": "Teenage Mutant Ninja Turtles Play Booster Display (EN)",
-"set": "Teenage Mutant Ninja Turtles",
+"title": "The Hobbit Play Display Play Booster Display (EN)",
+"set": "The Hobbit",
 "type": "Play",
 "lang": "EN",
-"price": 64.9,
-"avail": true,
-"release": "2026-03",
-"stand": "2026-11-26"
-},
-{
-"shop": "TwoMoons",
-"title": "Magic the Gathering: The Hobbit Collector Booster Display (JP)",
-"set": "The Hobbit",
-"type": "Collector",
-"lang": "JP",
-"price": 549.9,
+"price": 169.9,
 "avail": true,
 "release": "2026-08",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
 },
 {
 "shop": "TwoMoons",
-"title": "Wilds of Eldraine Set Booster Display (EN)",
-"set": "Wilds of Eldraine",
+"title": "The Lost Caverns of Ixalan Set Booster Display (EN)",
+"set": "The Lost Caverns of Ixalan",
 "type": "Set",
 "lang": "EN",
-"price": 379.9,
+"price": 339.9,
+"avail": true,
+"release": "2023-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "TwoMoons",
+"title": "Wilds of Eldraine Draft Booster Display (EN)",
+"set": "Wilds of Eldraine",
+"type": "Draft",
+"lang": "EN",
+"price": 349.9,
 "avail": true,
 "release": "2023-09",
-"stand": "2026-11-26"
+"stand": "2026-12-03"
 },
 {
 "shop": "World of Games",
