@@ -1,6 +1,28 @@
 [
 {
 "shop": "CARAB",
+"title": "Adventures in the Forgotten Realms - Draft-Booster Display {Deutsch}",
+"set": "Adventures in the Forgotten Realms",
+"type": "Draft",
+"lang": "DE",
+"price": 229.9,
+"avail": true,
+"release": "2021-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
+"title": "Adventures in the Forgotten Realms - Draft-Booster Display {English}",
+"set": "Adventures in the Forgotten Realms",
+"type": "Draft",
+"lang": "EN",
+"price": 229.9,
+"avail": true,
+"release": "2021-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
 "title": "Magic the Gathering - Aetherdrift - Collector-Booster Display {None}",
 "set": "Aetherdrift",
 "type": "Collector",
@@ -144,6 +166,39 @@
 },
 {
 "shop": "CARAB",
+"title": "Dominaria Remastered - Draft-Booster Display {Deutsch}",
+"set": "Dominaria Remastered",
+"type": "Draft",
+"lang": "DE",
+"price": 249.9,
+"avail": true,
+"release": "2023-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
+"title": "Dominaria Remastered - Draft-Booster Display {English}",
+"set": "Dominaria Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 349.9,
+"avail": true,
+"release": "2023-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
+"title": "Dominaria United - Draft-Booster Display {Deutsch}",
+"set": "Dominaria United",
+"type": "Draft",
+"lang": "DE",
+"price": 149.9,
+"avail": true,
+"release": "2022-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
 "title": "Magic the Gathering - Duskmourn: House of Horrors - Collector-Booster Display {English}",
 "set": "Duskmourn: House of Horror",
 "type": "Collector",
@@ -254,6 +309,17 @@
 },
 {
 "shop": "CARAB",
+"title": "Ikoria: Lair of Behemoths - Draft-Booster Display {Japanisch}",
+"set": "Ikoria: Lair of Behemoths",
+"type": "Draft",
+"lang": "JP",
+"price": 139.9,
+"avail": true,
+"release": "2020-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
 "title": "Magic the Gathering - Innistrad Remastered - Collector Display {English}",
 "set": "Innistrad Remastered",
 "type": "Collector",
@@ -276,6 +342,17 @@
 },
 {
 "shop": "CARAB",
+"title": "Innistrad: Crimson Vow - Draft-Booster Display {English}",
+"set": "Innistrad: Crimson Vow",
+"type": "Draft",
+"lang": "EN",
+"price": 129.9,
+"avail": true,
+"release": "2021-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
 "title": "Innistrad: Crimson Vow - Set-Booster Display {Deutsch}",
 "set": "Innistrad: Crimson Vow",
 "type": "Set",
@@ -287,11 +364,44 @@
 },
 {
 "shop": "CARAB",
+"title": "Innistrad: Double Feature - Draft-Booster Display {None}",
+"set": "Innistrad: Double Feature",
+"type": "Draft",
+"lang": "k.A.",
+"price": 159.99,
+"avail": true,
+"release": "2022-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
 "title": "Innistrad: Midnight Hunt - Collector-Booster Display {English}",
 "set": "Innistrad: Midnight Hunt",
 "type": "Collector",
 "lang": "EN",
 "price": 239.9,
+"avail": true,
+"release": "2021-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
+"title": "Innistrad: Midnight Hunt - Draft-Booster Display {Deutsch}",
+"set": "Innistrad: Midnight Hunt",
+"type": "Draft",
+"lang": "DE",
+"price": 119.9,
+"avail": true,
+"release": "2021-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
+"title": "Innistrad: Midnight Hunt - Draft-Booster Display {English}",
+"set": "Innistrad: Midnight Hunt",
+"type": "Draft",
+"lang": "EN",
+"price": 119.9,
 "avail": true,
 "release": "2021-09",
 "stand": "2026-12-03"
@@ -327,6 +437,17 @@
 "price": 239.9,
 "avail": true,
 "release": "2021-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
+"title": "Khans of Tarkir - Booster Display {Japanisch}",
+"set": "Khans of Tarkir",
+"type": "Draft",
+"lang": "JP",
+"price": 109.9,
+"avail": true,
+"release": "2014-09",
 "stand": "2026-12-03"
 },
 {
@@ -380,6 +501,17 @@
 "type": "Collector",
 "lang": "EN",
 "price": 799.9,
+"avail": true,
+"release": "2023-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
+"title": "March of the Machine - Draft-Booster Display {Deutsch}",
+"set": "March of the Machine",
+"type": "Draft",
+"lang": "DE",
+"price": 149.9,
 "avail": true,
 "release": "2023-04",
 "stand": "2026-12-03"
@@ -661,6 +793,28 @@
 },
 {
 "shop": "CARAB",
+"title": "Streets of New Capenna - Draft-Booster Display {Presale | Deutsch}",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "DE",
+"price": 119.9,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
+"title": "Streets of New Capenna - Draft-Booster Display {Deutsch}",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "DE",
+"price": 119.9,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
 "title": "Streets of New Capenna - Set-Booster Display {Deutsch}",
 "set": "Streets of New Capenna",
 "type": "Set",
@@ -679,6 +833,28 @@
 "price": 129.9,
 "avail": true,
 "release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
+"title": "Strixhaven: School of Mages - Draft-Booster Display {Deutsch}",
+"set": "Strixhaven: School of Mages",
+"type": "Draft",
+"lang": "DE",
+"price": 159.9,
+"avail": true,
+"release": "2021-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
+"title": "Strixhaven: School of Mages - Draft-Booster Display {English}",
+"set": "Strixhaven: School of Mages",
+"type": "Draft",
+"lang": "EN",
+"price": 159.9,
+"avail": true,
+"release": "2021-04",
 "stand": "2026-12-03"
 },
 {
@@ -815,6 +991,17 @@
 },
 {
 "shop": "CARAB",
+"title": "MTG - The Lord of the Rings: Tales of Middle-earth - Draft-Booster Display {English}",
+"set": "The Lord of the Rings: Tales of Middle-earth",
+"type": "Draft",
+"lang": "EN",
+"price": 319.9,
+"avail": true,
+"release": "2023-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
 "title": "MTG - The Lord of the Rings: Tales of Middle-earth - Set-Booster Display {English}",
 "set": "The Lord of the Rings: Tales of Middle-earth",
 "type": "Set",
@@ -833,6 +1020,39 @@
 "price": 1299.9,
 "avail": true,
 "release": "2023-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
+"title": "Time Spiral Remastered - Draft-Booster Display {English}",
+"set": "Time Spiral Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 259.9,
+"avail": true,
+"release": "2021-03",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
+"title": "War of the Spark - Display {Japanisch}",
+"set": "War of the Spark",
+"type": "Draft",
+"lang": "JP",
+"price": 149.99,
+"avail": true,
+"release": "2019-05",
+"stand": "2026-12-03"
+},
+{
+"shop": "CARAB",
+"title": "Magic the Gathering - Wilds of Eldraine - Draft-Booster Display {English}",
+"set": "Wilds of Eldraine",
+"type": "Draft",
+"lang": "EN",
+"price": 299.9,
+"avail": true,
+"release": "2023-09",
 "stand": "2026-12-03"
 },
 {
@@ -1112,6 +1332,28 @@
 },
 {
 "shop": "Cardmaniac",
+"title": "Magic: The Gathering - Commander Masters Draft-Booster Display {Deutsch}",
+"set": "Commander Masters",
+"type": "Draft",
+"lang": "DE",
+"price": 299.9,
+"avail": false,
+"release": "2023-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "Cardmaniac",
+"title": "Magic: The Gathering - Commander Masters Draft-Booster Display {Englisch}",
+"set": "Commander Masters",
+"type": "Draft",
+"lang": "EN",
+"price": 299.9,
+"avail": false,
+"release": "2023-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "Cardmaniac",
 "title": "Magic: The Gathering - Commander Masters Set-Booster Display",
 "set": "Commander Masters",
 "type": "Set",
@@ -1119,6 +1361,17 @@
 "price": 419.9,
 "avail": false,
 "release": "2023-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "Cardmaniac",
+"title": "Magic: The Gathering - Dominarias Bund Draft Booster Display",
+"set": "Dominaria United",
+"type": "Draft",
+"lang": "DE",
+"price": 119.9,
+"avail": false,
+"release": "2022-09",
 "stand": "2026-12-03"
 },
 {
@@ -1310,6 +1563,28 @@
 },
 {
 "shop": "Cardmaniac",
+"title": "Magic: The Gathering - Kamigawa: Neon Dynasty Draft Booster Display {Deutsch}",
+"set": "Kamigawa: Neon Dynasty",
+"type": "Draft",
+"lang": "DE",
+"price": 119.9,
+"avail": false,
+"release": "2022-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Cardmaniac",
+"title": "Magic: The Gathering - Kamigawa: Neon Dynasty Draft Booster Display {Englisch}",
+"set": "Kamigawa: Neon Dynasty",
+"type": "Draft",
+"lang": "EN",
+"price": 119.9,
+"avail": false,
+"release": "2022-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Cardmaniac",
 "title": "Magic: The Gathering - Kamigawa: Neon-Dynastie Set-Booster-Display",
 "set": "Kamigawa: Neon Dynasty",
 "type": "Set",
@@ -1348,6 +1623,28 @@
 "type": "Collector",
 "lang": "DE",
 "price": 229.9,
+"avail": false,
+"release": "2023-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Cardmaniac",
+"title": "Magic: The Gathering - Marsch der Maschine Draft Booster Display {Deutsch}",
+"set": "March of the Machine",
+"type": "Draft",
+"lang": "DE",
+"price": 119.9,
+"avail": false,
+"release": "2023-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Cardmaniac",
+"title": "Magic: The Gathering - Marsch der Maschine Draft Booster Display {Englisch}",
+"set": "March of the Machine",
+"type": "Draft",
+"lang": "EN",
+"price": 119.9,
 "avail": false,
 "release": "2023-04",
 "stand": "2026-12-03"
@@ -1541,6 +1838,17 @@
 },
 {
 "shop": "Cardmaniac",
+"title": "Magic: The Gathering - Phyrexia: Alles wird eins Draft Booster Display",
+"set": "Phyrexia: All Will Be One",
+"type": "Draft",
+"lang": "EN",
+"price": 119.9,
+"avail": false,
+"release": "2023-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Cardmaniac",
 "title": "Magic: The Gathering - Ravnica Remastered Collector Booster Display",
 "set": "Ravnica Remastered",
 "type": "Collector",
@@ -1717,6 +2025,17 @@
 },
 {
 "shop": "Cardmaniac",
+"title": "Magic: The Gathering - Krieg der Brüder Draft Booster Display",
+"set": "The Brothers' War",
+"type": "Draft",
+"lang": "DE",
+"price": 119.9,
+"avail": false,
+"release": "2022-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Cardmaniac",
 "title": "Magic: The Gathering – Der Hobbit™ Play-Booster-Display {Deutsch}",
 "set": "The Hobbit",
 "type": "Play",
@@ -1739,11 +2058,44 @@
 },
 {
 "shop": "Cardmaniac",
+"title": "Magic: The Gathering - The Lord of the Rings: Tales of Middle-earth Draft-Booster Display {Deutsch}",
+"set": "The Lord of the Rings: Tales of Middle-earth",
+"type": "Draft",
+"lang": "DE",
+"price": 179.9,
+"avail": false,
+"release": "2023-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Cardmaniac",
+"title": "Magic: The Gathering - The Lord of the Rings: Tales of Middle-earth Draft-Booster Display {Englisch}",
+"set": "The Lord of the Rings: Tales of Middle-earth",
+"type": "Draft",
+"lang": "EN",
+"price": 179.9,
+"avail": false,
+"release": "2023-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Cardmaniac",
 "title": "Magic: The Gathering - The Lost Caverns of Ixalan Collector Booster Display",
 "set": "The Lost Caverns of Ixalan",
 "type": "Collector",
 "lang": "EN",
 "price": 249.9,
+"avail": false,
+"release": "2023-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Cardmaniac",
+"title": "Magic: The Gathering - The Lost Caverns of Ixalan Draft Booster Display",
+"set": "The Lost Caverns of Ixalan",
+"type": "Draft",
+"lang": "EN",
+"price": 119.9,
 "avail": false,
 "release": "2023-11",
 "stand": "2026-12-03"
@@ -1766,6 +2118,17 @@
 "type": "Collector",
 "lang": "EN",
 "price": 259.9,
+"avail": false,
+"release": "2023-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Cardmaniac",
+"title": "Magic: The Gathering - Wilds of Eldraine Draft-Booster Display",
+"set": "Wilds of Eldraine",
+"type": "Draft",
+"lang": "EN",
+"price": 124.9,
 "avail": false,
 "release": "2023-09",
 "stand": "2026-12-03"
@@ -2601,7 +2964,7 @@
 "set": "Star Trek",
 "type": "Collector",
 "lang": "EN",
-"price": 480.0,
+"price": 481.0,
 "avail": false,
 "release": "2026-11",
 "stand": "2026-12-03"
@@ -2707,6 +3070,28 @@
 },
 {
 "shop": "Kabooom",
+"title": "Magic Dominaria Remastered Draft Booster Display EN",
+"set": "Dominaria Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 245.0,
+"avail": true,
+"release": "2023-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Kabooom",
+"title": "Magic Dominarias Bund Draft Booster Display DE",
+"set": "Dominaria United",
+"type": "Draft",
+"lang": "DE",
+"price": 135.0,
+"avail": true,
+"release": "2022-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Kabooom",
 "title": "Magic Dominarias Bund Set Booster Display DE",
 "set": "Dominaria United",
 "type": "Set",
@@ -2723,6 +3108,28 @@
 "type": "Collector",
 "lang": "EN",
 "price": 389.0,
+"avail": true,
+"release": "2022-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Kabooom",
+"title": "Magic Double Masters 2022 Draft Booster Display DE",
+"set": "Double Masters 2022",
+"type": "Draft",
+"lang": "DE",
+"price": 289.0,
+"avail": true,
+"release": "2022-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Kabooom",
+"title": "Magic Double Masters 2022 Draft Booster Display JP",
+"set": "Double Masters 2022",
+"type": "Draft",
+"lang": "JP",
+"price": 399.0,
 "avail": true,
 "release": "2022-07",
 "stand": "2026-12-03"
@@ -2780,6 +3187,17 @@
 "price": 159.0,
 "avail": true,
 "release": "2026-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Kabooom",
+"title": "Magic March of the Machine Draft Display EN",
+"set": "March of the Machine",
+"type": "Draft",
+"lang": "EN",
+"price": 135.0,
+"avail": false,
+"release": "2023-04",
 "stand": "2026-12-03"
 },
 {
@@ -2872,6 +3290,17 @@
 },
 {
 "shop": "Kabooom",
+"title": "Magic Ravnica Remastered Draft Display DE",
+"set": "Ravnica Remastered",
+"type": "Draft",
+"lang": "DE",
+"price": 219.0,
+"avail": true,
+"release": "2024-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Kabooom",
 "title": "Magic Star Trek Sammler Booster Display DE (12)",
 "set": "Star Trek",
 "type": "Collector",
@@ -2921,6 +3350,17 @@
 "type": "Collector",
 "lang": "EN",
 "price": 289.0,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Kabooom",
+"title": "Magic Strassen Von Neu Capenna Draft Display DE",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "DE",
+"price": 124.0,
 "avail": true,
 "release": "2022-04",
 "stand": "2026-12-03"
@@ -3000,6 +3440,28 @@
 "price": 289.0,
 "avail": true,
 "release": "2020-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Kabooom",
+"title": "Magic Time Spiral Remastered Display English",
+"set": "Time Spiral Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 249.0,
+"avail": true,
+"release": "2021-03",
+"stand": "2026-12-03"
+},
+{
+"shop": "Kabooom",
+"title": "Magic Unfinity Draft Booster Display EN",
+"set": "Unfinity",
+"type": "Draft",
+"lang": "EN",
+"price": 139.0,
+"avail": true,
+"release": "2022-10",
 "stand": "2026-12-03"
 },
 {
@@ -3521,6 +3983,28 @@
 },
 {
 "shop": "MaRo Games",
+"title": "Magic the Gathering - Strassen von New Capenna - Draft Booster Display (36 Packs) DE",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "DE",
+"price": 100.0,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "MaRo Games",
+"title": "Magic the Gathering - Streets of New Capenna - Draft Booster Display (36 Packs) EN",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "EN",
+"price": 110.0,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "MaRo Games",
 "title": "Magic The Gathering - Teenage Mutant Ninja Turtles - Sammler-Booster Display (12 Packs) DE",
 "set": "Teenage Mutant Ninja Turtles",
 "type": "Collector",
@@ -3785,6 +4269,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "Adventures Forgotten Realms Booster Display -D-",
+"set": "Adventures in the Forgotten Realms",
+"type": "Draft",
+"lang": "DE",
+"price": 149.0,
+"avail": false,
+"release": "2021-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Adventures Forgotten Realms Booster Display -E-",
+"set": "Adventures in the Forgotten Realms",
+"type": "Draft",
+"lang": "EN",
+"price": 149.0,
+"avail": false,
+"release": "2021-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Adventures Forgotten Realms Set Booster Display -D-",
 "set": "Adventures in the Forgotten Realms",
 "type": "Set",
@@ -3803,6 +4309,17 @@
 "price": 159.0,
 "avail": false,
 "release": "2021-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Aether Revolt Booster Display -E-",
+"set": "Aether Revolt",
+"type": "Draft",
+"lang": "EN",
+"price": 179.9,
+"avail": false,
+"release": "2017-01",
 "stand": "2026-12-03"
 },
 {
@@ -3847,6 +4364,28 @@
 "price": 119.0,
 "avail": true,
 "release": "2025-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Amonkhet Booster Display -D-",
+"set": "Amonkhet",
+"type": "Draft",
+"lang": "DE",
+"price": 270.0,
+"avail": true,
+"release": "2017-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Amonkhet Booster Display -E-",
+"set": "Amonkhet",
+"type": "Draft",
+"lang": "EN",
+"price": 270.0,
+"avail": false,
+"release": "2017-04",
 "stand": "2026-12-03"
 },
 {
@@ -3917,6 +4456,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "Battle for Zendikar Booster Display -D-",
+"set": "Battle for Zendikar",
+"type": "Draft",
+"lang": "DE",
+"price": 149.55,
+"avail": false,
+"release": "2015-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Battlebond Booster Display -E-",
+"set": "Battlebond",
+"type": "Draft",
+"lang": "EN",
+"price": 179.0,
+"avail": false,
+"release": "2018-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Bloomburrow Collector Booster Display -D-",
 "set": "Bloomburrow",
 "type": "Collector",
@@ -3961,6 +4522,17 @@
 },
 {
 "shop": "Magictrade",
+"title": "Born of the Gods Booster Display -D-",
+"set": "Born of the Gods",
+"type": "Draft",
+"lang": "DE",
+"price": 199.0,
+"avail": true,
+"release": "2014-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Commander Legends Collector Booster Display -D-",
 "set": "Commander Legends",
 "type": "Collector",
@@ -3983,6 +4555,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "Commander Legends Draft Booster Display -D-",
+"set": "Commander Legends",
+"type": "Draft",
+"lang": "DE",
+"price": 249.0,
+"avail": true,
+"release": "2020-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Commander Legends Draft Booster Display -E-",
+"set": "Commander Legends",
+"type": "Draft",
+"lang": "EN",
+"price": 229.0,
+"avail": false,
+"release": "2020-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Commander Legends Baldur's Gate Collector Booster Display -D-",
 "set": "Commander Legends: Battle for Baldur's Gate",
 "type": "Collector",
@@ -3999,6 +4593,28 @@
 "type": "Collector",
 "lang": "EN",
 "price": 339.0,
+"avail": false,
+"release": "2022-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Commander Legends Baldur's Gate Booster Display -D-",
+"set": "Commander Legends: Battle for Baldur's Gate",
+"type": "Draft",
+"lang": "DE",
+"price": 219.0,
+"avail": false,
+"release": "2022-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Commander Legends Baldur's Gate Booster Display -E-",
+"set": "Commander Legends: Battle for Baldur's Gate",
+"type": "Draft",
+"lang": "EN",
+"price": 219.0,
 "avail": false,
 "release": "2022-06",
 "stand": "2026-12-03"
@@ -4049,6 +4665,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "Commander Masters Booster Display -D-",
+"set": "Commander Masters",
+"type": "Draft",
+"lang": "DE",
+"price": 359.0,
+"avail": false,
+"release": "2023-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Commander Masters Booster Display -E-",
+"set": "Commander Masters",
+"type": "Draft",
+"lang": "EN",
+"price": 359.0,
+"avail": false,
+"release": "2023-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Commander Masters Set Booster Display -D-",
 "set": "Commander Masters",
 "type": "Set",
@@ -4071,12 +4709,89 @@
 },
 {
 "shop": "Magictrade",
+"title": "Conspiracy: Take the Crown Booster Box -E-",
+"set": "Conspiracy: Take the Crown",
+"type": "Draft",
+"lang": "EN",
+"price": 291.0,
+"avail": false,
+"release": "2016-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Core Set 2019 Booster Display -D-",
+"set": "Core Set 2019",
+"type": "Draft",
+"lang": "DE",
+"price": 169.0,
+"avail": false,
+"release": "2018-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Core Set 2019 Booster Display -E-",
+"set": "Core Set 2019",
+"type": "Draft",
+"lang": "EN",
+"price": 169.0,
+"avail": false,
+"release": "2018-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Core Set 2020 Booster Display -D-",
+"set": "Core Set 2020",
+"type": "Draft",
+"lang": "DE",
+"price": 159.6,
+"avail": true,
+"release": "2019-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Core Set 2020 Booster Display -E-",
+"set": "Core Set 2020",
+"type": "Draft",
+"lang": "EN",
+"price": 159.6,
+"avail": true,
+"release": "2019-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Core Set 2021 Collector Booster Display -E-",
 "set": "Core Set 2021",
 "type": "Collector",
 "lang": "EN",
 "price": 309.0,
 "avail": false,
+"release": "2020-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Core Set 2021 Booster Display -D-",
+"set": "Core Set 2021",
+"type": "Draft",
+"lang": "DE",
+"price": 159.0,
+"avail": true,
+"release": "2020-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Core Set 2021 Booster Display -E-",
+"set": "Core Set 2021",
+"type": "Draft",
+"lang": "EN",
+"price": 159.0,
+"avail": true,
 "release": "2020-07",
 "stand": "2026-12-03"
 },
@@ -4104,6 +4819,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "Dominaria Remastered Draft Booster Display -D-",
+"set": "Dominaria Remastered",
+"type": "Draft",
+"lang": "DE",
+"price": 249.0,
+"avail": true,
+"release": "2023-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Dominaria Remastered Draft Booster Display -E-",
+"set": "Dominaria Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 249.0,
+"avail": true,
+"release": "2023-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Dominaria United Collector Booster Display -D-",
 "set": "Dominaria United",
 "type": "Collector",
@@ -4120,6 +4857,28 @@
 "type": "Collector",
 "lang": "EN",
 "price": 249.0,
+"avail": false,
+"release": "2022-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Dominaria United Booster Display -D-",
+"set": "Dominaria United",
+"type": "Draft",
+"lang": "DE",
+"price": 149.0,
+"avail": true,
+"release": "2022-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Dominaria United Booster Display -E-",
+"set": "Dominaria United",
+"type": "Draft",
+"lang": "EN",
+"price": 149.0,
 "avail": false,
 "release": "2022-09",
 "stand": "2026-12-03"
@@ -4153,6 +4912,28 @@
 "type": "Collector",
 "lang": "EN",
 "price": 339.0,
+"avail": false,
+"release": "2022-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Double Masters 2022 Booster Display -D-",
+"set": "Double Masters 2022",
+"type": "Draft",
+"lang": "DE",
+"price": 349.0,
+"avail": false,
+"release": "2022-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Double Masters 2022 Booster Display -E-",
+"set": "Double Masters 2022",
+"type": "Draft",
+"lang": "EN",
+"price": 349.0,
 "avail": false,
 "release": "2022-07",
 "stand": "2026-12-03"
@@ -4247,6 +5028,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "Eldritch Moon Booster Display -D-",
+"set": "Eldritch Moon",
+"type": "Draft",
+"lang": "DE",
+"price": 195.72,
+"avail": false,
+"release": "2016-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Eldritch Moon Booster Display -E-",
+"set": "Eldritch Moon",
+"type": "Draft",
+"lang": "EN",
+"price": 195.72,
+"avail": false,
+"release": "2016-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Fallout Collector Booster Display -E-",
 "set": "Fallout",
 "type": "Collector",
@@ -4335,12 +5138,100 @@
 },
 {
 "shop": "Magictrade",
+"title": "Gatecrash Booster Display -E-",
+"set": "Gatecrash",
+"type": "Draft",
+"lang": "EN",
+"price": 199.0,
+"avail": true,
+"release": "2013-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Guilds of Ravnica Booster Display -D-",
+"set": "Guilds of Ravnica",
+"type": "Draft",
+"lang": "DE",
+"price": 149.55,
+"avail": true,
+"release": "2018-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Guilds of Ravnica Booster Display -E-",
+"set": "Guilds of Ravnica",
+"type": "Draft",
+"lang": "EN",
+"price": 149.55,
+"avail": true,
+"release": "2018-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Hour of Devastation Booster Display -D-",
+"set": "Hour of Devastation",
+"type": "Draft",
+"lang": "DE",
+"price": 198.0,
+"avail": true,
+"release": "2017-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Hour of Devastation Booster Display -E-",
+"set": "Hour of Devastation",
+"type": "Draft",
+"lang": "EN",
+"price": 198.0,
+"avail": true,
+"release": "2017-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Iconic Masters Booster Display -E-",
+"set": "Iconic Masters",
+"type": "Draft",
+"lang": "EN",
+"price": 369.0,
+"avail": true,
+"release": "2017-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Ikoria: Lair of Behemoths Collector Booster Display -J-",
 "set": "Ikoria: Lair of Behemoths",
 "type": "Collector",
 "lang": "JP",
 "price": 289.0,
 "avail": true,
+"release": "2020-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Ikoria: Lair of Behemoths Booster Display -D-",
+"set": "Ikoria: Lair of Behemoths",
+"type": "Draft",
+"lang": "DE",
+"price": 169.0,
+"avail": false,
+"release": "2020-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Ikoria: Lair of Behemoths Booster Display -E-",
+"set": "Ikoria: Lair of Behemoths",
+"type": "Draft",
+"lang": "EN",
+"price": 169.0,
+"avail": false,
 "release": "2020-04",
 "stand": "2026-12-03"
 },
@@ -4401,6 +5292,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "Innistrad: Crimson Vow Booster Display -D-",
+"set": "Innistrad: Crimson Vow",
+"type": "Draft",
+"lang": "DE",
+"price": 119.0,
+"avail": true,
+"release": "2021-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Innistrad: Crimson Vow Booster Display -E-",
+"set": "Innistrad: Crimson Vow",
+"type": "Draft",
+"lang": "EN",
+"price": 119.0,
+"avail": true,
+"release": "2021-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Innistrad: Crimson Vow Set Booster Display -D-",
 "set": "Innistrad: Crimson Vow",
 "type": "Set",
@@ -4423,6 +5336,17 @@
 },
 {
 "shop": "Magictrade",
+"title": "Innistrad: Double Feature Booster Display -E-",
+"set": "Innistrad: Double Feature",
+"type": "Draft",
+"lang": "EN",
+"price": 169.9,
+"avail": true,
+"release": "2022-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Innistrad: Midnight Hunt Collector Booster Display -D-",
 "set": "Innistrad: Midnight Hunt",
 "type": "Collector",
@@ -4439,6 +5363,28 @@
 "type": "Collector",
 "lang": "EN",
 "price": 229.0,
+"avail": true,
+"release": "2021-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Innistrad: Midnight Hunt Booster Display -D-",
+"set": "Innistrad: Midnight Hunt",
+"type": "Draft",
+"lang": "DE",
+"price": 129.0,
+"avail": false,
+"release": "2021-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Innistrad: Midnight Hunt Booster Display -E-",
+"set": "Innistrad: Midnight Hunt",
+"type": "Draft",
+"lang": "EN",
+"price": 129.0,
 "avail": true,
 "release": "2021-09",
 "stand": "2026-12-03"
@@ -4467,6 +5413,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "Kaladesh Booster Display -D-",
+"set": "Kaladesh",
+"type": "Draft",
+"lang": "DE",
+"price": 179.66,
+"avail": false,
+"release": "2016-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Kaladesh Booster Display -E-",
+"set": "Kaladesh",
+"type": "Draft",
+"lang": "EN",
+"price": 179.66,
+"avail": false,
+"release": "2016-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Kaldheim Collector Booster Display -D-",
 "set": "Kaldheim",
 "type": "Collector",
@@ -4483,6 +5451,28 @@
 "type": "Collector",
 "lang": "EN",
 "price": 249.0,
+"avail": false,
+"release": "2021-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Kaldheim Booster Display -D-",
+"set": "Kaldheim",
+"type": "Draft",
+"lang": "DE",
+"price": 139.0,
+"avail": false,
+"release": "2021-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Kaldheim Booster Display -E-",
+"set": "Kaldheim",
+"type": "Draft",
+"lang": "EN",
+"price": 139.0,
 "avail": false,
 "release": "2021-02",
 "stand": "2026-12-03"
@@ -4533,6 +5523,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "Kamigawa Neon Dynasty Booster Display -D-",
+"set": "Kamigawa: Neon Dynasty",
+"type": "Draft",
+"lang": "DE",
+"price": 119.0,
+"avail": false,
+"release": "2022-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Kamigawa Neon Dynasty Booster Display -E-",
+"set": "Kamigawa: Neon Dynasty",
+"type": "Draft",
+"lang": "EN",
+"price": 129.0,
+"avail": false,
+"release": "2022-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Kamigawa Neon Dynasty Set Booster Display -D-",
 "set": "Kamigawa: Neon Dynasty",
 "type": "Set",
@@ -4551,6 +5563,17 @@
 "price": 179.0,
 "avail": false,
 "release": "2022-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Khans of Tarkir Booster Display -D-",
+"set": "Khans of Tarkir",
+"type": "Draft",
+"lang": "DE",
+"price": 199.0,
+"avail": false,
+"release": "2014-09",
 "stand": "2026-12-03"
 },
 {
@@ -4599,6 +5622,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "Magic Origins - Ursprünge Booster Display -D-",
+"set": "Magic Origins",
+"type": "Draft",
+"lang": "DE",
+"price": 169.9,
+"avail": true,
+"release": "2015-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Magic Origins Booster Display -E-",
+"set": "Magic Origins",
+"type": "Draft",
+"lang": "EN",
+"price": 169.9,
+"avail": false,
+"release": "2015-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "March of the Machine Collector Booster Display -D-",
 "set": "March of the Machine",
 "type": "Collector",
@@ -4615,6 +5660,28 @@
 "type": "Collector",
 "lang": "EN",
 "price": 799.0,
+"avail": false,
+"release": "2023-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "March of the Machine Booster Display -D-",
+"set": "March of the Machine",
+"type": "Draft",
+"lang": "DE",
+"price": 169.0,
+"avail": true,
+"release": "2023-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "March of the Machine Booster Display -E-",
+"set": "March of the Machine",
+"type": "Draft",
+"lang": "EN",
+"price": 179.0,
 "avail": false,
 "release": "2023-04",
 "stand": "2026-12-03"
@@ -4742,6 +5809,17 @@
 },
 {
 "shop": "Magictrade",
+"title": "Masters 25 Booster Display -E-",
+"set": "Masters 25",
+"type": "Draft",
+"lang": "EN",
+"price": 239.9,
+"avail": false,
+"release": "2018-03",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Modern Horizons 2 Collector Booster Display -D-",
 "set": "Modern Horizons 2",
 "type": "Collector",
@@ -4758,6 +5836,28 @@
 "type": "Collector",
 "lang": "EN",
 "price": 489.0,
+"avail": false,
+"release": "2021-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Modern Horizons 2 Booster Display -D-",
+"set": "Modern Horizons 2",
+"type": "Draft",
+"lang": "DE",
+"price": 249.0,
+"avail": true,
+"release": "2021-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Modern Horizons 2 Booster Display -E-",
+"set": "Modern Horizons 2",
+"type": "Draft",
+"lang": "EN",
+"price": 249.0,
 "avail": false,
 "release": "2021-06",
 "stand": "2026-12-03"
@@ -4830,6 +5930,17 @@
 },
 {
 "shop": "Magictrade",
+"title": "Modern Masters 2015 Booster Display -E-",
+"set": "Modern Masters 2015",
+"type": "Draft",
+"lang": "EN",
+"price": 329.0,
+"avail": false,
+"release": "2015-05",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Murders at Karlov Manor Collector Booster Display -D-",
 "set": "Murders at Karlov Manor",
 "type": "Collector",
@@ -4870,6 +5981,28 @@
 "price": 119.0,
 "avail": false,
 "release": "2024-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Oath of the Gatewatch Booster Display -D-",
+"set": "Oath of the Gatewatch",
+"type": "Draft",
+"lang": "DE",
+"price": 169.9,
+"avail": true,
+"release": "2016-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Oath of the Gatewatch Booster Display -E-",
+"set": "Oath of the Gatewatch",
+"type": "Draft",
+"lang": "EN",
+"price": 169.9,
+"avail": true,
+"release": "2016-01",
 "stand": "2026-12-03"
 },
 {
@@ -4940,6 +6073,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "Phyrexia - All will be one Booster Display -D-",
+"set": "Phyrexia: All Will Be One",
+"type": "Draft",
+"lang": "DE",
+"price": 159.0,
+"avail": true,
+"release": "2023-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Phyrexia - All will be one Booster Display -E-",
+"set": "Phyrexia: All Will Be One",
+"type": "Draft",
+"lang": "EN",
+"price": 149.0,
+"avail": false,
+"release": "2023-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Phyrexia - All will be one Set Booster Display -D-",
 "set": "Phyrexia: All Will Be One",
 "type": "Set",
@@ -4962,6 +6117,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "Ravnica Allegiance Booster Display -D-",
+"set": "Ravnica Allegiance",
+"type": "Draft",
+"lang": "DE",
+"price": 149.55,
+"avail": true,
+"release": "2019-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Ravnica Allegiance Booster Display -E-",
+"set": "Ravnica Allegiance",
+"type": "Draft",
+"lang": "EN",
+"price": 149.55,
+"avail": true,
+"release": "2019-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Ravnica Remastered Collector Booster Display -E-",
 "set": "Ravnica Remastered",
 "type": "Collector",
@@ -4969,6 +6146,39 @@
 "price": 599.0,
 "avail": false,
 "release": "2024-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Ravnica Remastered Booster Display -D-",
+"set": "Ravnica Remastered",
+"type": "Draft",
+"lang": "DE",
+"price": 249.0,
+"avail": false,
+"release": "2024-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Ravnica Remastered Booster Display -E-",
+"set": "Ravnica Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 249.0,
+"avail": false,
+"release": "2024-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Ravnica: City of Guilds Tournament Pack Display -D-",
+"set": "Ravnica: City of Guilds",
+"type": "Draft",
+"lang": "DE",
+"price": 890.0,
+"avail": false,
+"release": "2005-10",
 "stand": "2026-12-03"
 },
 {
@@ -5002,6 +6212,28 @@
 "price": 139.0,
 "avail": true,
 "release": "2026-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Rivals of Ixalan Booster Display -D-",
+"set": "Rivals of Ixalan",
+"type": "Draft",
+"lang": "DE",
+"price": 159.0,
+"avail": false,
+"release": "2018-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Rivals of Ixalan Booster Display -E-",
+"set": "Rivals of Ixalan",
+"type": "Draft",
+"lang": "EN",
+"price": 159.0,
+"avail": false,
+"release": "2018-01",
 "stand": "2026-12-03"
 },
 {
@@ -5050,6 +6282,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "Shadows over Innistrad Booster Display -D-",
+"set": "Shadows over Innistrad",
+"type": "Draft",
+"lang": "DE",
+"price": 169.9,
+"avail": true,
+"release": "2016-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Shadows over Innistrad Booster Display -E-",
+"set": "Shadows over Innistrad",
+"type": "Draft",
+"lang": "EN",
+"price": 169.9,
+"avail": false,
+"release": "2016-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Star Trek Magic Play Booster Display -D-",
 "set": "Star Trek",
 "type": "Play",
@@ -5094,6 +6348,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "Streets of New Capenna Booster Display -D-",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "DE",
+"price": 119.0,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Streets of New Capenna Booster Display -E-",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "EN",
+"price": 109.4,
+"avail": false,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Streets of New Capenna Set Booster Display -D-",
 "set": "Streets of New Capenna",
 "type": "Set",
@@ -5132,6 +6408,28 @@
 "type": "Collector",
 "lang": "EN",
 "price": 329.0,
+"avail": false,
+"release": "2021-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Strixhaven Booster Display -D-",
+"set": "Strixhaven: School of Mages",
+"type": "Draft",
+"lang": "DE",
+"price": 109.4,
+"avail": false,
+"release": "2021-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Strixhaven Booster Display -E-",
+"set": "Strixhaven: School of Mages",
+"type": "Draft",
+"lang": "EN",
+"price": 109.4,
 "avail": false,
 "release": "2021-04",
 "stand": "2026-12-03"
@@ -5270,6 +6568,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "Brothers War Booster Display -D-",
+"set": "The Brothers' War",
+"type": "Draft",
+"lang": "DE",
+"price": 149.0,
+"avail": true,
+"release": "2022-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Brothers War Booster Display -E-",
+"set": "The Brothers' War",
+"type": "Draft",
+"lang": "EN",
+"price": 149.0,
+"avail": false,
+"release": "2022-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Brothers War Set Booster Display -D-",
 "set": "The Brothers' War",
 "type": "Set",
@@ -5310,6 +6630,28 @@
 "price": 159.0,
 "avail": true,
 "release": "2026-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "The Lord of the Rings Booster Display -D-",
+"set": "The Lord of the Rings: Tales of Middle-earth",
+"type": "Draft",
+"lang": "DE",
+"price": 179.0,
+"avail": false,
+"release": "2023-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "The Lord of the Rings Booster Display -E-",
+"set": "The Lord of the Rings: Tales of Middle-earth",
+"type": "Draft",
+"lang": "EN",
+"price": 179.0,
+"avail": false,
+"release": "2023-06",
 "stand": "2026-12-03"
 },
 {
@@ -5358,6 +6700,28 @@
 },
 {
 "shop": "Magictrade",
+"title": "The Lost Caverns of Ixalan Booster Display -D-",
+"set": "The Lost Caverns of Ixalan",
+"type": "Draft",
+"lang": "DE",
+"price": 229.0,
+"avail": false,
+"release": "2023-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "The Lost Caverns of Ixalan Booster Display -E-",
+"set": "The Lost Caverns of Ixalan",
+"type": "Draft",
+"lang": "EN",
+"price": 229.0,
+"avail": false,
+"release": "2023-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "The Lost Caverns of Ixalan Set Booster Display -D-",
 "set": "The Lost Caverns of Ixalan",
 "type": "Set",
@@ -5391,6 +6755,50 @@
 },
 {
 "shop": "Magictrade",
+"title": "Throne of Eldraine Booster Display -D-",
+"set": "Throne of Eldraine",
+"type": "Draft",
+"lang": "DE",
+"price": 169.6,
+"avail": false,
+"release": "2019-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Throne of Eldraine Booster Display -E-",
+"set": "Throne of Eldraine",
+"type": "Draft",
+"lang": "EN",
+"price": 169.6,
+"avail": true,
+"release": "2019-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Time Spiral Remastered Booster Display -E-",
+"set": "Time Spiral Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 259.0,
+"avail": true,
+"release": "2021-03",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Ultimate Masters Booster Display -E-",
+"set": "Ultimate Masters",
+"type": "Draft",
+"lang": "EN",
+"price": 369.0,
+"avail": false,
+"release": "2018-12",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
 "title": "Unfinity Collector Booster Display -E-",
 "set": "Unfinity",
 "type": "Collector",
@@ -5398,6 +6806,50 @@
 "price": 319.0,
 "avail": false,
 "release": "2022-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Unfinity Booster Display -E-",
+"set": "Unfinity",
+"type": "Draft",
+"lang": "EN",
+"price": 139.0,
+"avail": true,
+"release": "2022-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Unstable Booster Display -E-",
+"set": "Unstable",
+"type": "Draft",
+"lang": "EN",
+"price": 179.0,
+"avail": false,
+"release": "2017-12",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "War of the Spark Booster Display Krieg der Funken -D-",
+"set": "War of the Spark",
+"type": "Draft",
+"lang": "DE",
+"price": 189.0,
+"avail": true,
+"release": "2019-05",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "War of the Spark Booster Display -E-",
+"set": "War of the Spark",
+"type": "Draft",
+"lang": "EN",
+"price": 189.0,
+"avail": false,
+"release": "2019-05",
 "stand": "2026-12-03"
 },
 {
@@ -5418,6 +6870,28 @@
 "type": "Collector",
 "lang": "EN",
 "price": 499.0,
+"avail": false,
+"release": "2023-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Wilds of Eldraine Booster Display -D-",
+"set": "Wilds of Eldraine",
+"type": "Draft",
+"lang": "DE",
+"price": 179.0,
+"avail": false,
+"release": "2023-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Wilds of Eldraine Booster Display -E-",
+"set": "Wilds of Eldraine",
+"type": "Draft",
+"lang": "EN",
+"price": 179.0,
 "avail": false,
 "release": "2023-09",
 "stand": "2026-12-03"
@@ -5462,6 +6936,28 @@
 "type": "Collector",
 "lang": "EN",
 "price": 299.0,
+"avail": false,
+"release": "2020-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Zendikar Rising Booster Display -D-",
+"set": "Zendikar Rising",
+"type": "Draft",
+"lang": "DE",
+"price": 109.0,
+"avail": true,
+"release": "2020-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Magictrade",
+"title": "Zendikar Rising Booster Display -E-",
+"set": "Zendikar Rising",
+"type": "Draft",
+"lang": "EN",
+"price": 109.0,
 "avail": false,
 "release": "2020-09",
 "stand": "2026-12-03"
@@ -5530,6 +7026,17 @@
 "price": 99.9,
 "avail": true,
 "release": "2026-03",
+"stand": "2026-12-03"
+},
+{
+"shop": "Mr. Packhouse",
+"title": "MTG – Dominaria Remastered – Draft Booster Display (EN)",
+"set": "Dominaria Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 249.9,
+"avail": true,
+"release": "2023-01",
 "stand": "2026-12-03"
 },
 {
@@ -5651,6 +7158,17 @@
 "price": 149.9,
 "avail": false,
 "release": "2026-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "Mr. Packhouse",
+"title": "MTG – Time Spiral Remastered – Draft Display (EN)",
+"set": "Time Spiral Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 299.9,
+"avail": true,
+"release": "2021-03",
 "stand": "2026-12-03"
 },
 {
@@ -6535,6 +8053,17 @@
 },
 {
 "shop": "Sky Spell",
+"title": "Innistrad: Crimson Vow | Draft Booster Box (VOW)",
+"set": "Innistrad: Crimson Vow",
+"type": "Draft",
+"lang": "k.A.",
+"price": 99.0,
+"avail": true,
+"release": "2021-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
 "title": "Innistrad: Crimson Vow | Set Booster Display (VOW) | Normal | EN",
 "set": "Innistrad: Crimson Vow",
 "type": "Set",
@@ -6553,6 +8082,28 @@
 "price": 189.9,
 "avail": true,
 "release": "2021-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Invasion - Booster Box (INV)",
+"set": "Invasion",
+"type": "Draft",
+"lang": "k.A.",
+"price": 1199.95,
+"avail": false,
+"release": "2000-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Judgment - Booster Box (JUD)",
+"set": "Judgment",
+"type": "Draft",
+"lang": "k.A.",
+"price": 874.0,
+"avail": false,
+"release": "2002-05",
 "stand": "2026-12-03"
 },
 {
@@ -6579,6 +8130,17 @@
 },
 {
 "shop": "Sky Spell",
+"title": "Kamigawa: Neon Dynasty - Theme Booster Display Box (NEO)",
+"set": "Kamigawa: Neon Dynasty",
+"type": "Draft",
+"lang": "k.A.",
+"price": 79.84,
+"avail": false,
+"release": "2022-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
 "title": "Kamigawa: Neon Dynasty - Set Booster Display (NEO)",
 "set": "Kamigawa: Neon Dynasty",
 "type": "Set",
@@ -6586,6 +8148,17 @@
 "price": 149.95,
 "avail": false,
 "release": "2022-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Legions - Booster Box (LGN)",
+"set": "Legions",
+"type": "Draft",
+"lang": "k.A.",
+"price": 899.95,
+"avail": false,
+"release": "2003-02",
 "stand": "2026-12-03"
 },
 {
@@ -6608,6 +8181,39 @@
 "price": 124.9,
 "avail": false,
 "release": "2026-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Magic 2010 (M10) - Booster Box (M10)",
+"set": "Magic 2010",
+"type": "Draft",
+"lang": "k.A.",
+"price": 347.4,
+"avail": false,
+"release": "2009-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Magic 2011 (M11) - Booster Box (M11)",
+"set": "Magic 2011",
+"type": "Draft",
+"lang": "k.A.",
+"price": 267.28,
+"avail": false,
+"release": "2010-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Magic 2013 (M13) - Booster Battle Pack Display Box (M13)",
+"set": "Magic 2013",
+"type": "Draft",
+"lang": "k.A.",
+"price": 259.99,
+"avail": false,
+"release": "2012-07",
 "stand": "2026-12-03"
 },
 {
@@ -6711,11 +8317,44 @@
 },
 {
 "shop": "Sky Spell",
+"title": "Mercadian Masques - Booster Box (MMQ)",
+"set": "Mercadian Masques",
+"type": "Draft",
+"lang": "k.A.",
+"price": 3000.0,
+"avail": false,
+"release": "1999-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Mirage - Booster Box (MIR)",
+"set": "Mirage",
+"type": "Draft",
+"lang": "k.A.",
+"price": 2410.97,
+"avail": false,
+"release": "1996-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
 "title": "Modern Horizons 2 - Collector Booster Display (MH2)",
 "set": "Modern Horizons 2",
 "type": "Collector",
 "lang": "k.A.",
 "price": 400.0,
+"avail": false,
+"release": "2021-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Modern Horizons 2 - Draft Booster Box (MH2)",
+"set": "Modern Horizons 2",
+"type": "Draft",
+"lang": "k.A.",
+"price": 203.69,
 "avail": false,
 "release": "2021-06",
 "stand": "2026-12-03"
@@ -6740,6 +8379,17 @@
 "price": 275.0,
 "avail": false,
 "release": "2024-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Morningtide - Booster Box (MOR)",
+"set": "Morningtide",
+"type": "Draft",
+"lang": "k.A.",
+"price": 783.98,
+"avail": false,
+"release": "2008-02",
 "stand": "2026-12-03"
 },
 {
@@ -6777,6 +8427,39 @@
 },
 {
 "shop": "Sky Spell",
+"title": "Nemesis - Booster Box (NMS)",
+"set": "Nemesis",
+"type": "Draft",
+"lang": "k.A.",
+"price": 668.75,
+"avail": false,
+"release": "2000-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Odyssey - Booster Box (ODY)",
+"set": "Odyssey",
+"type": "Draft",
+"lang": "k.A.",
+"price": 1700.0,
+"avail": false,
+"release": "2001-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Onslaught - Booster Box (ONS)",
+"set": "Onslaught",
+"type": "Draft",
+"lang": "k.A.",
+"price": 2142.0,
+"avail": false,
+"release": "2002-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
 "title": "Outlaws of Thunder Junction | Collector Booster Display (OTJ) | Deutsch",
 "set": "Outlaws of Thunder Junction",
 "type": "Collector",
@@ -6810,6 +8493,28 @@
 },
 {
 "shop": "Sky Spell",
+"title": "Phyrexia: All Will Be One | Draft Booster Box (ONE) {Deutsch}",
+"set": "Phyrexia: All Will Be One",
+"type": "Draft",
+"lang": "DE",
+"price": 129.9,
+"avail": true,
+"release": "2023-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Phyrexia: All Will Be One | Draft Booster Box (ONE) {Englisch}",
+"set": "Phyrexia: All Will Be One",
+"type": "Draft",
+"lang": "EN",
+"price": 129.9,
+"avail": false,
+"release": "2023-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
 "title": "Phyrexia: All Will Be One - Set Booster Display (ONE)",
 "set": "Phyrexia: All Will Be One",
 "type": "Set",
@@ -6817,6 +8522,50 @@
 "price": 149.99,
 "avail": false,
 "release": "2023-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Planar Chaos - Booster Box (PLC)",
+"set": "Planar Chaos",
+"type": "Draft",
+"lang": "k.A.",
+"price": 949.49,
+"avail": false,
+"release": "2007-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Planeshift - Booster Box (PLS)",
+"set": "Planeshift",
+"type": "Draft",
+"lang": "k.A.",
+"price": 1425.0,
+"avail": false,
+"release": "2001-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Prophecy - Booster Box (PCY)",
+"set": "Prophecy",
+"type": "Draft",
+"lang": "k.A.",
+"price": 839.95,
+"avail": false,
+"release": "2000-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Ravnica Allegiance - Theme Booster Display Box (RNA)",
+"set": "Ravnica Allegiance",
+"type": "Draft",
+"lang": "k.A.",
+"price": 64.99,
+"avail": false,
+"release": "2019-01",
 "stand": "2026-12-03"
 },
 {
@@ -6861,6 +8610,72 @@
 "price": 124.9,
 "avail": false,
 "release": "2026-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Renaissance - Italian Booster Box (REN)",
+"set": "Renaissance",
+"type": "Draft",
+"lang": "k.A.",
+"price": 3500.0,
+"avail": false,
+"release": "1995-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Revised Edition - Booster Box (3ED)",
+"set": "Revised Edition",
+"type": "Draft",
+"lang": "k.A.",
+"price": 15974.5,
+"avail": false,
+"release": "1994-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Rise of the Eldrazi - Booster Box (ROE)",
+"set": "Rise of the Eldrazi",
+"type": "Draft",
+"lang": "k.A.",
+"price": 1253.0,
+"avail": false,
+"release": "2010-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Saviors of Kamigawa - Booster Box (SOK)",
+"set": "Saviors of Kamigawa",
+"type": "Draft",
+"lang": "k.A.",
+"price": 649.99,
+"avail": false,
+"release": "2005-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Scars of Mirrodin - Booster Box (SOM)",
+"set": "Scars of Mirrodin",
+"type": "Draft",
+"lang": "k.A.",
+"price": 750.0,
+"avail": false,
+"release": "2010-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Scourge - Booster Box (SCG)",
+"set": "Scourge",
+"type": "Draft",
+"lang": "k.A.",
+"price": 660.0,
+"avail": false,
+"release": "2003-05",
 "stand": "2026-12-03"
 },
 {
@@ -6920,6 +8735,28 @@
 },
 {
 "shop": "Sky Spell",
+"title": "Shadowmoor - Booster Box (SHM)",
+"set": "Shadowmoor",
+"type": "Draft",
+"lang": "k.A.",
+"price": 1394.99,
+"avail": false,
+"release": "2008-05",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Shards of Alara - Booster Box (ALA)",
+"set": "Shards of Alara",
+"type": "Draft",
+"lang": "k.A.",
+"price": 765.0,
+"avail": false,
+"release": "2008-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
 "title": "Magic the Gathering Star Trek Collector Booster Display {Deutsch}",
 "set": "Star Trek",
 "type": "Collector",
@@ -6975,6 +8812,39 @@
 },
 {
 "shop": "Sky Spell",
+"title": "Streets of New Capenna | Draft Booster Box (SNC) {Deutsch}",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "DE",
+"price": 99.9,
+"avail": false,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Streets of New Capenna | Draft Booster Box (SNC) {Englisch}",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "EN",
+"price": 79.9,
+"avail": false,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Streets of New Capenna - Theme Booster Display (SNC)",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "k.A.",
+"price": 57.99,
+"avail": false,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
 "title": "Streets of New Capenna | Set Booster Display (SNC) {Deutsch}",
 "set": "Streets of New Capenna",
 "type": "Set",
@@ -7004,6 +8874,28 @@
 "price": 349.49,
 "avail": false,
 "release": "2021-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Strixhaven: School of Mages - Theme Booster Display (STX)",
+"set": "Strixhaven: School of Mages",
+"type": "Draft",
+"lang": "k.A.",
+"price": 64.67,
+"avail": false,
+"release": "2021-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Stronghold - Booster Box (STH)",
+"set": "Stronghold",
+"type": "Draft",
+"lang": "k.A.",
+"price": 6749.0,
+"avail": false,
+"release": "1998-03",
 "stand": "2026-12-03"
 },
 {
@@ -7041,6 +8933,28 @@
 },
 {
 "shop": "Sky Spell",
+"title": "Tempest - Booster Box (TMP)",
+"set": "Tempest",
+"type": "Draft",
+"lang": "k.A.",
+"price": 2910.67,
+"avail": false,
+"release": "1997-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "The Dark - Booster Box (DRK)",
+"set": "The Dark",
+"type": "Draft",
+"lang": "k.A.",
+"price": 8799.84,
+"avail": false,
+"release": "1994-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
 "title": "Magic: The Gathering The Hobbit™ Play Booster Display {Deutsch}",
 "set": "The Hobbit",
 "type": "Play",
@@ -7074,6 +8988,28 @@
 },
 {
 "shop": "Sky Spell",
+"title": "The Lost Caverns of Ixalan - Draft Booster Display (LCI) {Normal - DE}",
+"set": "The Lost Caverns of Ixalan",
+"type": "Draft",
+"lang": "DE",
+"price": 119.9,
+"avail": false,
+"release": "2023-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "The Lost Caverns of Ixalan - Draft Booster Display (LCI) {Normal - EN}",
+"set": "The Lost Caverns of Ixalan",
+"type": "Draft",
+"lang": "EN",
+"price": 124.99,
+"avail": false,
+"release": "2023-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
 "title": "The Lost Caverns of Ixalan - Set Booster Display (LCI)",
 "set": "The Lost Caverns of Ixalan",
 "type": "Set",
@@ -7081,6 +9017,138 @@
 "price": 139.95,
 "avail": false,
 "release": "2023-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Throne of Eldraine - Theme Booster Display Box (ELD)",
+"set": "Throne of Eldraine",
+"type": "Draft",
+"lang": "k.A.",
+"price": 112.99,
+"avail": false,
+"release": "2019-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Torment - Booster Box (TOR)",
+"set": "Torment",
+"type": "Draft",
+"lang": "k.A.",
+"price": 1154.94,
+"avail": false,
+"release": "2002-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Ultimate Masters - Booster Box (UMA)",
+"set": "Ultimate Masters",
+"type": "Draft",
+"lang": "k.A.",
+"price": 450.0,
+"avail": false,
+"release": "2018-12",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Unglued - Booster Box (UGL)",
+"set": "Unglued",
+"type": "Draft",
+"lang": "k.A.",
+"price": 2400.0,
+"avail": false,
+"release": "1998-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Urza's Destiny - Booster Box (UDS)",
+"set": "Urza's Destiny",
+"type": "Draft",
+"lang": "k.A.",
+"price": 6284.45,
+"avail": false,
+"release": "1999-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Urza's Legacy - Booster Box (ULG)",
+"set": "Urza's Legacy",
+"type": "Draft",
+"lang": "k.A.",
+"price": 3999.99,
+"avail": false,
+"release": "1999-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Urza's Saga - Booster Box (USG)",
+"set": "Urza's Saga",
+"type": "Draft",
+"lang": "k.A.",
+"price": 9500.0,
+"avail": false,
+"release": "1998-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Urza's Saga Tournament Pack Display (USG)",
+"set": "Urza's Saga",
+"type": "Draft",
+"lang": "k.A.",
+"price": 11694.47,
+"avail": false,
+"release": "1998-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Visions - Booster Box (VIS)",
+"set": "Visions",
+"type": "Draft",
+"lang": "k.A.",
+"price": 2000.0,
+"avail": false,
+"release": "1997-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "War of the Spark - Booster Box (WAR)",
+"set": "War of the Spark",
+"type": "Draft",
+"lang": "k.A.",
+"price": 151.32,
+"avail": false,
+"release": "2019-05",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Weatherlight - Booster Box (WTH)",
+"set": "Weatherlight",
+"type": "Draft",
+"lang": "k.A.",
+"price": 2051.32,
+"avail": false,
+"release": "1997-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Wilds of Eldraine - Draft Booster Display (WOE)",
+"set": "Wilds of Eldraine",
+"type": "Draft",
+"lang": "k.A.",
+"price": 131.99,
+"avail": false,
+"release": "2023-09",
 "stand": "2026-12-03"
 },
 {
@@ -7096,11 +9164,33 @@
 },
 {
 "shop": "Sky Spell",
+"title": "Worldwake - Booster Box (WWK)",
+"set": "Worldwake",
+"type": "Draft",
+"lang": "k.A.",
+"price": 838.96,
+"avail": false,
+"release": "2010-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
 "title": "Zendikar Rising - Collector Booster Display (ZNR)",
 "set": "Zendikar Rising",
 "type": "Collector",
 "lang": "k.A.",
 "price": 289.99,
+"avail": false,
+"release": "2020-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Sky Spell",
+"title": "Zendikar Rising - Theme Booster Display Box (ZNR)",
+"set": "Zendikar Rising",
+"type": "Draft",
+"lang": "k.A.",
+"price": 119.95,
 "avail": false,
 "release": "2020-09",
 "stand": "2026-12-03"
@@ -7239,11 +9329,33 @@
 },
 {
 "shop": "Softridge",
+"title": "MTG: Commander Legends Draft Booster -E- (Display - 24 Stk.)",
+"set": "Commander Legends",
+"type": "Draft",
+"lang": "EN",
+"price": 139.9,
+"avail": false,
+"release": "2020-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
 "title": "MTG: Commander Legends D&D Schlacht um Baldur’s Gate Sammler-Booster -D (Display 12 Stk.)",
 "set": "Commander Legends: Battle for Baldur's Gate",
 "type": "Collector",
 "lang": "DE",
 "price": 329.9,
+"avail": false,
+"release": "2022-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
+"title": "MTG: Commander Legends D&D Schlacht um Baldur’s Gate Draft-Booster -D- (Display 24 Stk.)",
+"set": "Commander Legends: Battle for Baldur's Gate",
+"type": "Draft",
+"lang": "DE",
+"price": 129.9,
 "avail": false,
 "release": "2022-06",
 "stand": "2026-12-03"
@@ -7257,6 +9369,17 @@
 "price": 129.9,
 "avail": false,
 "release": "2022-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
+"title": "MTG: Commander Masters Draft-Booster -D- (Display - 24 Stk.)",
+"set": "Commander Masters",
+"type": "Draft",
+"lang": "DE",
+"price": 279.9,
+"avail": false,
+"release": "2023-08",
 "stand": "2026-12-03"
 },
 {
@@ -7279,6 +9402,17 @@
 "price": 399.9,
 "avail": false,
 "release": "2023-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
+"title": "MTG: Dominarias Bund - Draft-Booster -D- (Display - 36 Stk.)",
+"set": "Dominaria United",
+"type": "Draft",
+"lang": "DE",
+"price": 129.9,
+"avail": true,
+"release": "2022-09",
 "stand": "2026-12-03"
 },
 {
@@ -7448,6 +9582,17 @@
 },
 {
 "shop": "Softridge",
+"title": "MTG: Innistrad Blutroter Bund - Draft Booster -D- (Display - 36 Stk.)",
+"set": "Innistrad: Crimson Vow",
+"type": "Draft",
+"lang": "DE",
+"price": 109.9,
+"avail": false,
+"release": "2021-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
 "title": "MTG: Innistrad: Mitternachtsjagd Collectors Booster -D- (Display 12 Stk.)",
 "set": "Innistrad: Midnight Hunt",
 "type": "Collector",
@@ -7466,6 +9611,39 @@
 "price": 299.9,
 "avail": true,
 "release": "2021-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
+"title": "MTG: Innistrad: Midnight Hunt - Draft Booster -E- (Display 36 Stk.)",
+"set": "Innistrad: Midnight Hunt",
+"type": "Draft",
+"lang": "EN",
+"price": 115.0,
+"avail": false,
+"release": "2021-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
+"title": "MTG: Kaldheim Draft Booster -D- (Display - 36 Stk.)",
+"set": "Kaldheim",
+"type": "Draft",
+"lang": "DE",
+"price": 115.0,
+"avail": false,
+"release": "2021-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
+"title": "MTG: Kaldheim Draft Booster -E- (Display - 36 Stk.)",
+"set": "Kaldheim",
+"type": "Draft",
+"lang": "EN",
+"price": 115.0,
+"avail": false,
+"release": "2021-02",
 "stand": "2026-12-03"
 },
 {
@@ -7521,6 +9699,17 @@
 "price": 199.9,
 "avail": true,
 "release": "2026-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
+"title": "MTG: Marsch der Maschine - Draft-Booster -D- (Display - 36 Stk.)",
+"set": "March of the Machine",
+"type": "Draft",
+"lang": "DE",
+"price": 119.9,
+"avail": true,
+"release": "2023-04",
 "stand": "2026-12-03"
 },
 {
@@ -7932,6 +10121,28 @@
 },
 {
 "shop": "Softridge",
+"title": "MTG: Strassen von Neu-Capenna - Draft-Booster -D- (Display - 36 Stk.)",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "DE",
+"price": 129.9,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
+"title": "MTG: Streets of New Capenna - Draft Booster -E- (Display - 36 Stk.)",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "EN",
+"price": 129.9,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
 "title": "MTG: Tarkir: Drachensturm - Play-Booster -D- (Display - 30 Stk.)",
 "set": "Tarkir: Dragonstorm",
 "type": "Play",
@@ -8009,6 +10220,17 @@
 },
 {
 "shop": "Softridge",
+"title": "MTG: Krieg der Brüder - Draft-Booster -D- (Display - 36 Stk.)",
+"set": "The Brothers' War",
+"type": "Draft",
+"lang": "DE",
+"price": 129.9,
+"avail": false,
+"release": "2022-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
 "title": "MTG: MTG: Der Hobbit - Sammler-Booster -D- (Display 12 Stk.) (Max. 1 Stk. pro Kunde)",
 "set": "The Hobbit",
 "type": "Collector",
@@ -8042,6 +10264,17 @@
 },
 {
 "shop": "Softridge",
+"title": "MTG: The Lord of the Rings - Tales of Middle-earth Draft Booster (Display - 36 Stk.) -E-",
+"set": "The Lord of the Rings: Tales of Middle-earth",
+"type": "Draft",
+"lang": "EN",
+"price": 179.9,
+"avail": false,
+"release": "2023-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
 "title": "MTG: The Lord of the Rings - Tales of Middle-earth Set Booster (Display - 30 Stk.) -E-",
 "set": "The Lord of the Rings: Tales of Middle-earth",
 "type": "Set",
@@ -8053,11 +10286,44 @@
 },
 {
 "shop": "Softridge",
+"title": "MTG: The Lost Caverns of Ixalan - Draft Booster -E- (Display - 36 Stk.)",
+"set": "The Lost Caverns of Ixalan",
+"type": "Draft",
+"lang": "EN",
+"price": 149.9,
+"avail": false,
+"release": "2023-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
+"title": "MTG: Unfinity Booster -E- (Display - 36 Stk.)",
+"set": "Unfinity",
+"type": "Draft",
+"lang": "EN",
+"price": 199.9,
+"avail": false,
+"release": "2022-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
 "title": "MTG: Wilds of Eldraine - Collector Booster -E- (Display - 12 Stk.)",
 "set": "Wilds of Eldraine",
 "type": "Collector",
 "lang": "EN",
 "price": 259.9,
+"avail": false,
+"release": "2023-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Softridge",
+"title": "MTG: Wildnis von Eldraine - Draft-Booster -D- (Display - 36 Stk.)",
+"set": "Wilds of Eldraine",
+"type": "Draft",
+"lang": "DE",
+"price": 129.9,
 "avail": false,
 "release": "2023-09",
 "stand": "2026-12-03"
@@ -8086,6 +10352,17 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Adventures in the Forgotten Realms - Draft Booster Box",
+"set": "Adventures in the Forgotten Realms",
+"type": "Draft",
+"lang": "EN",
+"price": 189.9,
+"avail": true,
+"release": "2021-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Adventures in the Forgotten Realms - Set Booster Box",
 "set": "Adventures in the Forgotten Realms",
 "type": "Set",
@@ -8093,6 +10370,28 @@
 "price": 239.9,
 "avail": true,
 "release": "2021-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Aether Revolt Booster Box",
+"set": "Aether Revolt",
+"type": "Draft",
+"lang": "EN",
+"price": 129.9,
+"avail": true,
+"release": "2017-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Aether Revolt Booster Box - Japanese",
+"set": "Aether Revolt",
+"type": "Draft",
+"lang": "JP",
+"price": 149.9,
+"avail": true,
+"release": "2017-01",
 "stand": "2026-12-03"
 },
 {
@@ -8119,6 +10418,17 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Amonkhet Booster Box",
+"set": "Amonkhet",
+"type": "Draft",
+"lang": "EN",
+"price": 279.9,
+"avail": false,
+"release": "2017-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Avatar: The Last Airbender - Collector Booster Display",
 "set": "Avatar: The Last Airbender",
 "type": "Collector",
@@ -8137,6 +10447,28 @@
 "price": 119.9,
 "avail": true,
 "release": "2025-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Battle for Zendikar Booster Box",
+"set": "Battle for Zendikar",
+"type": "Draft",
+"lang": "EN",
+"price": 199.9,
+"avail": false,
+"release": "2015-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Battlebond Booster Box",
+"set": "Battlebond",
+"type": "Draft",
+"lang": "EN",
+"price": 399.9,
+"avail": true,
+"release": "2018-06",
 "stand": "2026-12-03"
 },
 {
@@ -8174,11 +10506,33 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Born of the Gods Booster Box",
+"set": "Born of the Gods",
+"type": "Draft",
+"lang": "EN",
+"price": 149.9,
+"avail": false,
+"release": "2014-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Commander Legends - Collector Booster Box",
 "set": "Commander Legends",
 "type": "Collector",
 "lang": "EN",
 "price": 499.9,
+"avail": true,
+"release": "2020-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Commander Legends - Draft Booster Box",
+"set": "Commander Legends",
+"type": "Draft",
+"lang": "EN",
+"price": 324.9,
 "avail": true,
 "release": "2020-11",
 "stand": "2026-12-03"
@@ -8207,6 +10561,17 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Commander Legends: Battle for Baldur's Gate - Draft Booster Box",
+"set": "Commander Legends: Battle for Baldur's Gate",
+"type": "Draft",
+"lang": "EN",
+"price": 299.9,
+"avail": true,
+"release": "2022-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Commander Legends: Battle for Baldur's Gate - Set Booster Box",
 "set": "Commander Legends: Battle for Baldur's Gate",
 "type": "Set",
@@ -8223,6 +10588,17 @@
 "type": "Collector",
 "lang": "EN",
 "price": 549.9,
+"avail": true,
+"release": "2023-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Commander Masters - Draft Booster Box",
+"set": "Commander Masters",
+"type": "Draft",
+"lang": "EN",
+"price": 419.9,
 "avail": true,
 "release": "2023-08",
 "stand": "2026-12-03"
@@ -8251,11 +10627,55 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Conspiracy: Take the Crown Booster Box",
+"set": "Conspiracy: Take the Crown",
+"type": "Draft",
+"lang": "EN",
+"price": 249.9,
+"avail": false,
+"release": "2016-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Core Set 2019 Booster Box",
+"set": "Core Set 2019",
+"type": "Draft",
+"lang": "EN",
+"price": 199.9,
+"avail": true,
+"release": "2018-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Core Set 2020 - Booster Box",
+"set": "Core Set 2020",
+"type": "Draft",
+"lang": "EN",
+"price": 149.9,
+"avail": true,
+"release": "2019-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Core Set 2021 - Collector Booster Box",
 "set": "Core Set 2021",
 "type": "Collector",
 "lang": "EN",
 "price": 499.9,
+"avail": true,
+"release": "2020-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Core Set 2021 - Booster Box",
+"set": "Core Set 2021",
+"type": "Draft",
+"lang": "EN",
+"price": 139.9,
 "avail": true,
 "release": "2020-07",
 "stand": "2026-12-03"
@@ -8273,11 +10693,33 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Dominaria Remastered - Draft Booster Box",
+"set": "Dominaria Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 279.9,
+"avail": true,
+"release": "2023-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Dominaria United - Collector Booster Box",
 "set": "Dominaria United",
 "type": "Collector",
 "lang": "EN",
 "price": 279.9,
+"avail": true,
+"release": "2022-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Dominaria United - Draft Booster Box",
+"set": "Dominaria United",
+"type": "Draft",
+"lang": "EN",
+"price": 139.9,
 "avail": true,
 "release": "2022-09",
 "stand": "2026-12-03"
@@ -8302,6 +10744,28 @@
 "price": 449.9,
 "avail": true,
 "release": "2022-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Double Masters 2022 - Draft Booster Box",
+"set": "Double Masters 2022",
+"type": "Draft",
+"lang": "EN",
+"price": 399.9,
+"avail": true,
+"release": "2022-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Dragon's Maze Booster Box",
+"set": "Dragon's Maze",
+"type": "Draft",
+"lang": "EN",
+"price": 179.9,
+"avail": true,
+"release": "2013-05",
 "stand": "2026-12-03"
 },
 {
@@ -8350,6 +10814,17 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Eldritch Moon Booster Box",
+"set": "Eldritch Moon",
+"type": "Draft",
+"lang": "EN",
+"price": 149.9,
+"avail": false,
+"release": "2016-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Magic: The Gathering - FINAL FANTASY - Collector Booster Display",
 "set": "Final Fantasy",
 "type": "Collector",
@@ -8394,12 +10869,89 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Gatecrash Booster Box",
+"set": "Gatecrash",
+"type": "Draft",
+"lang": "EN",
+"price": 199.9,
+"avail": true,
+"release": "2013-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Guilds Of Ravnica Booster Box",
+"set": "Guilds of Ravnica",
+"type": "Draft",
+"lang": "EN",
+"price": 149.9,
+"avail": true,
+"release": "2018-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Homelands - Booster Box",
+"set": "Homelands",
+"type": "Draft",
+"lang": "EN",
+"price": 159.9,
+"avail": false,
+"release": "1995-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Hour of Devastation Booster Box",
+"set": "Hour of Devastation",
+"type": "Draft",
+"lang": "EN",
+"price": 299.9,
+"avail": true,
+"release": "2017-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Iconic Masters Booster Box",
+"set": "Iconic Masters",
+"type": "Draft",
+"lang": "EN",
+"price": 374.9,
+"avail": true,
+"release": "2017-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Ikoria: Lair of Behemoths - Collector Booster Box",
 "set": "Ikoria: Lair of Behemoths",
 "type": "Collector",
 "lang": "EN",
 "price": 499.9,
 "avail": true,
+"release": "2020-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Ikoria: Lair of Behemoths - Booster Box",
+"set": "Ikoria: Lair of Behemoths",
+"type": "Draft",
+"lang": "EN",
+"price": 189.9,
+"avail": true,
+"release": "2020-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Ikoria: Lair of Behemoths - Booster Box - Japanese",
+"set": "Ikoria: Lair of Behemoths",
+"type": "Draft",
+"lang": "JP",
+"price": 109.9,
+"avail": false,
 "release": "2020-04",
 "stand": "2026-12-03"
 },
@@ -8438,6 +10990,17 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Innistrad: Crimson Vow - Draft Booster Box",
+"set": "Innistrad: Crimson Vow",
+"type": "Draft",
+"lang": "EN",
+"price": 119.9,
+"avail": true,
+"release": "2021-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Innistrad: Crimson Vow - Set Booster Box",
 "set": "Innistrad: Crimson Vow",
 "type": "Set",
@@ -8445,6 +11008,17 @@
 "price": 179.9,
 "avail": true,
 "release": "2021-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Innistrad: Double Feature - Draft Booster Box",
+"set": "Innistrad: Double Feature",
+"type": "Draft",
+"lang": "EN",
+"price": 169.9,
+"avail": true,
+"release": "2022-01",
 "stand": "2026-12-03"
 },
 {
@@ -8465,6 +11039,17 @@
 "type": "Collector",
 "lang": "JP",
 "price": 189.9,
+"avail": true,
+"release": "2021-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Innistrad: Midnight Hunt - Draft Booster Box",
+"set": "Innistrad: Midnight Hunt",
+"type": "Draft",
+"lang": "EN",
+"price": 99.9,
 "avail": true,
 "release": "2021-09",
 "stand": "2026-12-03"
@@ -8493,11 +11078,44 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Journey into Nyx Booster Box",
+"set": "Journey into Nyx",
+"type": "Draft",
+"lang": "EN",
+"price": 224.9,
+"avail": true,
+"release": "2014-05",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Kaladesh Booster Box",
+"set": "Kaladesh",
+"type": "Draft",
+"lang": "EN",
+"price": 219.9,
+"avail": false,
+"release": "2016-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Kaldheim - Collector Booster Box",
 "set": "Kaldheim",
 "type": "Collector",
 "lang": "EN",
 "price": 359.9,
+"avail": true,
+"release": "2021-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Kaldheim - Draft Booster Box",
+"set": "Kaldheim",
+"type": "Draft",
+"lang": "EN",
+"price": 219.9,
 "avail": true,
 "release": "2021-02",
 "stand": "2026-12-03"
@@ -8526,6 +11144,17 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Kamigawa: Neon Dynasty - Draft Booster Box",
+"set": "Kamigawa: Neon Dynasty",
+"type": "Draft",
+"lang": "EN",
+"price": 219.9,
+"avail": true,
+"release": "2022-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Kamigawa: Neon Dynasty - Set Booster Box",
 "set": "Kamigawa: Neon Dynasty",
 "type": "Set",
@@ -8533,6 +11162,17 @@
 "price": 399.9,
 "avail": true,
 "release": "2022-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Khans of Tarkir Booster Box",
+"set": "Khans of Tarkir",
+"type": "Draft",
+"lang": "EN",
+"price": 199.9,
+"avail": true,
+"release": "2014-09",
 "stand": "2026-12-03"
 },
 {
@@ -8559,11 +11199,33 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Magic Origins Booster Box",
+"set": "Magic Origins",
+"type": "Draft",
+"lang": "EN",
+"price": 249.9,
+"avail": true,
+"release": "2015-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "March of the Machine - Collector Booster Box",
 "set": "March of the Machine",
 "type": "Collector",
 "lang": "EN",
 "price": 599.9,
+"avail": true,
+"release": "2023-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "March of the Machine - Draft Booster Box",
+"set": "March of the Machine",
+"type": "Draft",
+"lang": "EN",
+"price": 129.9,
 "avail": true,
 "release": "2023-04",
 "stand": "2026-12-03"
@@ -8647,11 +11309,33 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Masters 25 Booster Box",
+"set": "Masters 25",
+"type": "Draft",
+"lang": "EN",
+"price": 349.9,
+"avail": true,
+"release": "2018-03",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Modern Horizons 2 - Collector Booster Box",
 "set": "Modern Horizons 2",
 "type": "Collector",
 "lang": "EN",
 "price": 499.9,
+"avail": true,
+"release": "2021-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Modern Horizons 2 - Draft Booster Box",
+"set": "Modern Horizons 2",
+"type": "Draft",
+"lang": "EN",
+"price": 299.9,
 "avail": true,
 "release": "2021-06",
 "stand": "2026-12-03"
@@ -8757,6 +11441,17 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Oath of the Gatewatch Booster Box",
+"set": "Oath of the Gatewatch",
+"type": "Draft",
+"lang": "EN",
+"price": 199.9,
+"avail": true,
+"release": "2016-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Outlaws of Thunder Junction - Collector Booster Display",
 "set": "Outlaws of Thunder Junction",
 "type": "Collector",
@@ -8790,6 +11485,17 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Phyrexia: All Will Be One - Draft Booster Box",
+"set": "Phyrexia: All Will Be One",
+"type": "Draft",
+"lang": "EN",
+"price": 299.9,
+"avail": true,
+"release": "2023-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Phyrexia: All Will Be One - Set Booster Box",
 "set": "Phyrexia: All Will Be One",
 "type": "Set",
@@ -8801,11 +11507,33 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Ravnica Allegiance Booster Box",
+"set": "Ravnica Allegiance",
+"type": "Draft",
+"lang": "EN",
+"price": 139.9,
+"avail": true,
+"release": "2019-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Ravnica Remastered - Collector Booster Box",
 "set": "Ravnica Remastered",
 "type": "Collector",
 "lang": "EN",
 "price": 1599.9,
+"avail": true,
+"release": "2024-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Ravnica Remastered - Draft Booster Box",
+"set": "Ravnica Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 259.9,
 "avail": true,
 "release": "2024-01",
 "stand": "2026-12-03"
@@ -8834,6 +11562,28 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Return to Ravnica Booster Box",
+"set": "Return to Ravnica",
+"type": "Draft",
+"lang": "EN",
+"price": 224.9,
+"avail": true,
+"release": "2012-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Rivals of Ixalan Booster Box",
+"set": "Rivals of Ixalan",
+"type": "Draft",
+"lang": "EN",
+"price": 189.9,
+"avail": false,
+"release": "2018-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Secrets of Strixhaven - Collector Booster Display",
 "set": "Secrets of Strixhaven",
 "type": "Collector",
@@ -8852,6 +11602,17 @@
 "price": 119.9,
 "avail": true,
 "release": "2026-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Shadows over Innistrad Booster Box",
+"set": "Shadows over Innistrad",
+"type": "Draft",
+"lang": "EN",
+"price": 219.9,
+"avail": true,
+"release": "2016-04",
 "stand": "2026-12-03"
 },
 {
@@ -8900,6 +11661,17 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Streets of New Capenna - Draft Booster Box",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "EN",
+"price": 99.9,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Streets of New Capenna - Set Booster Box",
 "set": "Streets of New Capenna",
 "type": "Set",
@@ -8927,6 +11699,17 @@
 "type": "Collector",
 "lang": "EN",
 "price": 599.9,
+"avail": true,
+"release": "2021-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Strixhaven: School of Mages - Draft Booster Box",
+"set": "Strixhaven: School of Mages",
+"type": "Draft",
+"lang": "EN",
+"price": 149.9,
 "avail": true,
 "release": "2021-04",
 "stand": "2026-12-03"
@@ -8999,6 +11782,17 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "The Brothers' War - Draft Booster Box",
+"set": "The Brothers' War",
+"type": "Draft",
+"lang": "EN",
+"price": 169.9,
+"avail": true,
+"release": "2022-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "The Brothers' War - Set Booster Box",
 "set": "The Brothers' War",
 "type": "Set",
@@ -9043,6 +11837,17 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "The Lord of the Rings: Tales of Middle-earth - Draft Booster Box",
+"set": "The Lord of the Rings: Tales of Middle-earth",
+"type": "Draft",
+"lang": "EN",
+"price": 374.9,
+"avail": true,
+"release": "2023-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "The Lord of the Rings: Tales of Middle-earth - Set Booster Box",
 "set": "The Lord of the Rings: Tales of Middle-earth",
 "type": "Set",
@@ -9050,6 +11855,17 @@
 "price": 449.9,
 "avail": true,
 "release": "2023-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "The Lost Caverns of Ixalan - Draft Booster Box",
+"set": "The Lost Caverns of Ixalan",
+"type": "Draft",
+"lang": "EN",
+"price": 274.9,
+"avail": true,
+"release": "2023-11",
 "stand": "2026-12-03"
 },
 {
@@ -9076,6 +11892,39 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Throne of Eldraine - Booster Box",
+"set": "Throne of Eldraine",
+"type": "Draft",
+"lang": "EN",
+"price": 169.9,
+"avail": true,
+"release": "2019-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Time Spiral Remastered - Draft Booster Box",
+"set": "Time Spiral Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 279.9,
+"avail": true,
+"release": "2021-03",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Ultimate Masters Booster Box",
+"set": "Ultimate Masters",
+"type": "Draft",
+"lang": "EN",
+"price": 599.9,
+"avail": false,
+"release": "2018-12",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Unfinity - Collector Booster Box",
 "set": "Unfinity",
 "type": "Collector",
@@ -9087,11 +11936,55 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Unfinity - Draft Booster Box",
+"set": "Unfinity",
+"type": "Draft",
+"lang": "EN",
+"price": 159.9,
+"avail": true,
+"release": "2022-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Unstable Booster Box",
+"set": "Unstable",
+"type": "Draft",
+"lang": "EN",
+"price": 219.9,
+"avail": true,
+"release": "2017-12",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "War of the Spark - Booster Box",
+"set": "War of the Spark",
+"type": "Draft",
+"lang": "EN",
+"price": 189.9,
+"avail": true,
+"release": "2019-05",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Wilds of Eldraine - Collector Booster Box",
 "set": "Wilds of Eldraine",
 "type": "Collector",
 "lang": "EN",
 "price": 599.9,
+"avail": true,
+"release": "2023-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Wilds of Eldraine - Draft Booster Box",
+"set": "Wilds of Eldraine",
+"type": "Draft",
+"lang": "EN",
+"price": 279.9,
 "avail": true,
 "release": "2023-09",
 "stand": "2026-12-03"
@@ -9120,6 +12013,28 @@
 },
 {
 "shop": "The Mana Shop",
+"title": "Zendikar Rising - Draft Booster Box",
+"set": "Zendikar Rising",
+"type": "Draft",
+"lang": "EN",
+"price": 129.9,
+"avail": true,
+"release": "2020-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
+"title": "Zendikar Rising - Draft Booster Box - Japanese",
+"set": "Zendikar Rising",
+"type": "Draft",
+"lang": "JP",
+"price": 99.9,
+"avail": true,
+"release": "2020-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Mana Shop",
 "title": "Zendikar Rising - Set Booster Box",
 "set": "Zendikar Rising",
 "type": "Set",
@@ -9127,6 +12042,17 @@
 "price": 199.9,
 "avail": true,
 "release": "2020-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Dungeons & Dragons: Adventures in the Forgotten Realms (AFR) – Draft Booster Display {englisch}",
+"set": "Adventures in the Forgotten Realms",
+"type": "Draft",
+"lang": "EN",
+"price": 129.95,
+"avail": false,
+"release": "2021-07",
 "stand": "2026-12-03"
 },
 {
@@ -9285,6 +12211,28 @@
 },
 {
 "shop": "The Uncommon Shop",
+"title": "Magic – Commander Legends: Battle for Baldur’s Gate (CLB) – Draft Booster Display {deutsch}",
+"set": "Commander Legends: Battle for Baldur's Gate",
+"type": "Draft",
+"lang": "DE",
+"price": 119.95,
+"avail": false,
+"release": "2022-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Commander Legends: Battle for Baldur’s Gate (CLB) – Draft Booster Display {franzosisch}",
+"set": "Commander Legends: Battle for Baldur's Gate",
+"type": "Draft",
+"lang": "FR",
+"price": 109.95,
+"avail": false,
+"release": "2022-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
 "title": "Magic – Commander Legends: Battle for Baldur’s Gate (CLB) – Set Booster Display {englisch}",
 "set": "Commander Legends: Battle for Baldur's Gate",
 "type": "Set",
@@ -9318,6 +12266,28 @@
 },
 {
 "shop": "The Uncommon Shop",
+"title": "Magic – Commander Masters (CMM) – Draft Booster Display {deutsch}",
+"set": "Commander Masters",
+"type": "Draft",
+"lang": "DE",
+"price": 309.95,
+"avail": false,
+"release": "2023-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Commander Masters (CMM) – Draft Booster Display {englisch}",
+"set": "Commander Masters",
+"type": "Draft",
+"lang": "EN",
+"price": 304.95,
+"avail": false,
+"release": "2023-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
 "title": "Magic – Commander Masters (CMM) – Set Booster Display {deutsch}",
 "set": "Commander Masters",
 "type": "Set",
@@ -9336,6 +12306,39 @@
 "price": 599.95,
 "avail": true,
 "release": "2023-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Core Set 2020 (M20) – Draft Booster Display {englisch}",
+"set": "Core Set 2020",
+"type": "Draft",
+"lang": "EN",
+"price": 149.95,
+"avail": true,
+"release": "2019-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Core Set 2021 (M21) – Draft Booster Display {deutsch}",
+"set": "Core Set 2021",
+"type": "Draft",
+"lang": "DE",
+"price": 129.95,
+"avail": false,
+"release": "2020-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Core Set 2021 (M21) – Draft Booster Display {englisch}",
+"set": "Core Set 2021",
+"type": "Draft",
+"lang": "EN",
+"price": 199.95,
+"avail": false,
+"release": "2020-07",
 "stand": "2026-12-03"
 },
 {
@@ -9362,6 +12365,28 @@
 },
 {
 "shop": "The Uncommon Shop",
+"title": "Magic – Dominaria Remastered (DMR) – Draft Booster Display {deutsch}",
+"set": "Dominaria Remastered",
+"type": "Draft",
+"lang": "DE",
+"price": 224.95,
+"avail": false,
+"release": "2023-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Dominaria Remastered (DMR) – Draft Booster Display {englisch}",
+"set": "Dominaria Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 219.95,
+"avail": false,
+"release": "2023-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
 "title": "Magic – Dominaria United (DMU) – Collector Booster Display {deutsch}",
 "set": "Dominaria United",
 "type": "Collector",
@@ -9378,6 +12403,28 @@
 "type": "Collector",
 "lang": "EN",
 "price": 349.95,
+"avail": false,
+"release": "2022-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Dominaria United (DMU) – Draft Booster Display {deutsch}",
+"set": "Dominaria United",
+"type": "Draft",
+"lang": "DE",
+"price": 124.95,
+"avail": true,
+"release": "2022-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Dominaria United (DMU) – Draft Booster Display {englisch}",
+"set": "Dominaria United",
+"type": "Draft",
+"lang": "EN",
+"price": 139.95,
 "avail": false,
 "release": "2022-09",
 "stand": "2026-12-03"
@@ -9411,6 +12458,28 @@
 "type": "Collector",
 "lang": "EN",
 "price": 369.95,
+"avail": false,
+"release": "2022-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Double Masters 2022 (2X2) – Draft Booster Display {deutsch}",
+"set": "Double Masters 2022",
+"type": "Draft",
+"lang": "DE",
+"price": 349.95,
+"avail": true,
+"release": "2022-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Double Masters 2022 (2X2) – Draft Booster Display {englisch}",
+"set": "Double Masters 2022",
+"type": "Draft",
+"lang": "EN",
+"price": 399.95,
 "avail": false,
 "release": "2022-07",
 "stand": "2026-12-03"
@@ -9615,6 +12684,39 @@
 },
 {
 "shop": "The Uncommon Shop",
+"title": "Magic – Guilds of Ravnica (GRN) – Draft Booster Display {deutsch}",
+"set": "Guilds of Ravnica",
+"type": "Draft",
+"lang": "DE",
+"price": 139.95,
+"avail": true,
+"release": "2018-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Guilds of Ravnica (GRN) – Draft Booster Display {englisch}",
+"set": "Guilds of Ravnica",
+"type": "Draft",
+"lang": "EN",
+"price": 149.95,
+"avail": false,
+"release": "2018-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Ikoria: Lair of Behemoths (IKO) – Draft Booster Display {englisch}",
+"set": "Ikoria: Lair of Behemoths",
+"type": "Draft",
+"lang": "EN",
+"price": 169.95,
+"avail": false,
+"release": "2020-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
 "title": "Magic – Innistrad Remastered (INR) – Collector Booster Display {englisch}",
 "set": "Innistrad Remastered",
 "type": "Collector",
@@ -9681,6 +12783,28 @@
 },
 {
 "shop": "The Uncommon Shop",
+"title": "Magic – Innistrad: Crimson Vow (VOW) – Draft Booster Display {deutsch}",
+"set": "Innistrad: Crimson Vow",
+"type": "Draft",
+"lang": "DE",
+"price": 119.95,
+"avail": false,
+"release": "2021-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Innistrad: Crimson Vow (VOW) – Draft Booster Display {englisch}",
+"set": "Innistrad: Crimson Vow",
+"type": "Draft",
+"lang": "EN",
+"price": 119.95,
+"avail": false,
+"release": "2021-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
 "title": "Magic – Innistrad: Midnight Hunt (MID) – Collector Booster Display {deutsch}",
 "set": "Innistrad: Midnight Hunt",
 "type": "Collector",
@@ -9703,6 +12827,28 @@
 },
 {
 "shop": "The Uncommon Shop",
+"title": "Magic – Innistrad: Midnight Hunt (MID) – Draft Booster Display {englisch}",
+"set": "Innistrad: Midnight Hunt",
+"type": "Draft",
+"lang": "EN",
+"price": 119.95,
+"avail": false,
+"release": "2021-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Innistrad: Midnight Hunt (MID) – Draft Booster Display {franzosisch}",
+"set": "Innistrad: Midnight Hunt",
+"type": "Draft",
+"lang": "FR",
+"price": 109.95,
+"avail": false,
+"release": "2021-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
 "title": "Magic – Innistrad: Midnight Hunt (MID) – Set Booster Display {englisch}",
 "set": "Innistrad: Midnight Hunt",
 "type": "Set",
@@ -9714,6 +12860,17 @@
 },
 {
 "shop": "The Uncommon Shop",
+"title": "Magic – Kaladesh (KLD) – Booster Display {englisch}",
+"set": "Kaladesh",
+"type": "Draft",
+"lang": "EN",
+"price": 799.95,
+"avail": true,
+"release": "2016-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
 "title": "Magic – Kaldheim (KHM) – Collector Booster Display {englisch}",
 "set": "Kaldheim",
 "type": "Collector",
@@ -9721,6 +12878,28 @@
 "price": 279.95,
 "avail": false,
 "release": "2021-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Kaldheim (KHM) – Draft Booster Display {englisch}",
+"set": "Kaldheim",
+"type": "Draft",
+"lang": "EN",
+"price": 124.95,
+"avail": false,
+"release": "2021-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Kamigawa: Neon Dynasty (NEO) – Draft Booster Display {englisch}",
+"set": "Kamigawa: Neon Dynasty",
+"type": "Draft",
+"lang": "EN",
+"price": 149.95,
+"avail": false,
+"release": "2022-02",
 "stand": "2026-12-03"
 },
 {
@@ -9806,8 +12985,8 @@
 "set": "March of the Machine",
 "type": "Collector",
 "lang": "EN",
-"price": 799.95,
-"avail": false,
+"price": 899.95,
+"avail": true,
 "release": "2023-04",
 "stand": "2026-12-03"
 },
@@ -10143,6 +13322,17 @@
 },
 {
 "shop": "The Uncommon Shop",
+"title": "Magic – Phyrexia All Will Be One (ONE) – Draft Booster Display {englisch}",
+"set": "Phyrexia: All Will Be One",
+"type": "Draft",
+"lang": "EN",
+"price": 149.95,
+"avail": false,
+"release": "2023-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
 "title": "Magic – Phyrexia All Will Be One (ONE) – Set Booster Display {englisch}",
 "set": "Phyrexia: All Will Be One",
 "type": "Set",
@@ -10154,11 +13344,55 @@
 },
 {
 "shop": "The Uncommon Shop",
+"title": "Magic – Ravnica Allegiance (RNA) – Draft Booster Display {deutsch}",
+"set": "Ravnica Allegiance",
+"type": "Draft",
+"lang": "DE",
+"price": 149.95,
+"avail": true,
+"release": "2019-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Ravnica Allegiance (RNA) – Draft Booster Display {englisch}",
+"set": "Ravnica Allegiance",
+"type": "Draft",
+"lang": "EN",
+"price": 149.95,
+"avail": true,
+"release": "2019-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
 "title": "Magic – Ravnica Remastered (RVR) – Sammler Booster Display {japanisch}",
 "set": "Ravnica Remastered",
 "type": "Collector",
 "lang": "JP",
 "price": 329.95,
+"avail": false,
+"release": "2024-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Ravnica Remastered (RVR) – Draft Booster Display {deutsch}",
+"set": "Ravnica Remastered",
+"type": "Draft",
+"lang": "DE",
+"price": 249.95,
+"avail": true,
+"release": "2024-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Ravnica Remastered (RVR) – Draft Booster Display {englisch}",
+"set": "Ravnica Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 209.95,
 "avail": false,
 "release": "2024-01",
 "stand": "2026-12-03"
@@ -10225,7 +13459,7 @@
 "type": "Collector",
 "lang": "EN",
 "price": 449.95,
-"avail": false,
+"avail": true,
 "release": "2026-04",
 "stand": "2026-12-03"
 },
@@ -10319,6 +13553,39 @@
 },
 {
 "shop": "The Uncommon Shop",
+"title": "Magic – Streets of New Capenna (SNC) – Draft Booster Display {deutsch}",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "DE",
+"price": 124.95,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Streets of New Capenna (SNC) – Draft Booster Display {englisch}",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "EN",
+"price": 129.95,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Streets of New Capenna (SNC) – Draft Booster Display {franzosisch}",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "FR",
+"price": 109.95,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
 "title": "Magic – Streets of New Capenna (SNC) – Set Booster Display {englisch}",
 "set": "Streets of New Capenna",
 "type": "Set",
@@ -10337,6 +13604,28 @@
 "price": 114.95,
 "avail": true,
 "release": "2022-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Strixhaven: School of Mages (STX) – Draft Booster Display {deutsch}",
+"set": "Strixhaven: School of Mages",
+"type": "Draft",
+"lang": "DE",
+"price": 134.95,
+"avail": false,
+"release": "2021-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Strixhaven: School of Mages (STX) – Draft Booster Display {englisch}",
+"set": "Strixhaven: School of Mages",
+"type": "Draft",
+"lang": "EN",
+"price": 149.95,
+"avail": false,
+"release": "2021-04",
 "stand": "2026-12-03"
 },
 {
@@ -10451,6 +13740,28 @@
 },
 {
 "shop": "The Uncommon Shop",
+"title": "Magic – The Brothers War (BRO) – Draft Booster Display {deutsch}",
+"set": "The Brothers' War",
+"type": "Draft",
+"lang": "DE",
+"price": 139.95,
+"avail": true,
+"release": "2022-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – The Brothers War (BRO) – Draft Booster Display {englisch}",
+"set": "The Brothers' War",
+"type": "Draft",
+"lang": "EN",
+"price": 129.95,
+"avail": false,
+"release": "2022-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
 "title": "Magic – The Brothers War (BRO) – Set Booster Display {deutsch}",
 "set": "The Brothers' War",
 "type": "Set",
@@ -10517,11 +13828,22 @@
 },
 {
 "shop": "The Uncommon Shop",
+"title": "Magic – The Lord of the Rings: Tales of Middle-Earth (LTR) – Draft Display {englisch}",
+"set": "The Lord of the Rings: Tales of Middle-earth",
+"type": "Draft",
+"lang": "EN",
+"price": 194.95,
+"avail": false,
+"release": "2023-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
 "title": "Magic – The Lord of the Rings: Tales of Middle-Earth (LTR) – Set Booster Display {englisch}",
 "set": "The Lord of the Rings: Tales of Middle-earth",
 "type": "Set",
 "lang": "EN",
-"price": 269.95,
+"price": 449.95,
 "avail": false,
 "release": "2023-06",
 "stand": "2026-12-03"
@@ -10550,6 +13872,28 @@
 },
 {
 "shop": "The Uncommon Shop",
+"title": "Magic – The Lost Caverns of Ixalan (LCI) – Draft Booster Display {deutsch}",
+"set": "The Lost Caverns of Ixalan",
+"type": "Draft",
+"lang": "DE",
+"price": 129.95,
+"avail": false,
+"release": "2023-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – The Lost Caverns of Ixalan (LCI) – Draft Booster Display {englisch}",
+"set": "The Lost Caverns of Ixalan",
+"type": "Draft",
+"lang": "EN",
+"price": 139.95,
+"avail": false,
+"release": "2023-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
 "title": "Magic – The Lost Caverns of Ixalan (LCI) – Set Booster Display {englisch}",
 "set": "The Lost Caverns of Ixalan",
 "type": "Set",
@@ -10561,6 +13905,28 @@
 },
 {
 "shop": "The Uncommon Shop",
+"title": "Magic – Time Spiral Remastered (TSR) – Booster Display {deutsch}",
+"set": "Time Spiral Remastered",
+"type": "Draft",
+"lang": "DE",
+"price": 299.95,
+"avail": false,
+"release": "2021-03",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Time Spiral Remastered (TSR) – Booster Display {englisch}",
+"set": "Time Spiral Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 299.95,
+"avail": false,
+"release": "2021-03",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
 "title": "Magic – Unfinity (UNF) – Collector Booster Display {englisch}",
 "set": "Unfinity",
 "type": "Collector",
@@ -10568,6 +13934,39 @@
 "price": 399.95,
 "avail": true,
 "release": "2022-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Unfinity (UNF) – Draft Booster Display {englisch}",
+"set": "Unfinity",
+"type": "Draft",
+"lang": "EN",
+"price": 139.95,
+"avail": true,
+"release": "2022-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Unstable (UST) – Draft Booster Display {englisch}",
+"set": "Unstable",
+"type": "Draft",
+"lang": "EN",
+"price": 179.95,
+"avail": false,
+"release": "2017-12",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – War of the Spark (WAR) – Booster Display {englisch}",
+"set": "War of the Spark",
+"type": "Draft",
+"lang": "EN",
+"price": 249.95,
+"avail": false,
+"release": "2019-05",
 "stand": "2026-12-03"
 },
 {
@@ -10588,6 +13987,28 @@
 "type": "Collector",
 "lang": "EN",
 "price": 299.95,
+"avail": false,
+"release": "2023-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Wilds of Eldraine (WOE) – Draft Booster Display {deutsch}",
+"set": "Wilds of Eldraine",
+"type": "Draft",
+"lang": "DE",
+"price": 129.95,
+"avail": false,
+"release": "2023-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Wilds of Eldraine (WOE) – Draft Booster Display {englisch}",
+"set": "Wilds of Eldraine",
+"type": "Draft",
+"lang": "EN",
+"price": 129.95,
 "avail": false,
 "release": "2023-09",
 "stand": "2026-12-03"
@@ -10621,6 +14042,28 @@
 "type": "Collector",
 "lang": "DE",
 "price": 499.95,
+"avail": true,
+"release": "2020-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Zendikar Rising (ZNR) – Draft Booster Display {deutsch}",
+"set": "Zendikar Rising",
+"type": "Draft",
+"lang": "DE",
+"price": 149.95,
+"avail": true,
+"release": "2020-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "The Uncommon Shop",
+"title": "Magic – Zendikar Rising (ZNR) – Draft Booster Display {englisch}",
+"set": "Zendikar Rising",
+"type": "Draft",
+"lang": "EN",
+"price": 149.95,
 "avail": true,
 "release": "2020-09",
 "stand": "2026-12-03"
@@ -11496,7 +14939,7 @@
 },
 {
 "shop": "World of Games",
-"title": "Magic Der Hobbit Play Booster Display DE Nachproduktion",
+"title": "Magic Der Hobbit Play Booster Display DE",
 "set": "The Hobbit",
 "type": "Play",
 "lang": "DE",
@@ -11525,6 +14968,17 @@
 "price": 179.9,
 "avail": false,
 "release": "2023-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Zadoys",
+"title": "Adventures in the Forgotten Realms - Draft Booster Box EN",
+"set": "Adventures in the Forgotten Realms",
+"type": "Draft",
+"lang": "EN",
+"price": 99.9,
+"avail": false,
+"release": "2021-07",
 "stand": "2026-12-03"
 },
 {
@@ -11617,11 +15071,44 @@
 },
 {
 "shop": "Zadoys",
+"title": "Commander Legends - Draft Booster Box EN",
+"set": "Commander Legends",
+"type": "Draft",
+"lang": "EN",
+"price": 149.9,
+"avail": false,
+"release": "2020-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Zadoys",
+"title": "Commander Legends - Battle for Baldur's Gate Draft Booster Box EN",
+"set": "Commander Legends: Battle for Baldur's Gate",
+"type": "Draft",
+"lang": "EN",
+"price": 319.9,
+"avail": false,
+"release": "2022-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Zadoys",
 "title": "Commander Masters - Collector Booster Box EN",
 "set": "Commander Masters",
 "type": "Collector",
 "lang": "EN",
 "price": 832.9,
+"avail": false,
+"release": "2023-08",
+"stand": "2026-12-03"
+},
+{
+"shop": "Zadoys",
+"title": "Commander Masters - Draft Booster Box EN",
+"set": "Commander Masters",
+"type": "Draft",
+"lang": "EN",
+"price": 309.9,
 "avail": false,
 "release": "2023-08",
 "stand": "2026-12-03"
@@ -11672,6 +15159,17 @@
 },
 {
 "shop": "Zadoys",
+"title": "Dominaria United - Draft Booster Box EN",
+"set": "Dominaria United",
+"type": "Draft",
+"lang": "EN",
+"price": 189.9,
+"avail": false,
+"release": "2022-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Zadoys",
 "title": "Dominaria United - Set Booster Box EN",
 "set": "Dominaria United",
 "type": "Set",
@@ -11688,6 +15186,17 @@
 "type": "Collector",
 "lang": "EN",
 "price": 429.9,
+"avail": false,
+"release": "2022-07",
+"stand": "2026-12-03"
+},
+{
+"shop": "Zadoys",
+"title": "Double Masters 2022 - Draft Booster Box EN",
+"set": "Double Masters 2022",
+"type": "Draft",
+"lang": "EN",
+"price": 399.9,
 "avail": false,
 "release": "2022-07",
 "stand": "2026-12-03"
@@ -11870,6 +15379,17 @@
 },
 {
 "shop": "Zadoys",
+"title": "March of the Machine - Draft Booster Box EN",
+"set": "March of the Machine",
+"type": "Draft",
+"lang": "EN",
+"price": 119.9,
+"avail": false,
+"release": "2023-04",
+"stand": "2026-12-03"
+},
+{
+"shop": "Zadoys",
 "title": "March of the Machine - Set Booster Box EN",
 "set": "March of the Machine",
 "type": "Set",
@@ -11932,6 +15452,17 @@
 "price": 139.9,
 "avail": true,
 "release": "2025-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Zadoys",
+"title": "Modern Horizons 2 - Draft Booster Box EN",
+"set": "Modern Horizons 2",
+"type": "Draft",
+"lang": "EN",
+"price": 249.9,
+"avail": false,
+"release": "2021-06",
 "stand": "2026-12-03"
 },
 {
@@ -12024,6 +15555,17 @@
 },
 {
 "shop": "Zadoys",
+"title": "Phyrexia - All will be one Draft Booster Box EN",
+"set": "Phyrexia: All Will Be One",
+"type": "Draft",
+"lang": "EN",
+"price": 124.9,
+"avail": false,
+"release": "2023-02",
+"stand": "2026-12-03"
+},
+{
+"shop": "Zadoys",
 "title": "Phyrexia - All will be one Set Booster Box EN",
 "set": "Phyrexia: All Will Be One",
 "type": "Set",
@@ -12041,6 +15583,17 @@
 "lang": "EN",
 "price": 2462.9,
 "avail": true,
+"release": "2024-01",
+"stand": "2026-12-03"
+},
+{
+"shop": "Zadoys",
+"title": "Ravnica Remastered - Draft Booster Box EN",
+"set": "Ravnica Remastered",
+"type": "Draft",
+"lang": "EN",
+"price": 199.9,
+"avail": false,
 "release": "2024-01",
 "stand": "2026-12-03"
 },
@@ -12167,6 +15720,17 @@
 },
 {
 "shop": "Zadoys",
+"title": "The Brothers War - Draft Booster Box EN",
+"set": "The Brothers' War",
+"type": "Draft",
+"lang": "EN",
+"price": 124.9,
+"avail": false,
+"release": "2022-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Zadoys",
 "title": "The Brothers War - Set Booster Box EN",
 "set": "The Brothers' War",
 "type": "Set",
@@ -12211,6 +15775,17 @@
 },
 {
 "shop": "Zadoys",
+"title": "The Lord of the Rings - Tales of Middle-Earth Draft Booster Box EN",
+"set": "The Lord of the Rings: Tales of Middle-earth",
+"type": "Draft",
+"lang": "EN",
+"price": 209.9,
+"avail": false,
+"release": "2023-06",
+"stand": "2026-12-03"
+},
+{
+"shop": "Zadoys",
 "title": "The Lord of the Rings - Tales of Middle-Earth Set Booster Box EN",
 "set": "The Lord of the Rings: Tales of Middle-earth",
 "type": "Set",
@@ -12228,6 +15803,17 @@
 "lang": "EN",
 "price": 1294.9,
 "avail": true,
+"release": "2023-11",
+"stand": "2026-12-03"
+},
+{
+"shop": "Zadoys",
+"title": "The Lost Caverns of Ixalan - Draft Booster Box EN",
+"set": "The Lost Caverns of Ixalan",
+"type": "Draft",
+"lang": "EN",
+"price": 149.9,
+"avail": false,
 "release": "2023-11",
 "stand": "2026-12-03"
 },
@@ -12255,12 +15841,34 @@
 },
 {
 "shop": "Zadoys",
+"title": "Unfinity - Draft Booster Box EN",
+"set": "Unfinity",
+"type": "Draft",
+"lang": "EN",
+"price": 119.9,
+"avail": false,
+"release": "2022-10",
+"stand": "2026-12-03"
+},
+{
+"shop": "Zadoys",
 "title": "Wilds of Eldraine - Collector Booster Box EN",
 "set": "Wilds of Eldraine",
 "type": "Collector",
 "lang": "EN",
 "price": 999.9,
 "avail": true,
+"release": "2023-09",
+"stand": "2026-12-03"
+},
+{
+"shop": "Zadoys",
+"title": "Wilds of Eldraine - Draft Booster Box EN",
+"set": "Wilds of Eldraine",
+"type": "Draft",
+"lang": "EN",
+"price": 119.9,
+"avail": false,
 "release": "2023-09",
 "stand": "2026-12-03"
 },

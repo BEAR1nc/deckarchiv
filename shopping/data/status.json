@@ -12,7 +12,7 @@
   "ok": true,
   "last_ok": "2026-12-03",
   "note": null,
-  "count": 71,
+  "count": 84,
   "error": null
  },
  "CARAB": {
@@ -20,7 +20,7 @@
   "ok": true,
   "last_ok": "2026-12-03",
   "note": null,
-  "count": 78,
+  "count": 98,
   "error": null
  },
  "GameGalaxy": {
@@ -52,7 +52,7 @@
   "ok": true,
   "last_ok": "2026-12-03",
   "note": null,
-  "count": 35,
+  "count": 44,
   "error": null
  },
  "MaRo Games": {
@@ -60,7 +60,7 @@
   "ok": true,
   "last_ok": "2026-12-03",
   "note": null,
-  "count": 53,
+  "count": 55,
   "error": null
  },
  "Magic-Bros": {
@@ -74,7 +74,7 @@
   "ok": true,
   "last_ok": "2026-12-03",
   "note": null,
-  "count": 156,
+  "count": 248,
   "error": null
  },
  "Mr. Packhouse": {
@@ -82,7 +82,7 @@
   "ok": true,
   "last_ok": "2026-12-03",
   "note": null,
-  "count": 11,
+  "count": 13,
   "error": null
  },
  "Nook's": {
@@ -103,18 +103,19 @@
  },
  "POKEBOKA": {
   "link": "https://pokeboka.ch/shop",
-  "ok": true,
+  "ok": false,
   "last_ok": "2026-12-03",
   "note": null,
   "count": 41,
-  "error": null
+  "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://pokeboka.ch/api/public/shop-products",
+  "last_try": "2026-12-03"
  },
  "Softridge": {
   "link": "https://www.softridge.ch/de/tcg/magic-the-gathering",
   "ok": true,
   "last_ok": "2026-12-03",
   "note": null,
-  "count": 87,
+  "count": 103,
   "error": null
  },
  "CardCollectors": {
@@ -130,7 +131,7 @@
   "ok": true,
   "last_ok": "2026-12-03",
   "note": null,
-  "count": 137,
+  "count": 185,
   "error": null
  },
  "Toki": {
@@ -155,7 +156,7 @@
   "last_ok": "2026-11-26",
   "note": null,
   "last_try": "2026-12-03",
-  "error": "RuntimeError: keine Produkte gefunden (letzte Antwort: {'status': 200, 'size': 491623, 'url': 'https://www.twomoons.ch/search?search=magic+display&p=1', 'title': ''})",
+  "error": "RuntimeError: keine Produkte gefunden (letzte Antwort: {'status': 200, 'size': 480331, 'url': 'https://www.twomoons.ch/search?search=magic+display&p=1', 'title': ''})",
   "count": 26
  },
  "edujeu": {
@@ -179,7 +180,7 @@
   "ok": true,
   "last_ok": "2026-12-03",
   "note": null,
-  "count": 67,
+  "count": 119,
   "error": null
  },
  "The Mana Shop": {
@@ -187,7 +188,7 @@
   "ok": true,
   "last_ok": "2026-12-03",
   "note": null,
-  "count": 96,
+  "count": 155,
   "error": null
  },
  "World of Games": {
@@ -204,11 +205,11 @@
   "ok": true,
   "last_ok": "2026-12-03",
   "note": null,
-  "count": 68,
+  "count": 83,
   "error": null
  },
  "_meta": {
-  "updated": "2026-12-03T03:54+00:00",
+  "updated": "2026-12-03T14:24+00:00",
   "shops": [
    {
     "name": "Cards & Dice",
