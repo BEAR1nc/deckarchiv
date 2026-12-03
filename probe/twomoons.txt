@@ -1,0 +1,64 @@
+status 200 len 480172
+
+product-box: 0
+
+[('has-product-actions', 1), ('cms-element-product-listing-wrapper', 1), ('cms-element-product-listing', 1)]
+
+NO "Booster Box"; snippet:         
+                                    <div class="navigation-flyout-link-name">
+                                                                                <span itemprop="name">Lorcana</span>
+
+                                                                                                                        </div>
+                                </a>
+                                                                        
+                                                                                                                                                                            
+    
+        
+                                                                                        
+    
+    
+    <div class="navigation-flyout-categories is-level-1">
+                                                        
+                                    
+                                        
+                <div class="navigation-flyout-col"
+                     style="--zen-navigation-item: 0"                >
+                                                                                                                                                            <a class="nav-item nav-item-019c9ad5271d7eee99d0e43ffd558fc0 nav-link nav-item-019c9ad5271d7eee99d0e43ffd558fc0-link navigation-flyout-link is-level-1"
+                                   href="https://www.twomoons.ch/lorcana/display/"
+                                                                            itemprop="url"
+                                                                                                          title="Display">
+
+                                                                                                                                                            <div class="navigation-flyout-link-icon">
+                                                    
+                                                            </div>
+                                                                            
+                                    <div class="navigation-flyout-link-name">
+                                                                                <span itemprop="name">Display</span>
+
+                                                                                                                        </div>
+                                </a>
+                                                                        
+                                                                                                                                                            </div>
+                                                                    
+                                    
+                                        
+                <div class="navigation-flyout-col"
+                     style="--zen-navigation-item: 1"                >
+                                                                                           
+
+MAGIC LINKS:
+https://www.twomoons.ch/events/magic-the-gathering-events/
+https://www.twomoons.ch/magic-the-gathering/
+https://www.twomoons.ch/magic-the-gathering/booster/
+https://www.twomoons.ch/magic-the-gathering/bundle/
+https://www.twomoons.ch/magic-the-gathering/commander-deck/
+https://www.twomoons.ch/magic-the-gathering/display/
+https://www.twomoons.ch/magic-the-gathering/preorder/
+
+NORESULT? True
+
+== https://www.twomoons.ch/magic-the-gathering/display/ 200 boxes=23 pages=[]
+
+Neu | Magic the Gathering | Magic: The Gathering Star Trek | Regulärer Preis: | CHF 149.90 | Preise inkl. MwSt. zzgl. Versandkosten | Produkt Anzahl: Gib den gewünschten Wert ein oder benutze die Schaltflächen um die Anzahl zu erhöhen oder zu reduzieren. | 1 | 2 | 3 | 4
+
+<div class="card product-box box-minimal" data-product-information='{"id":"01a1442d1dae709dbed1b8348f78ad35","name":"Magic: The Gathering Star Trek","brand":"Wizards of the Coast","price":149.9,"sku":"SW11633.23"}'> <div class="card-body"> <div class="product-badges"> <span class="badge bg-success badge-new">Neu</span> </div> <div class="product-image-wrapper is-standard"> <img alt="Magic: The Gathering Star Trek" class="product-image is-standard" loading="lazy" sizes="(min-width: 1400px) , (min-width: 1200px) 353.75px, (min-width: 992px) 259.77777777791px, (min-width: 768px) 323.66666666667px, (min-width: 576px) 249px, (min-width: 0px) 280px, 100vw" src="https://www.twomoons.ch/media/1a/c1/a5/1792146509/Magic%20The%20Gathering%20Star%20Trek%20booster%20box%20EN1.png?ts=1792146509" srcset="https://www.twomoons.ch/thumbnail/1a/c1/a5/1792146509/Magic%20The%20Gathering%20Star%20Trek%20booster%20box%20EN1_280x280.png?ts=1792146509 280w, https://www.twomoons.ch/thumbnail/1a/c1/a5/1792146509/Magic%20The%20Gathering%20Star%20Trek%20booster%20box%20EN1_600x600.png?ts=1792146509 600w, https://www.twomoons.ch/thumbnail/1a/c1/a5/1792146509/Magic%20The%20Gathering%20Star%20Trek%20booster%20box%20EN1_600x600.png?ts=1792146509 600w, https://www.twomoons.ch/thumbnail/1a/c1/a5/1792146509/Magic%20The%20Gathering%20Star%20Trek%20booster%20box%20EN1_400x400.png?ts=1792146509 400w" title="Magic: The Gathering Star Trek"/> <span class="twomoons-language-badges"> <img alt="Englisch" class="twomoons-language-badge" height="60" src="https://www.twomoons.ch/bundles/twomoonslanguageoverlay/languages/english.png?1795733962" title="Englisch" width="60"/> </span> </div> <div class="product-info"> <span class="brand">Magic the Gathering</span> <h2 class="product-name-headline mb-0"> <a class="product-name stretched-link" href="https://www.twomoons.ch/magic-the-gathering-star-trek-booster-box-play-englisch" title="Magic: The Gathering Star Trek"> Magic: The Gathering Star Trek </a> </h2> <div class="product-price-info"> <div class="product-price-wrapper"> <span class="visually-hidden product-price-label"> Regulärer Preis: </span> <span class="product-price"> CHF 149.90 </span> </div> <div class="product-price-tax"> <button aria-haspopup="dialog" class="product-price-tax-link btn btn-link-inline" data-ajax-modal="true" data-url="/widgets/cms/018a8ff23ee2733f8c9f57743d754810" type="button"> Preise inkl. MwSt. zzgl. Versandkosten </button> </div> </div> <div class="product-action"> <form a
