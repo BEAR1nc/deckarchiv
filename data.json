@@ -602,9 +602,9 @@
     "Delighted Halfling": "71384418-173a-4f77-adab-56e52fa23692",
     "Prince Imrahil the Fair": "a0c9c814-df6b-4b54-a233-9bed31009bed",
     "The Queen of Dale": "7d635dfb-0a48-4965-82d1-d98f943bb28d",
-    "Arwen, Mortal Queen": "f43e9590-499f-4dc6-a7da-f4a695f58dbd",
-    "Boromir, Warden of the Tower": "97ec04f9-0563-4490-b252-714df2ddbf58",
-    "Éomer, Marshal of Rohan": "e60c8be5-68be-4e29-baf5-0590ace77319",
+    "Arwen, Mortal Queen": "547f92d4-cd1d-4ca7-a6e2-6473b4d3c832",
+    "Boromir, Warden of the Tower": "f6bc3720-2892-4dda-8f30-079a1ac8e1e2",
+    "Éomer, Marshal of Rohan": "0bd31ce9-9551-4efe-8bd2-b97d8efbf75e",
     "Éowyn, Fearless Knight": "35b6da81-dc24-45b3-b94c-0d6fa00fad0c",
     "Faramir, Prince of Ithilien": "8700923a-e9ff-4ced-87fe-1ab26554623a",
     "Flowering of the White Tree": "5fe33c8a-ae61-44d2-a996-d99bb2ce89e6",
@@ -636,7 +636,7 @@
     "Mana Confluence": "504a69eb-3c2d-4bb1-b117-252b15acf0c2",
     "Misty Rainforest": "894105c4-d3ce-4d38-855b-24aa47b112c1",
     "Scalding Tarn": "49515199-f53c-4595-94ba-3a3e46b86372",
-    "Faramir, Field Commander": "17c2250a-9af1-40de-9f09-7e8c7daec520",
+    "Faramir, Field Commander": "008b953a-da2b-4c30-9424-6d6e3e938251",
     "Wayfarer's Bauble": "7219d07d-56b3-4522-9552-7f290f2c2176",
     "Lightning Helix": "227ac87a-7196-40d0-ab00-98ebafcca09a",
     "Thalia's Lieutenant": "3b619bda-12ff-4390-bda7-af0a44e5f955",
@@ -681,7 +681,14 @@
     "Éowyn, Fearless Knight": 1,
     "Flame of Anor": 1,
     "Galadriel of Lothlórien": 1,
-    "Flowering of the White Tree": 1
+    "Flowering of the White Tree": 1,
+    "Stern Scolding": 1,
+    "Erkenbrand, Lord of Westfold": 1,
+    "Arwen Undómiel": 1,
+    "Faramir, Field Commander": 1,
+    "Théoden, King of Rohan": 1,
+    "Prince Imrahil the Fair": 1,
+    "Éomer, Marshal of Rohan": 1
    }
   }
  }
