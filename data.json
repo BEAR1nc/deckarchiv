@@ -602,7 +602,7 @@
     "Delighted Halfling": "71384418-173a-4f77-adab-56e52fa23692",
     "Prince Imrahil the Fair": "a0c9c814-df6b-4b54-a233-9bed31009bed",
     "The Queen of Dale": "7d635dfb-0a48-4965-82d1-d98f943bb28d",
-    "Arwen, Mortal Queen": "a2055227-0a53-4b6b-b6d3-0eafc1884d4c",
+    "Arwen, Mortal Queen": "f43e9590-499f-4dc6-a7da-f4a695f58dbd",
     "Boromir, Warden of the Tower": "97ec04f9-0563-4490-b252-714df2ddbf58",
     "Éomer, Marshal of Rohan": "e60c8be5-68be-4e29-baf5-0590ace77319",
     "Éowyn, Fearless Knight": "35b6da81-dc24-45b3-b94c-0d6fa00fad0c",
@@ -628,7 +628,7 @@
     "Wooded Foothills": "492fa77b-d103-446f-95d0-e4b11dfac05f",
     "Cavern of Souls": "69d55219-32b0-4281-a020-52107db6d16a",
     "Flame of Anor": "e882ef7d-ddff-40f5-a4f5-bff5c8169dc1",
-    "Minas Tirith": "638c45e2-91d0-4ced-8bf7-64b2817b281a",
+    "Minas Tirith": "b38b6760-616f-4b11-8ce7-ac1223c7fd53",
     "Arid Mesa": "152ddaab-83dd-4f74-bd7f-8a14c1a9d0f2",
     "Brushland": "0cd9fc50-4930-45c8-8b58-19ba4bc22d62",
     "Great Hall of the Citadel": "219c7b57-b62b-42d1-85d9-4b57624a3f54",
@@ -657,7 +657,10 @@
     "The Shire": "248ed7a6-982a-4ff4-ba9b-3c1f47e7605c",
     "Shire Terrace": "25932483-58cd-4ae5-82bf-ab455177d117",
     "Aragorn and Arwen, Wed": "31540016-1896-47f7-9c4d-f07598c75421",
-    "Errand-Rider of Gondor": "d3f990e7-54a3-4893-8510-645b2065447b"
+    "Errand-Rider of Gondor": "d3f990e7-54a3-4893-8510-645b2065447b",
+    "Stern Scolding": "3ca1e1de-b916-445f-b3b2-0f4d0cc7ceeb",
+    "Lórien Revealed": "0ce44270-a684-4489-9077-521456e6dfaa",
+    "Fiend Hunter": "703c52d2-9e9d-4a54-82af-800fa1456d36"
    },
    "owned": {
     "Chronicle of Victory": 1,
@@ -666,7 +669,19 @@
     "Esgaroth Garrison": 1,
     "Bard the Bowman": 1,
     "Jetmir's Garden": 1,
-    "Spara's Headquarters": 1
+    "Spara's Headquarters": 1,
+    "The One Ring": 1,
+    "Andúril, Flame of the West": 1,
+    "Aragorn, King of Gondor": 1,
+    "Éowyn, Shieldmaiden": 1,
+    "The Shire": 1,
+    "Rivendell": 1,
+    "Delighted Halfling": 1,
+    "Boromir, Warden of the Tower": 1,
+    "Éowyn, Fearless Knight": 1,
+    "Flame of Anor": 1,
+    "Galadriel of Lothlórien": 1,
+    "Flowering of the White Tree": 1
    }
   }
  }
