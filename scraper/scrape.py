@@ -303,31 +303,42 @@ def uncommon():
 
 
 def twomoons():
-    items = {}
-    for q in ['play booster', 'collector booster', 'sammler', 'set booster', 'magic display']:
-        for p in range(1, 6):
-            sp = soup('https://www.twomoons.ch/search', params={'search': q, 'p': p})
-            boxes = sp.select('.product-box')
-            if not boxes:
-                break
-            for b in boxes:
-                txt = b.get_text(' ', strip=True)
-                if not re.search('magic', txt, re.I) or not re.search(r'booster box|display', txt, re.I):
-                    continue
-                if re.search(r'beginner|deck box|jumpstart|jumstart', txt, re.I):
-                    continue
-                nm = b.select_one('.product-name')
-                props = re.sub(r'\s+', ' ', ' '.join(str(x) for x in b.find_all(string=re.compile(r'\|'))))
-                m = re.search(r'Booster Box ?\| ?(Play|Draft|Collector|Set) ?\| ?(\w+)', props)
-                if not nm or not m:
-                    continue
-                prices = re.findall(r'CHF\s?([\d\'.]+)', txt)
-                if not prices:
-                    continue
-                lang = {'Englisch': 'EN', 'Deutsch': 'DE', 'Japanisch': 'JP', 'Französisch': 'FR'}.get(m.group(2), m.group(2))
-                name = f"{nm.get_text(' ', strip=True)} {m.group(1)} Booster Display ({lang})"
-                items[name] = (name, prices[0].replace("'", ''), not re.search(r'nicht mehr verf|ausverkauft', txt, re.I))
-    return list(items.values())
+    """TwoMoons (Shopware 6): Kategorie Magic > Display. Typ steht in der URL, Sprache im Sprach-Badge."""
+    import json as _json
+    items, seen = [], set()
+    for p in range(1, 11):
+        sp = soup('https://www.twomoons.ch/magic-the-gathering/display/', params={'p': p})
+        new = 0
+        for b in sp.select('.product-box'):
+            a = b.select_one('a.product-name')
+            if not a or a.get('href') in seen:
+                continue
+            seen.add(a['href']); new += 1
+            slug = a['href'].rstrip('/').rsplit('/', 1)[-1].lower()
+            txt = b.get_text(' ', strip=True)
+            if re.search(r'jumpstart|jumstart|beginner|deck-?box|bundle|commander', slug):
+                continue
+            mt = re.search(r'(play|draft|collector|set)(?:-booster)?(?:-box|-display)?', slug.split('booster-box')[-1] if 'booster-box' in slug else slug)
+            ty = {'play': 'Play', 'draft': 'Draft', 'collector': 'Collector', 'set': 'Set'}.get(mt.group(1)) if mt else ''
+            langs = [i.get('title', '') for i in b.select('.twomoons-language-badge')]
+            lang = {'Englisch': 'EN', 'Deutsch': 'DE', 'Japanisch': 'JP', 'Französisch': 'FR'}.get(langs[0], langs[0]) if langs else ''
+            try:
+                price = _json.loads(b.get('data-product-information') or '{}').get('price')
+            except ValueError:
+                price = None
+            if price is None:
+                m = re.search(r'CHF\s?([\d\'.]+)', txt)
+                price = m.group(1).replace("'", '') if m else None
+            if price is None:
+                continue
+            name = f"{a.get_text(' ', strip=True)} {ty} Booster Display ({lang})".replace('  ', ' ')
+            avail = not re.search(r'nicht mehr verf|ausverkauft|nicht verfügbar|benachrichtig', txt, re.I)
+            items.append((name, price, avail))
+        if not new:
+            break
+    if not items:
+        raise RuntimeError(f'keine Produkte gefunden (letzte Antwort: {LAST})')
+    return items
 
 
 def manashop():
