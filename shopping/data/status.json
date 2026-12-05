@@ -177,7 +177,7 @@
   "note": "manuell aktualisiert am 2026-12-05",
   "last_try": "2026-12-05",
   "error": "Shop blockiert automatische Abfragen (HTTP 403) – letzter bekannter Stand bleibt",
-  "count": 4
+  "count": 10
  },
  "Sky Spell": {
   "link": "https://skyspell.ch/collections/magic-the-gathering",
@@ -213,7 +213,7 @@
   "error": null
  },
  "_meta": {
-  "updated": "2026-12-05T08:40+00:00",
+  "updated": "2026-12-05T08:46+00:00",
   "shops": [
    {
     "name": "Cards & Dice",

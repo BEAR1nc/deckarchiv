@@ -3070,6 +3070,28 @@
 },
 {
 "shop": "Galaxus",
+"title": "Marvel Super Heroes présentoir boosters de jeu (30) *ALLEMAND* (DE)",
+"set": "Marvel Super Heroes",
+"type": "Play",
+"lang": "DE",
+"price": 129.8,
+"avail": true,
+"release": "2026-06",
+"stand": "2026-12-05"
+},
+{
+"shop": "Galaxus",
+"title": "Marvel Super Heroes présentoir boosters de jeu (30) *ANGLAIS* (EN)",
+"set": "Marvel Super Heroes",
+"type": "Play",
+"lang": "EN",
+"price": 129.9,
+"avail": true,
+"release": "2026-06",
+"stand": "2026-12-05"
+},
+{
+"shop": "Galaxus",
 "title": "Reality Fracture Collector Booster Display EN",
 "set": "Reality Fracture",
 "type": "Collector",
@@ -3077,6 +3099,39 @@
 "price": 324.0,
 "avail": true,
 "release": "2026-10",
+"stand": "2026-12-05"
+},
+{
+"shop": "Galaxus",
+"title": "Zersplitterte Realität présentoir boosters de jeu (30) *ALLEMAND* (DE)",
+"set": "Reality Fracture",
+"type": "Play",
+"lang": "DE",
+"price": 139.9,
+"avail": true,
+"release": "2026-10",
+"stand": "2026-12-05"
+},
+{
+"shop": "Galaxus",
+"title": "Secrets of Strixhaven présentoir boosters collectors (12) (EN)",
+"set": "Secrets of Strixhaven",
+"type": "Collector",
+"lang": "EN",
+"price": 479.9,
+"avail": true,
+"release": "2026-04",
+"stand": "2026-12-05"
+},
+{
+"shop": "Galaxus",
+"title": "Geheimnisse von Strixhaven présentoir boosters de jeu (30) *ALLEMAND* (DE)",
+"set": "Secrets of Strixhaven",
+"type": "Play",
+"lang": "DE",
+"price": 151.4,
+"avail": true,
+"release": "2026-04",
 "stand": "2026-12-05"
 },
 {
@@ -3097,6 +3152,17 @@
 "type": "Collector",
 "lang": "EN",
 "price": 407.99,
+"avail": true,
+"release": "2026-03",
+"stand": "2026-12-05"
+},
+{
+"shop": "Galaxus",
+"title": "Teenage Mutant Ninja Turtles présentoir boosters collectors (12) *FRANCAIS*",
+"set": "Teenage Mutant Ninja Turtles",
+"type": "Collector",
+"lang": "FR",
+"price": 424.0,
 "avail": true,
 "release": "2026-03",
 "stand": "2026-12-05"
