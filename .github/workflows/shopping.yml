@@ -23,12 +23,19 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -r scraper/requirements.txt
       - name: Preise abfragen
         run: python scraper/scrape.py
+      - name: Manuell erfasste Shops einspielen (nur wenn neu hochgeladen)
+        run: |
+          if [ "${{ github.event_name }}" = "push" ] && git diff --name-only HEAD~1 HEAD | grep -q '^scraper/manual/'; then
+            python scraper/manual_import.py scraper/manual
+          fi
       - name: Änderungen speichern
         run: |
           git config user.name "deckarchiv-bot"

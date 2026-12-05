@@ -181,7 +181,7 @@ def goodgames():
     items = []
     for it in sp.select('.ty-grid-list__item, .ut2-gl__item'):
         a = it.select_one('a.product-title, .product-title')
-        p = it.select_one('.ty-price-num')
+        p = it.select_one('[id^=sec_discounted_price]') or it.select_one('.ty-price-num')
         if not a or not p:
             continue
         txt = it.get_text(' ', strip=True)
