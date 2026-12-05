@@ -20,7 +20,7 @@
   "ok": true,
   "last_ok": "2026-12-05",
   "note": null,
-  "count": 98,
+  "count": 97,
   "error": null
  },
  "GameGalaxy": {
@@ -68,7 +68,7 @@
   "link": "https://www.magic-bros.ch",
   "ok": null,
   "last_ok": "2026-12-05",
-  "note": "manuell aktualisiert am 2026-12-05",
+  "note": "nicht automatisch (letzter Stand bleibt)",
   "count": 13
  },
  "Magictrade": {
@@ -213,7 +213,7 @@
   "error": null
  },
  "_meta": {
-  "updated": "2026-12-05T08:46+00:00",
+  "updated": "2026-12-05T13:27+00:00",
   "shops": [
    {
     "name": "Cards & Dice",

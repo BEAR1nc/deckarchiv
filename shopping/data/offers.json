@@ -716,17 +716,6 @@
 },
 {
 "shop": "CARAB",
-"title": "Magic: the Gathering - Reality Fracture - Play Booster Display {English}",
-"set": "Reality Fracture",
-"type": "Play",
-"lang": "EN",
-"price": 149.9,
-"avail": true,
-"release": "2026-10",
-"stand": "2026-12-05"
-},
-{
-"shop": "CARAB",
 "title": "Magic: the Gaterhing - Secrets of Strixhaven - Collector Booster Display {English}",
 "set": "Secrets of Strixhaven",
 "type": "Collector",
@@ -14812,7 +14801,7 @@
 "type": "Play",
 "lang": "EN",
 "price": 199.0,
-"avail": true,
+"avail": false,
 "release": "2026-08",
 "stand": "2026-12-05"
 },
@@ -15060,11 +15049,11 @@
 },
 {
 "shop": "TwoMoons",
-"title": "Modern Horizons III Play Booster Display (DE)",
+"title": "Modern Horizons III Play Booster Display (EN)",
 "set": "Modern Horizons 3",
 "type": "Play",
-"lang": "DE",
-"price": 299.9,
+"lang": "EN",
+"price": 369.9,
 "avail": true,
 "release": "2024-06",
 "stand": "2026-12-05"
