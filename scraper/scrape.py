@@ -59,7 +59,7 @@ def soup(url, **kw):
 
 
 def is_display(t):
-    return re.search(r'display|booster ?-?box', t, re.I) and not EXCL_JS.search(t)
+    return re.search(r'display|booster ?-?box|pr[ée]sentoir', t, re.I) and not EXCL_JS.search(t)
 
 
 # ---------------------------------------------------------------- Plattformen
