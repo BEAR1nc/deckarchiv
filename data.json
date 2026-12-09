@@ -659,7 +659,8 @@
     "Champion of the Parish": "f7314414-c2d2-48ed-af2c-764cf0207c62",
     "Warleader's Call": "c26cd008-0a09-4a3d-a5de-2babf79ec6c6",
     "Galadriel's Dismissal": "1b258c47-48b8-4787-9af7-1635cc17dff6",
-    "Sigarda, Champion of Light": "5c6cf357-c231-4512-aa9a-ab4a60007136"
+    "Sigarda, Champion of Light": "5c6cf357-c231-4512-aa9a-ab4a60007136",
+    "Dromoka's Command": "df1e43a8-0adc-4e26-bc56-6b914bd35838"
    },
    "owned": {
     "Aragorn, the Uniter": 1,
@@ -703,7 +704,8 @@
     "Galadriel, Light of Valinor": 1,
     "An Unexpected Party": 1,
     "Bard's Company": 1,
-    "Chronicle of Victory": 1
+    "Chronicle of Victory": 1,
+    "Celebrate the Mountain-king": 1
    }
   }
  }
