@@ -20,7 +20,7 @@
   "ok": true,
   "last_ok": "2026-12-16",
   "note": null,
-  "count": 99,
+  "count": 98,
   "error": null
  },
  "GameGalaxy": {
@@ -213,7 +213,7 @@
   "error": null
  },
  "_meta": {
-  "updated": "2026-12-16T00:29+00:00",
+  "updated": "2026-12-16T15:30+00:00",
   "shops": [
    {
     "name": "Cards & Dice",

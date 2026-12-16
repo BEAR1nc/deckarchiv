@@ -760,17 +760,6 @@
 },
 {
 "shop": "CARAB",
-"title": "Magic: the Gathering - Star Trek - Collector Booster Display {Deutsch}",
-"set": "Star Trek",
-"type": "Collector",
-"lang": "DE",
-"price": 379.9,
-"avail": true,
-"release": "2026-11",
-"stand": "2026-12-16"
-},
-{
-"shop": "CARAB",
 "title": "Magic: the Gathering - Star Trek - Collector Booster Display {English}",
 "set": "Star Trek",
 "type": "Collector",
@@ -1733,7 +1722,7 @@
 "type": "Play",
 "lang": "DE",
 "price": 99.9,
-"avail": true,
+"avail": false,
 "release": "2025-02",
 "stand": "2026-12-16"
 },
@@ -2107,7 +2096,7 @@
 "type": "Play",
 "lang": "EN",
 "price": 139.9,
-"avail": true,
+"avail": false,
 "release": "2026-01",
 "stand": "2026-12-16"
 },
@@ -7563,7 +7552,7 @@
 "type": "Play",
 "lang": "EN",
 "price": 129.9,
-"avail": false,
+"avail": true,
 "release": "2026-11",
 "stand": "2026-12-16"
 },
@@ -8944,7 +8933,7 @@
 },
 {
 "shop": "Sky Spell",
-"title": "Modern Horizons 3 | Play Booster Display (MH3) {Normal - DE}",
+"title": "Modern Horizons 3 | Play Booster Display (MH3) {Deutsch}",
 "set": "Modern Horizons 3",
 "type": "Play",
 "lang": "DE",
@@ -8955,7 +8944,7 @@
 },
 {
 "shop": "Sky Spell",
-"title": "Modern Horizons 3 | Play Booster Display (MH3) {Normal - EN}",
+"title": "Modern Horizons 3 | Play Booster Display (MH3) {Englisch}",
 "set": "Modern Horizons 3",
 "type": "Play",
 "lang": "EN",
@@ -9571,7 +9560,7 @@
 },
 {
 "shop": "Sky Spell",
-"title": "The Lost Caverns of Ixalan - Draft Booster Display (LCI) {Normal - DE}",
+"title": "The Lost Caverns of Ixalan - Draft Booster Display (LCI) {Deutsch}",
 "set": "The Lost Caverns of Ixalan",
 "type": "Draft",
 "lang": "DE",
@@ -9582,7 +9571,7 @@
 },
 {
 "shop": "Sky Spell",
-"title": "The Lost Caverns of Ixalan - Draft Booster Display (LCI) {Normal - EN}",
+"title": "The Lost Caverns of Ixalan - Draft Booster Display (LCI) {Englisch}",
 "set": "The Lost Caverns of Ixalan",
 "type": "Draft",
 "lang": "EN",
@@ -11248,7 +11237,7 @@
 "type": "Draft",
 "lang": "EN",
 "price": 159.9,
-"avail": true,
+"avail": false,
 "release": "2020-07",
 "stand": "2026-12-16"
 },
@@ -11336,7 +11325,7 @@
 "type": "Draft",
 "lang": "EN",
 "price": 179.9,
-"avail": true,
+"avail": false,
 "release": "2013-05",
 "stand": "2026-12-16"
 },
@@ -11457,7 +11446,7 @@
 "type": "Draft",
 "lang": "EN",
 "price": 149.9,
-"avail": true,
+"avail": false,
 "release": "2018-10",
 "stand": "2026-12-16"
 },
@@ -11566,7 +11555,7 @@
 "set": "Innistrad: Crimson Vow",
 "type": "Draft",
 "lang": "EN",
-"price": 119.9,
+"price": 129.9,
 "avail": true,
 "release": "2021-11",
 "stand": "2026-12-16"
@@ -11985,7 +11974,7 @@
 "type": "Play",
 "lang": "EN",
 "price": 159.9,
-"avail": true,
+"avail": false,
 "release": "2024-02",
 "stand": "2026-12-16"
 },
@@ -12084,7 +12073,7 @@
 "type": "Draft",
 "lang": "EN",
 "price": 139.9,
-"avail": true,
+"avail": false,
 "release": "2019-01",
 "stand": "2026-12-16"
 },
@@ -12171,7 +12160,7 @@
 "set": "Secrets of Strixhaven",
 "type": "Play",
 "lang": "EN",
-"price": 119.9,
+"price": 124.9,
 "avail": true,
 "release": "2026-04",
 "stand": "2026-12-16"
