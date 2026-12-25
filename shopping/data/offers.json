@@ -1064,7 +1064,7 @@
 "price": 238.9,
 "avail": false,
 "release": "2021-07",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1073,9 +1073,9 @@
 "type": "Play",
 "lang": "DE",
 "price": 134.9,
-"avail": true,
+"avail": false,
 "release": "2025-02",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1086,18 +1086,7 @@
 "price": 134.9,
 "avail": true,
 "release": "2025-02",
-"stand": "2026-12-05"
-},
-{
-"shop": "CardCollectors",
-"title": "MtG – Amonkhet: Booster Box (DE)",
-"set": "Amonkhet",
-"type": "Draft",
-"lang": "DE",
-"price": 319.9,
-"avail": true,
-"release": "2017-04",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1108,7 +1097,7 @@
 "price": 137.9,
 "avail": true,
 "release": "2025-11",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1119,7 +1108,7 @@
 "price": 137.9,
 "avail": true,
 "release": "2025-11",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1130,7 +1119,7 @@
 "price": 169.9,
 "avail": false,
 "release": "2024-08",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1141,7 +1130,7 @@
 "price": 299.9,
 "avail": true,
 "release": "2022-06",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1152,7 +1141,7 @@
 "price": 323.5,
 "avail": true,
 "release": "2022-06",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1163,7 +1152,7 @@
 "price": 199.9,
 "avail": false,
 "release": "2023-01",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1174,7 +1163,7 @@
 "price": 169.9,
 "avail": false,
 "release": "2024-09",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1185,7 +1174,7 @@
 "price": 165.9,
 "avail": false,
 "release": "2025-08",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1196,7 +1185,7 @@
 "price": 165.9,
 "avail": false,
 "release": "2025-06",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1207,7 +1196,7 @@
 "price": 159.9,
 "avail": false,
 "release": "2024-11",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1216,9 +1205,9 @@
 "type": "Play",
 "lang": "EN",
 "price": 199.9,
-"avail": true,
+"avail": false,
 "release": "2025-01",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1229,7 +1218,7 @@
 "price": 218.9,
 "avail": false,
 "release": "2021-11",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1240,7 +1229,7 @@
 "price": 238.9,
 "avail": true,
 "release": "2021-09",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1251,7 +1240,7 @@
 "price": 165.0,
 "avail": true,
 "release": "2021-09",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1262,7 +1251,7 @@
 "price": 154.5,
 "avail": true,
 "release": "2021-02",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1271,9 +1260,9 @@
 "type": "Draft",
 "lang": "EN",
 "price": 154.5,
-"avail": true,
+"avail": false,
 "release": "2021-02",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1284,7 +1273,7 @@
 "price": 139.9,
 "avail": true,
 "release": "2026-01",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1295,7 +1284,7 @@
 "price": 139.9,
 "avail": false,
 "release": "2026-01",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1306,7 +1295,7 @@
 "price": 124.9,
 "avail": false,
 "release": "2023-04",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1317,7 +1306,7 @@
 "price": 399.9,
 "avail": true,
 "release": "2026-06",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1328,7 +1317,7 @@
 "price": 399.9,
 "avail": false,
 "release": "2026-06",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1339,7 +1328,7 @@
 "price": 118.9,
 "avail": true,
 "release": "2026-06",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1350,7 +1339,7 @@
 "price": 118.9,
 "avail": true,
 "release": "2026-06",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1361,7 +1350,7 @@
 "price": 169.9,
 "avail": true,
 "release": "2025-09",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1372,7 +1361,7 @@
 "price": 169.9,
 "avail": true,
 "release": "2025-09",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1383,7 +1372,7 @@
 "price": 169.9,
 "avail": true,
 "release": "2024-02",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1394,7 +1383,7 @@
 "price": 289.9,
 "avail": true,
 "release": "2027-02",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1405,7 +1394,7 @@
 "price": 289.9,
 "avail": false,
 "release": "2027-02",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1416,7 +1405,7 @@
 "price": 129.9,
 "avail": true,
 "release": "2027-02",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1427,18 +1416,7 @@
 "price": 129.9,
 "avail": true,
 "release": "2027-02",
-"stand": "2026-12-05"
-},
-{
-"shop": "CardCollectors",
-"title": "MtG – Oath of the Gatewatch: Booster Box (EN)",
-"set": "Oath of the Gatewatch",
-"type": "Draft",
-"lang": "EN",
-"price": 155.0,
-"avail": true,
-"release": "2016-01",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1449,7 +1427,7 @@
 "price": 229.9,
 "avail": true,
 "release": "2023-02",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1458,9 +1436,9 @@
 "type": "Draft",
 "lang": "EN",
 "price": 223.5,
-"avail": true,
+"avail": false,
 "release": "2024-01",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1471,7 +1449,7 @@
 "price": 347.9,
 "avail": true,
 "release": "2026-10",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1482,7 +1460,7 @@
 "price": 134.9,
 "avail": true,
 "release": "2026-10",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1493,7 +1471,7 @@
 "price": 139.9,
 "avail": true,
 "release": "2026-10",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1504,7 +1482,7 @@
 "price": 134.9,
 "avail": true,
 "release": "2026-04",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1515,7 +1493,7 @@
 "price": 134.9,
 "avail": true,
 "release": "2026-04",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1526,7 +1504,7 @@
 "price": 419.9,
 "avail": true,
 "release": "2026-11",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1537,7 +1515,7 @@
 "price": 419.9,
 "avail": true,
 "release": "2026-11",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1548,7 +1526,7 @@
 "price": 152.9,
 "avail": true,
 "release": "2026-11",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1559,7 +1537,7 @@
 "price": 152.9,
 "avail": true,
 "release": "2026-11",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1570,7 +1548,7 @@
 "price": 169.9,
 "avail": true,
 "release": "2022-04",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1581,7 +1559,7 @@
 "price": 132.9,
 "avail": true,
 "release": "2021-04",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1592,7 +1570,7 @@
 "price": 149.9,
 "avail": false,
 "release": "2025-04",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1603,7 +1581,7 @@
 "price": 419.9,
 "avail": true,
 "release": "2026-03",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1614,7 +1592,7 @@
 "price": 419.9,
 "avail": false,
 "release": "2026-03",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1625,7 +1603,7 @@
 "price": 104.9,
 "avail": true,
 "release": "2026-03",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1636,7 +1614,18 @@
 "price": 104.9,
 "avail": true,
 "release": "2026-03",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
+},
+{
+"shop": "CardCollectors",
+"title": "MTG – Der Hobbit: Sammler Booster Display – DE (1p.P.)",
+"set": "The Hobbit",
+"type": "Collector",
+"lang": "DE",
+"price": 584.9,
+"avail": true,
+"release": "2026-08",
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1647,7 +1636,7 @@
 "price": 159.9,
 "avail": true,
 "release": "2026-08",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1658,7 +1647,7 @@
 "price": 172.9,
 "avail": false,
 "release": "2026-08",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1669,7 +1658,7 @@
 "price": 214.9,
 "avail": false,
 "release": "2023-11",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "CardCollectors",
@@ -1680,7 +1669,7 @@
 "price": 227.5,
 "avail": false,
 "release": "2023-09",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Cardmaniac",
@@ -3037,14 +3026,124 @@
 },
 {
 "shop": "Galaxus",
+"title": "Aetherdrift Play Booster Display deutsch",
+"set": "Aetherdrift",
+"type": "Play",
+"lang": "DE",
+"price": 139.9,
+"avail": true,
+"release": "2025-02",
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "Aetherdrift Play Booster Display englisch",
+"set": "Aetherdrift",
+"type": "Play",
+"lang": "EN",
+"price": 130.49,
+"avail": true,
+"release": "2025-02",
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "Avatar Play-Booster Display -DE",
+"set": "Avatar: The Last Airbender",
+"type": "Play",
+"lang": "DE",
+"price": 155.0,
+"avail": true,
+"release": "2025-11",
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "Avatar, The Last Airbender - Play Booster Display (EN)",
+"set": "Avatar: The Last Airbender",
+"type": "Play",
+"lang": "EN",
+"price": 165.0,
+"avail": true,
+"release": "2025-11",
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "Duskmourn: House of Horror Play Booster Display englisch",
+"set": "Duskmourn: House of Horror",
+"type": "Play",
+"lang": "EN",
+"price": 174.0,
+"avail": true,
+"release": "2024-09",
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
 "title": "Final Fantasy Play-Booster Display -DE-",
 "set": "Final Fantasy",
 "type": "Play",
 "lang": "DE",
-"price": 197.09,
+"price": 207.95,
 "avail": true,
 "release": "2025-06",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "Foundations Play Booster Display englisch",
+"set": "Foundations",
+"type": "Play",
+"lang": "EN",
+"price": 129.9,
+"avail": true,
+"release": "2024-11",
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "MotM – The Aftermath: Collector Booster Display -EN-",
+"set": "March of the Machine: The Aftermath",
+"type": "Collector",
+"lang": "EN",
+"price": 289.9,
+"avail": true,
+"release": "2023-05",
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "Marvel Super Heroes Sammler-Booster Display deutsch",
+"set": "Marvel Super Heroes",
+"type": "Collector",
+"lang": "DE",
+"price": 349.9,
+"avail": true,
+"release": "2026-06",
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "Marvel Super Heroes Collector Booster Display englisch",
+"set": "Marvel Super Heroes",
+"type": "Collector",
+"lang": "EN",
+"price": 378.0,
+"avail": true,
+"release": "2026-06",
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "Marvel Super Heroes présentoir boosters collectors (12) *FRANCAIS* (FR)",
+"set": "Marvel Super Heroes",
+"type": "Collector",
+"lang": "FR",
+"price": 424.0,
+"avail": true,
+"release": "2026-06",
+"stand": "2026-12-25"
 },
 {
 "shop": "Galaxus",
@@ -3055,18 +3154,40 @@
 "price": 129.8,
 "avail": true,
 "release": "2026-06",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Galaxus",
-"title": "Marvel Super Heroes présentoir boosters de jeu (30) *ANGLAIS* (EN)",
-"set": "Marvel Super Heroes",
-"type": "Play",
-"lang": "EN",
-"price": 129.9,
+"title": "Marvel's Spider-Man Collector Booster Display (12 Packs) - DE",
+"set": "Marvel's Spider-Man",
+"type": "Collector",
+"lang": "DE",
+"price": 374.69,
 "avail": true,
-"release": "2026-06",
-"stand": "2026-12-05"
+"release": "2025-09",
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "Marvel's Spider-Man Play Booster Display (30 Packs) - DE",
+"set": "Marvel's Spider-Man",
+"type": "Play",
+"lang": "DE",
+"price": 99.9,
+"avail": true,
+"release": "2025-09",
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "Outlaws of Thunder Junction Play Booster Display deutsch",
+"set": "Outlaws of Thunder Junction",
+"type": "Play",
+"lang": "DE",
+"price": 161.9,
+"avail": true,
+"release": "2024-04",
+"stand": "2026-12-25"
 },
 {
 "shop": "Galaxus",
@@ -3077,7 +3198,7 @@
 "price": 324.0,
 "avail": true,
 "release": "2026-10",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Galaxus",
@@ -3088,62 +3209,106 @@
 "price": 139.9,
 "avail": true,
 "release": "2026-10",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Galaxus",
-"title": "Secrets of Strixhaven présentoir boosters collectors (12) (EN)",
-"set": "Secrets of Strixhaven",
-"type": "Collector",
+"title": "Reality Fracture présentoir boosters de jeu (30) *ANGLAIS* (EN)",
+"set": "Reality Fracture",
+"type": "Play",
 "lang": "EN",
-"price": 479.9,
+"price": 159.9,
 "avail": true,
-"release": "2026-04",
-"stand": "2026-12-05"
+"release": "2026-10",
+"stand": "2026-12-25"
 },
 {
 "shop": "Galaxus",
-"title": "Geheimnisse von Strixhaven présentoir boosters de jeu (30) *ALLEMAND* (DE)",
+"title": "Secrets of Strixhaven présentoir boosters de jeu (30) *ANGLAIS* (EN)",
 "set": "Secrets of Strixhaven",
 "type": "Play",
-"lang": "DE",
-"price": 151.4,
+"lang": "EN",
+"price": 189.95,
 "avail": true,
 "release": "2026-04",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Galaxus",
-"title": "Star Trek Play-Booster Display (30) englisch",
+"title": "Star Trek Sammler-Booster Display (12) englisch",
+"set": "Star Trek",
+"type": "Collector",
+"lang": "EN",
+"price": 399.9,
+"avail": true,
+"release": "2026-11",
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "Star Trek Play-Booster Display deutsch",
+"set": "Star Trek",
+"type": "Play",
+"lang": "DE",
+"price": 140.9,
+"avail": true,
+"release": "2026-11",
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "Star Trek Play Booster Display (30) englisch",
 "set": "Star Trek",
 "type": "Play",
 "lang": "EN",
-"price": 149.85,
+"price": 235.0,
 "avail": true,
 "release": "2026-11",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Galaxus",
-"title": "Teenage Mutant Ninja Turtles - Collector's Booster Box EN",
-"set": "Teenage Mutant Ninja Turtles",
-"type": "Collector",
-"lang": "EN",
-"price": 407.99,
-"avail": true,
-"release": "2026-03",
-"stand": "2026-12-05"
-},
-{
-"shop": "Galaxus",
-"title": "Teenage Mutant Ninja Turtles présentoir boosters collectors (12) *FRANCAIS*",
-"set": "Teenage Mutant Ninja Turtles",
-"type": "Collector",
+"title": "Les secrets de Strixhaven présentoir boosters de jeu (30) *FRANCAIS* (FR)",
+"set": "Strixhaven: School of Mages",
+"type": "Play",
 "lang": "FR",
-"price": 424.0,
+"price": 131.0,
+"avail": true,
+"release": "2021-04",
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "Tarkir: Dragonstorm Play Booster Display englisch",
+"set": "Tarkir: Dragonstorm",
+"type": "Play",
+"lang": "EN",
+"price": 199.95,
+"avail": true,
+"release": "2025-04",
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "Teenage Mutant Ninja Turtles - Play Booster Display (EN)",
+"set": "Teenage Mutant Ninja Turtles",
+"type": "Play",
+"lang": "EN",
+"price": 105.9,
 "avail": true,
 "release": "2026-03",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
+},
+{
+"shop": "Galaxus",
+"title": "The Lost Caverns of Ixalan Set Booster Display englisch",
+"set": "The Lost Caverns of Ixalan",
+"type": "Set",
+"lang": "EN",
+"price": 356.9,
+"avail": true,
+"release": "2023-11",
+"stand": "2026-12-25"
 },
 {
 "shop": "GameGalaxy",
@@ -3297,7 +3462,40 @@
 "price": 109.9,
 "avail": true,
 "release": "2025-02",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Aetherdrift Play Booster Display (30 Packs) - EN",
+"set": "Aetherdrift",
+"type": "Play",
+"lang": "EN",
+"price": 109.9,
+"avail": true,
+"release": "2025-02",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Avatar: the Last Airbender Play Booster Display (30 Packs) - DE",
+"set": "Avatar: The Last Airbender",
+"type": "Play",
+"lang": "DE",
+"price": 179.9,
+"avail": true,
+"release": "2025-11",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Avatar: the Last Airbender Play Booster Display (30 Packs) - EN",
+"set": "Avatar: The Last Airbender",
+"type": "Play",
+"lang": "EN",
+"price": 179.9,
+"avail": true,
+"release": "2025-11",
+"stand": "2026-12-25"
 },
 {
 "shop": "GoodGames Bern",
@@ -3308,7 +3506,7 @@
 "price": 149.9,
 "avail": false,
 "release": "2024-08",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "GoodGames Bern",
@@ -3319,7 +3517,128 @@
 "price": 149.9,
 "avail": true,
 "release": "2024-09",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "Innistrad: Midnight Hunt Draft Booster Display (36 Packs) - EN",
+"set": "Innistrad: Midnight Hunt",
+"type": "Draft",
+"lang": "EN",
+"price": 129.9,
+"avail": false,
+"release": "2021-09",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Lorwyn Eclipsed Play Booster Display EN",
+"set": "Lorwyn Eclipsed",
+"type": "Play",
+"lang": "EN",
+"price": 139.9,
+"avail": false,
+"release": "2026-01",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MARCH OF THE MACHINE DRAFT BOOSTER DISPLAY (36 PACKS) - EN",
+"set": "March of the Machine",
+"type": "Draft",
+"lang": "EN",
+"price": 119.9,
+"avail": true,
+"release": "2023-04",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MARCH OF THE MACHINE SET BOOSTER DISPLAY (30 PACKS) - EN",
+"set": "March of the Machine",
+"type": "Set",
+"lang": "EN",
+"price": 194.9,
+"avail": false,
+"release": "2023-04",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MARCH OF THE MACHINE: THE AFTERMATH BOOSTER DISPLAY (24 PACKS) - EN",
+"set": "March of the Machine: The Aftermath",
+"type": "Draft",
+"lang": "EN",
+"price": 69.9,
+"avail": true,
+"release": "2023-05",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Marvel Super Heroes Collector's Booster Display (12 Packs) - DE",
+"set": "Marvel Super Heroes",
+"type": "Collector",
+"lang": "DE",
+"price": 399.9,
+"avail": true,
+"release": "2026-06",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Marvel Super Heroes Collector's Booster Display (12 Packs) - EN",
+"set": "Marvel Super Heroes",
+"type": "Collector",
+"lang": "EN",
+"price": 359.9,
+"avail": false,
+"release": "2026-06",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Marvel Super Heroes Play Booster Display - DE",
+"set": "Marvel Super Heroes",
+"type": "Play",
+"lang": "DE",
+"price": 129.9,
+"avail": true,
+"release": "2026-06",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Marvel Super Heroes Play Booster Display - EN",
+"set": "Marvel Super Heroes",
+"type": "Play",
+"lang": "EN",
+"price": 129.9,
+"avail": true,
+"release": "2026-06",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Marvel's Spiderman Collector Booster Display (12 Packs) - DE",
+"set": "Marvel's Spider-Man",
+"type": "Collector",
+"lang": "DE",
+"price": 329.9,
+"avail": true,
+"release": "2025-09",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Marvel's Spider-Man Play Booster Display (30 Packs) - DE",
+"set": "Marvel's Spider-Man",
+"type": "Play",
+"lang": "DE",
+"price": 119.9,
+"avail": true,
+"release": "2025-09",
+"stand": "2026-12-25"
 },
 {
 "shop": "GoodGames Bern",
@@ -3330,7 +3649,62 @@
 "price": 134.9,
 "avail": true,
 "release": "2025-09",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Marvel Darkhold Destiny Collector's Booster Display (12 Packs) - DE",
+"set": "Marvel: Darkhold Destiny",
+"type": "Collector",
+"lang": "DE",
+"price": 399.9,
+"avail": true,
+"release": "2027-04",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Marvel Darkhold Destiny Collector's Booster Display (12 Packs) - EN",
+"set": "Marvel: Darkhold Destiny",
+"type": "Collector",
+"lang": "EN",
+"price": 449.9,
+"avail": true,
+"release": "2027-04",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Marvel Darkhold Destiny Booster Display - DE",
+"set": "Marvel: Darkhold Destiny",
+"type": "Play",
+"lang": "DE",
+"price": 149.9,
+"avail": true,
+"release": "2027-04",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Marvel Darkhold Destiny Booster Display - EN",
+"set": "Marvel: Darkhold Destiny",
+"type": "Play",
+"lang": "EN",
+"price": 149.9,
+"avail": true,
+"release": "2027-04",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Murders at Karlov Manor Play Booster Display (36 Packs) - EN",
+"set": "Murders at Karlov Manor",
+"type": "Play",
+"lang": "EN",
+"price": 129.9,
+"avail": true,
+"release": "2024-02",
+"stand": "2026-12-25"
 },
 {
 "shop": "GoodGames Bern",
@@ -3341,7 +3715,7 @@
 "price": 409.9,
 "avail": true,
 "release": "2027-02",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "GoodGames Bern",
@@ -3352,7 +3726,7 @@
 "price": 399.9,
 "avail": false,
 "release": "2027-02",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "GoodGames Bern",
@@ -3363,7 +3737,7 @@
 "price": 139.9,
 "avail": true,
 "release": "2027-02",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "GoodGames Bern",
@@ -3374,7 +3748,7 @@
 "price": 149.9,
 "avail": true,
 "release": "2027-02",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "GoodGames Bern",
@@ -3385,7 +3759,51 @@
 "price": 134.9,
 "avail": true,
 "release": "2024-04",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Reality Fracture Collector Booster Display EN",
+"set": "Reality Fracture",
+"type": "Collector",
+"lang": "EN",
+"price": 399.9,
+"avail": true,
+"release": "2026-10",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Reality Fracture Booster Display DE",
+"set": "Reality Fracture",
+"type": "Play",
+"lang": "DE",
+"price": 159.9,
+"avail": true,
+"release": "2026-10",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Reality Fracture Booster Display EN",
+"set": "Reality Fracture",
+"type": "Play",
+"lang": "EN",
+"price": 159.9,
+"avail": true,
+"release": "2026-10",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Secrets of Strixhaven Booster Display DE",
+"set": "Secrets of Strixhaven",
+"type": "Play",
+"lang": "DE",
+"price": 134.9,
+"avail": true,
+"release": "2026-04",
+"stand": "2026-12-25"
 },
 {
 "shop": "GoodGames Bern",
@@ -3396,18 +3814,95 @@
 "price": 399.9,
 "avail": true,
 "release": "2026-11",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "GoodGames Bern",
-"title": "Magic The Gathering Star Trek Collector Booster Display -EN",
+"title": "MTG - Star Trek Play Booster Display - DE",
 "set": "Star Trek",
-"type": "Collector",
-"lang": "EN",
-"price": 449.9,
+"type": "Play",
+"lang": "DE",
+"price": 159.9,
 "avail": true,
 "release": "2026-11",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "MTG - Star Trek Play Booster Display - EN",
+"set": "Star Trek",
+"type": "Play",
+"lang": "EN",
+"price": 129.9,
+"avail": true,
+"release": "2026-11",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "Streets of New Capenna Collector's Booster Display (12 Packs) - DE",
+"set": "Streets of New Capenna",
+"type": "Collector",
+"lang": "DE",
+"price": 209.9,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "Streets of New Capenna Collector's Booster Display (12 Packs) - EN",
+"set": "Streets of New Capenna",
+"type": "Collector",
+"lang": "EN",
+"price": 229.9,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "Streets of New Capenna Collector's Booster Display (12 Packs) - JP",
+"set": "Streets of New Capenna",
+"type": "Collector",
+"lang": "JP",
+"price": 209.9,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "Streets of New Capenna Draft Booster Display (36 Packs) - DE",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "DE",
+"price": 109.9,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "Streets of New Capenna Draft Booster Display (36 Packs) - EN",
+"set": "Streets of New Capenna",
+"type": "Draft",
+"lang": "EN",
+"price": 109.9,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-25"
+},
+{
+"shop": "GoodGames Bern",
+"title": "Streets of New Capenna Set Booster Display (30 Packs) - DE",
+"set": "Streets of New Capenna",
+"type": "Set",
+"lang": "DE",
+"price": 134.9,
+"avail": true,
+"release": "2022-04",
+"stand": "2026-12-25"
 },
 {
 "shop": "GoodGames Bern",
@@ -3418,7 +3913,7 @@
 "price": 420.0,
 "avail": true,
 "release": "2026-03",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "GoodGames Bern",
@@ -3429,7 +3924,7 @@
 "price": 359.9,
 "avail": true,
 "release": "2026-03",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "GoodGames Bern",
@@ -3440,7 +3935,7 @@
 "price": 129.9,
 "avail": true,
 "release": "2026-03",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Hall of Trader",
@@ -4529,7 +5024,7 @@
 "price": 129.9,
 "avail": true,
 "release": "2025-02",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Magic-Bros",
@@ -4540,7 +5035,7 @@
 "price": 179.9,
 "avail": true,
 "release": "2025-11",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Magic-Bros",
@@ -4549,9 +5044,9 @@
 "type": "Play",
 "lang": "DE",
 "price": 134.9,
-"avail": true,
+"avail": false,
 "release": "2025-08",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Magic-Bros",
@@ -4562,7 +5057,7 @@
 "price": 179.9,
 "avail": true,
 "release": "2025-06",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Magic-Bros",
@@ -4573,7 +5068,7 @@
 "price": 144.9,
 "avail": false,
 "release": "2024-11",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Magic-Bros",
@@ -4584,7 +5079,7 @@
 "price": 199.9,
 "avail": true,
 "release": "2025-01",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Magic-Bros",
@@ -4595,7 +5090,18 @@
 "price": 149.9,
 "avail": true,
 "release": "2026-06",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
+},
+{
+"shop": "Magic-Bros",
+"title": "Marvel Super Heroes - Play-Booster-Display (30 Play-Booster) - deutsch",
+"set": "Marvel Super Heroes",
+"type": "Play",
+"lang": "DE",
+"price": 169.9,
+"avail": true,
+"release": "2026-06",
+"stand": "2026-12-25"
 },
 {
 "shop": "Magic-Bros",
@@ -4606,7 +5112,7 @@
 "price": 129.9,
 "avail": true,
 "release": "2025-09",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Magic-Bros",
@@ -4617,7 +5123,7 @@
 "price": 299.9,
 "avail": true,
 "release": "2024-06",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Magic-Bros",
@@ -4628,7 +5134,7 @@
 "price": 199.9,
 "avail": false,
 "release": "2024-02",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Magic-Bros",
@@ -4639,7 +5145,7 @@
 "price": 159.9,
 "avail": true,
 "release": "2024-04",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Magic-Bros",
@@ -4650,7 +5156,7 @@
 "price": 149.9,
 "avail": true,
 "release": "2026-03",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Magic-Bros",
@@ -4661,7 +5167,7 @@
 "price": 179.9,
 "avail": true,
 "release": "2026-08",
-"stand": "2026-12-05"
+"stand": "2026-12-25"
 },
 {
 "shop": "Magictrade",
