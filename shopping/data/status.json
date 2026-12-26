@@ -2,7 +2,7 @@
  "Cards & Dice": {
   "link": "https://cardsdice.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 28,
   "error": null
@@ -10,7 +10,7 @@
  "Cardmaniac": {
   "link": "https://cardmaniac.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 84,
   "error": null
@@ -21,13 +21,13 @@
   "last_ok": "2026-12-24",
   "note": null,
   "count": 96,
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.carab.ch', port=443): Max retries exceeded with url: /shop/api/products?page=1&limit=100&sort=creationDate-desc&q=display (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.carab.ch', port=443) at 0x7fb43e1083e0>, 'Connection to www.carab.ch timed",
-  "last_try": "2026-12-25"
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.carab.ch', port=443): Max retries exceeded with url: /shop/api/products?page=1&limit=100&sort=creationDate-desc&q=display (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.carab.ch', port=443) at 0x7fddebc88740>, 'Connection to www.carab.ch timed",
+  "last_try": "2026-12-26"
  },
  "GameGalaxy": {
   "link": "https://gamegalaxy.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 13,
   "error": null
@@ -37,14 +37,14 @@
   "ok": false,
   "last_ok": "2026-12-25",
   "note": "manuell aktualisiert am 2026-12-25",
-  "last_try": "2026-12-25",
+  "last_try": "2026-12-26",
   "error": "Shop blockiert automatische Abfragen (HTTP 403) – letzter bekannter Stand bleibt",
   "count": 44
  },
  "Hall of Trader": {
   "link": "https://halloftrader.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 2,
   "error": null
@@ -52,7 +52,7 @@
  "Kabooom": {
   "link": "https://shop.kabooom.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 45,
   "error": null
@@ -60,7 +60,7 @@
  "MaRo Games": {
   "link": "https://www.maro-shop.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 49,
   "error": null
@@ -69,7 +69,7 @@
   "link": "https://www.magic-bros.ch",
   "ok": null,
   "last_ok": "2026-12-25",
-  "note": "manuell aktualisiert am 2026-12-25",
+  "note": "nicht automatisch (letzter Stand bleibt)",
   "count": 14
  },
  "Magictrade": {
@@ -78,13 +78,13 @@
   "last_ok": "2026-12-24",
   "note": null,
   "count": 249,
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='magictrade.ch', port=443): Max retries exceeded with url: /shop/de/displays (Caused by ConnectTimeoutError(<HTTPSConnection(host='magictrade.ch', port=443) at 0x7fb43d875700>, 'Connection to magictrade.ch timed out. (connect timeout=40)'))",
-  "last_try": "2026-12-25"
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='magictrade.ch', port=443): Max retries exceeded with url: /shop/de/displays (Caused by ConnectTimeoutError(<HTTPSConnection(host='magictrade.ch', port=443) at 0x7fddeb6a0ad0>, 'Connection to magictrade.ch timed out. (connect timeout=40)'))",
+  "last_try": "2026-12-26"
  },
  "Mr. Packhouse": {
   "link": "https://www.mrpackhouse.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 14,
   "error": null
@@ -92,7 +92,7 @@
  "Nook's": {
   "link": "https://www.nooks.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 10,
   "error": null
@@ -100,7 +100,7 @@
  "Pikaversum": {
   "link": "https://pikaversum.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 10,
   "error": null
@@ -108,7 +108,7 @@
  "POKEBOKA": {
   "link": "https://pokeboka.ch/shop",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 41,
   "error": null,
@@ -121,21 +121,21 @@
   "note": null,
   "count": 101,
   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.softridge.ch/api/shop/products?loadingType=79&languageId=2&navigationId=25982&filterByAllCategories=True&onlineExclusive=&displayType=1&searchTerms=mtg+display&sort=6&filter=null&page=1",
-  "last_try": "2026-12-25"
+  "last_try": "2026-12-26"
  },
  "CardCollectors": {
   "link": "https://cardcollectors.ch",
   "ok": false,
   "last_ok": "2026-12-25",
   "note": "manuell aktualisiert am 2026-12-25",
-  "last_try": "2026-12-25",
+  "last_try": "2026-12-26",
   "error": "Shop blockiert automatische Abfragen (HTTP 403) – letzter bekannter Stand bleibt",
   "count": 56
  },
  "The Uncommon Shop": {
   "link": "https://theuncommonshop.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 185,
   "error": null
@@ -143,7 +143,7 @@
  "Toki": {
   "link": "https://toki.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 26,
   "error": null
@@ -151,7 +151,7 @@
  "Trading Card Cave": {
   "link": "https://www.tradingcardcave.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 14,
   "error": null
@@ -159,7 +159,7 @@
  "TwoMoons": {
   "link": "https://www.twomoons.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "last_try": "2026-12-03",
   "error": null,
@@ -168,7 +168,7 @@
  "edujeu": {
   "link": "https://edujeu.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 6,
   "error": null
@@ -178,14 +178,14 @@
   "ok": false,
   "last_ok": "2026-12-25",
   "note": "manuell aktualisiert am 2026-12-25",
-  "last_try": "2026-12-25",
+  "last_try": "2026-12-26",
   "error": "Shop blockiert automatische Abfragen (HTTP 403) – letzter bekannter Stand bleibt",
   "count": 26
  },
  "Sky Spell": {
   "link": "https://skyspell.ch/collections/magic-the-gathering",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 124,
   "error": null
@@ -193,7 +193,7 @@
  "The Mana Shop": {
   "link": "https://themanashop.ch/en/25-booster-boxes-display",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 155,
   "error": null
@@ -201,7 +201,7 @@
  "World of Games": {
   "link": "https://www.wog.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 19,
   "error": null,
@@ -210,13 +210,13 @@
  "Zadoys": {
   "link": "https://zadoys.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "note": null,
   "count": 87,
   "error": null
  },
  "_meta": {
-  "updated": "2026-12-25T11:43+00:00",
+  "updated": "2026-12-26T11:10+00:00",
   "shops": [
    {
     "name": "Cards & Dice",
@@ -351,12 +351,12 @@
   "count": 11,
   "error": "ConnectionError: HTTPSConnectionPool(host='xn--drachehhli-kcb.ch', port=443): Max retries exceeded with url: /drachehoehli/63-2/magic/ (Caused by NewConnectionError(\"HTTPSConnection(host='xn--drachehhli-kcb.ch', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
   "note": null,
-  "last_try": "2026-12-25"
+  "last_try": "2026-12-26"
  },
  "Zwergenschmiede": {
   "link": "https://www.zwergenschmiede.ch/brands/magic-the-gathering/",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "count": 16,
   "error": null,
   "note": null
@@ -364,7 +364,7 @@
  "Le Maître de Jeux": {
   "link": "https://shop.lemaitredejeux.ch",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "count": 2,
   "error": null,
   "note": null
@@ -372,7 +372,7 @@
  "Molo 13": {
   "link": "https://molo13.ch/de/c/magic-the-gathering",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "count": 4,
   "error": null,
   "note": null
@@ -380,7 +380,7 @@
  "Red Line TCG": {
   "link": "https://www.red-line.shop/18-magic-the-gathering",
   "ok": true,
-  "last_ok": "2026-12-25",
+  "last_ok": "2026-12-26",
   "count": 5,
   "error": null,
   "note": null
