@@ -2,7 +2,7 @@
  "Cards & Dice": {
   "link": "https://cardsdice.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 28,
   "error": null
@@ -10,7 +10,7 @@
  "Cardmaniac": {
   "link": "https://cardmaniac.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 84,
   "error": null
@@ -18,7 +18,7 @@
  "CARAB": {
   "link": "https://www.carab.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 94,
   "error": null,
@@ -27,7 +27,7 @@
  "GameGalaxy": {
   "link": "https://gamegalaxy.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 13,
   "error": null
@@ -37,14 +37,14 @@
   "ok": false,
   "last_ok": "2026-12-25",
   "note": "manuell aktualisiert am 2026-12-25",
-  "last_try": "2026-12-31",
+  "last_try": "2027-01-01",
   "error": "Shop blockiert automatische Abfragen (HTTP 403) – letzter bekannter Stand bleibt",
   "count": 44
  },
  "Hall of Trader": {
   "link": "https://halloftrader.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 2,
   "error": null
@@ -52,7 +52,7 @@
  "Kabooom": {
   "link": "https://shop.kabooom.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 44,
   "error": null
@@ -60,7 +60,7 @@
  "MaRo Games": {
   "link": "https://www.maro-shop.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 49,
   "error": null
@@ -75,7 +75,7 @@
  "Magictrade": {
   "link": "https://magictrade.ch/shop/de/displays",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 249,
   "error": null,
@@ -84,7 +84,7 @@
  "Mr. Packhouse": {
   "link": "https://www.mrpackhouse.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 14,
   "error": null
@@ -92,7 +92,7 @@
  "Nook's": {
   "link": "https://www.nooks.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 10,
   "error": null
@@ -100,7 +100,7 @@
  "Pikaversum": {
   "link": "https://pikaversum.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 10,
   "error": null
@@ -108,7 +108,7 @@
  "POKEBOKA": {
   "link": "https://pokeboka.ch/shop",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 41,
   "error": null,
@@ -117,9 +117,9 @@
  "Softridge": {
   "link": "https://www.softridge.ch/de/tcg/magic-the-gathering",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
-  "count": 101,
+  "count": 100,
   "error": null,
   "last_try": "2026-12-27"
  },
@@ -128,14 +128,14 @@
   "ok": false,
   "last_ok": "2026-12-25",
   "note": "manuell aktualisiert am 2026-12-25",
-  "last_try": "2026-12-31",
+  "last_try": "2027-01-01",
   "error": "Shop blockiert automatische Abfragen (HTTP 403) – letzter bekannter Stand bleibt",
   "count": 56
  },
  "The Uncommon Shop": {
   "link": "https://theuncommonshop.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 185,
   "error": null
@@ -143,7 +143,7 @@
  "Toki": {
   "link": "https://toki.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 26,
   "error": null
@@ -151,7 +151,7 @@
  "Trading Card Cave": {
   "link": "https://www.tradingcardcave.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 14,
   "error": null
@@ -159,7 +159,7 @@
  "TwoMoons": {
   "link": "https://www.twomoons.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "last_try": "2026-12-03",
   "error": null,
@@ -168,7 +168,7 @@
  "edujeu": {
   "link": "https://edujeu.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 6,
   "error": null
@@ -178,14 +178,14 @@
   "ok": false,
   "last_ok": "2026-12-25",
   "note": "manuell aktualisiert am 2026-12-25",
-  "last_try": "2026-12-31",
+  "last_try": "2027-01-01",
   "error": "Shop blockiert automatische Abfragen (HTTP 403) – letzter bekannter Stand bleibt",
   "count": 26
  },
  "Sky Spell": {
   "link": "https://skyspell.ch/collections/magic-the-gathering",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 124,
   "error": null
@@ -193,30 +193,30 @@
  "The Mana Shop": {
   "link": "https://themanashop.ch/en/25-booster-boxes-display",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 155,
   "error": null
  },
  "World of Games": {
   "link": "https://www.wog.ch",
-  "ok": true,
+  "ok": false,
   "last_ok": "2026-12-31",
   "note": null,
   "count": 21,
-  "error": null,
-  "last_try": "2026-12-01"
+  "error": "RuntimeError: keine Produkte gefunden (letzte Antwort: {'status': 200, 'size': 1418, 'url': 'https://www.wog.ch/error.htm', 'title': 'Error&nbsp;â\\x80¢&nbsp;World of Games'})",
+  "last_try": "2027-01-01"
  },
  "Zadoys": {
   "link": "https://zadoys.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "note": null,
   "count": 87,
   "error": null
  },
  "_meta": {
-  "updated": "2026-12-31T12:26+00:00",
+  "updated": "2027-01-01T12:55+00:00",
   "shops": [
    {
     "name": "Cards & Dice",
@@ -347,7 +347,7 @@
  "Drachehöhli": {
   "link": "https://xn--drachehhli-kcb.ch/drachehoehli/63-2/magic/",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "count": 11,
   "error": null,
   "note": null,
@@ -356,7 +356,7 @@
  "Zwergenschmiede": {
   "link": "https://www.zwergenschmiede.ch/brands/magic-the-gathering/",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "count": 16,
   "error": null,
   "note": null
@@ -364,7 +364,7 @@
  "Le Maître de Jeux": {
   "link": "https://shop.lemaitredejeux.ch",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "count": 2,
   "error": null,
   "note": null
@@ -372,7 +372,7 @@
  "Molo 13": {
   "link": "https://molo13.ch/de/c/magic-the-gathering",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "count": 4,
   "error": null,
   "note": null
@@ -380,7 +380,7 @@
  "Red Line TCG": {
   "link": "https://www.red-line.shop/18-magic-the-gathering",
   "ok": true,
-  "last_ok": "2026-12-31",
+  "last_ok": "2027-01-01",
   "count": 5,
   "error": null,
   "note": null
